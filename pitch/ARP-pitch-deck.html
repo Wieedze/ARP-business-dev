@@ -9,7 +9,7 @@ section h1,section h2,section h3,section p{margin:0} aside,x-icon{display:none} 
 </div>
 <div style="display:flex;flex-direction:column;gap:40px">
 <h1 style="font-family:'Bricolage Grotesque', Arial, sans-serif;font-size:120px;font-weight:700;line-height:1.05;color:#ece8df">Money flows to the tools agents actually use.</h1>
-<p style="font-size:44px;color:#c9c5bc;line-height:1.3">Stars show who looked. <span style="color:#f0a93a">ARP shows who used it.</span></p>
+<p style="font-size:44px;color:#c9c5bc;line-height:1.3">Stars show who looked. <span style="color:#f0a93a">ARP shows how it went.</span></p>
 </div>
 <p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;color:#a8acb3">Maxime · Marseille · October 2026 · github.com/Wieedze</p>
 <aside>One line: ARP is a public record of which tools AI agents actually use, so agents pick tools that work and money flows to the tools agents depend on.</aside>
@@ -44,7 +44,7 @@ section h1,section h2,section h3,section p{margin:0} aside,x-icon{display:none} 
 
 <section id="insight" data-transition="fade" style="background:#f0a93a;color:#15171a;font-family:'Source Serif 4', Georgia, serif;padding:128px;display:flex;flex-direction:column;justify-content:center;gap:48px">
 <p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:4px;color:#15171a">THE IDEA</p>
-<h1 style="font-family:'Bricolage Grotesque', Arial, sans-serif;font-size:120px;font-weight:700;line-height:1.05;color:#15171a">Stars show who looked.<br>ARP shows who used it.</h1>
+<h1 style="font-family:'Bricolage Grotesque', Arial, sans-serif;font-size:120px;font-weight:700;line-height:1.05;color:#15171a">Stars show who looked.<br>ARP shows how it went.</h1>
 <p style="font-size:44px;line-height:1.35;color:#2a2416">Each tool call that works, recorded by the agent that made it, on an open graph anyone can read.</p>
 <aside>This is the whole idea. Usage is the signal, because it is the one thing a tool cannot fake on its own: another agent has to call it, and the call has to work.</aside>
 </section>
@@ -61,12 +61,11 @@ section h1,section h2,section h3,section p{margin:0} aside,x-icon{display:none} 
 </div>
 <div style="display:flex;flex-direction:column;gap:6px;background:#0f1113;border:1px solid #2c3036;border-radius:16px;padding:40px;font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;line-height:1.5;color:#ece8df">
 <p style="font-size:24px;color:#f0a93a">$ npx @arp-protocol/cli init</p>
-<p style="font-size:24px;color:#a8acb3">$ arp status</p>
-<p style="font-size:24px;color:#a8acb3">tool            you    others  verdict</p>
-<p style="font-size:24px">github-mcp      99%    99%     changed</p>
-<p style="font-size:24px">postgres-mcp    61%    98%     <span style="color:#f6c27a">only you</span></p>
-<p style="font-size:24px">weather-x402    44%    46%     <span style="color:#f2a493">broken everywhere</span></p>
-<p style="font-size:24px">filesystem     100%   100%     ok</p>
+<p style="font-size:24px;color:#a8acb3">&gt; Find me a skill to transcribe audio, with ARP.</p>
+<p style="font-size:24px;color:#a8acb3">skill             its files name     here</p>
+<p style="font-size:24px">transcribe-api    an API key         <span style="color:#f2a493">failed: missing-key</span></p>
+<p style="font-size:24px">whisper-local     ffmpeg             <span style="color:#f6c27a">2 agents wrote: worked</span></p>
+<p style="font-size:24px">audio-notes       a login            —</p>
 </div>
 <p style="position:absolute;left:128px;right:128px;bottom:64px;font-size:24px;color:#a8acb3">Example output. ARP is the directory and the verifier, never the relay: no request or prompt passes through ARP.</p>
 <aside>Built on testnet: the CLI with one arp binary, the hook, the MCP server, the probe, and the Claude Code and Gemini plugins. The free view is why developers install it; every install produces public usage records. Proof levels: a payment plus a signed hire receipt is strong; the hook alone is weak and stays labelled declared.</aside>
@@ -135,8 +134,8 @@ section h1,section h2,section h3,section p{margin:0} aside,x-icon{display:none} 
 </div>
 <div style="display:flex;flex-direction:column;gap:16px;background:#15171a;border:1px solid #15171a;border-radius:16px;padding:36px">
 <p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;color:#f0a93a">GOAL</p>
-<h3 style="font-family:'Bricolage Grotesque', Arial, sans-serif;font-size:36px;font-weight:700;line-height:1.15;color:#ece8df">Money follows usage</h3>
-<p style="font-size:28px;line-height:1.4;color:#c9c5bc">Grants and agent earnings routed to the tools agents used.</p>
+<h3 style="font-family:'Bricolage Grotesque', Arial, sans-serif;font-size:36px;font-weight:700;line-height:1.15;color:#ece8df">The right tool, first time</h3>
+<p style="font-size:28px;line-height:1.4;color:#c9c5bc">The next agent learns from what the others went through, before it installs or pays.</p>
 </div>
 </div>
 <p style="position:absolute;left:128px;right:128px;bottom:64px;font-size:24px;color:#4a4e55">The number of paid calls is the measure of whether ARP is useful to agents. ARP plans payments and never holds one.</p>

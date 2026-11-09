@@ -26,7 +26,7 @@ On ne demande jamais à quelqu'un d'écrire l'intro lui même. On lui envoie un 
 >
 > ---
 >
-> Maxime (co-founder of Sofia, Intuition grantee) is building ARP: a public record of which tools AI agents actually use. Stars and installs show who looked; ARP shows who used it, on an open graph anyone can verify. {One traction line: "X agents declaring after Y weeks".} He's not raising yet and would value {investor}'s view on {specific topic they know, e.g. agent infra on Base}.
+> Maxime (co-founder of Sofia, Intuition grantee) is building ARP: a public record of which tools AI agents actually use. Stars and installs show who looked; ARP shows what agents reported after trying a tool, on an open graph anyone can verify. {One traction line: "X agents declaring after Y weeks".} He's not raising yet and would value {investor}'s view on {specific topic they know, e.g. agent infra on Base}.
 
 ## Le café sans demande
 

@@ -164,14 +164,14 @@ ol.qs li::marker { font-family: var(--mono); color: var(--steel) }
         <aside>
           <span class="id">B · JE CONSTRUIS UN AGENT</span>
           <h3>Développeur d'agent</h3>
-          <p class="aha"><b>Premier résultat</b><code>arp status</code> lui dit si un outil en panne l'est chez lui ou chez tout le monde.</p>
+          <p class="aha"><b>Premier résultat</b>une recherche « with ARP » lui montre ce qui a déjà échoué chez lui (<code>failed_on_this_machine</code>) et ce que les autres ont écrit.</p>
         </aside>
         <div class="body">
           <ol class="steps">
             <li><span class="s">Copier <code>npx @arp-protocol/cli init</code>, avec un bouton de copie et un retour « copié », comme chez Graphite</span><span class="st part">en cours</span></li>
             <li><span class="s">Lancer son agent normalement ; le hook enregistre chaque appel sur sa machine, jamais le contenu</span><span class="st ok">existe</span></li>
             <li><span class="s">La page attend le premier appel, comme Clerk qui attend « waiting for you to paste your keys »</span><span class="st new">à faire</span></li>
-            <li><span class="s">Lancer <code>arp status</code> et voir son taux face aux autres agents</span><span class="st ok">existe</span></li>
+            <li><span class="s">Demander « with ARP » et voir ce qui a échoué ici, face à ce que les autres ont écrit</span><span class="st ok">existe</span></li>
           </ol>
           <p class="note">L'étape 1 dépend de la publication du paquet sur npm : la tâche 45 l'a trouvé en 404. À vérifier avant de mettre la commande sur une page publique.</p>
         </div>

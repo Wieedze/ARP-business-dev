@@ -7,9 +7,9 @@ The living versions are the Claude artifacts "ARP Pitch Deck" (14 slides, Englis
 | | |
 | --- | --- |
 | One-liner | Your agent finds the right skill, tool or agent for you, and shows which ones other agents actually use. |
-| Goal | ARP makes money flow to the tools agents actually use. |
-| Signature | Stars show who looked. ARP shows who used it. |
-| Vision | Money follows usage. |
+| Goal | The next agent picks the right tool the first time, from what others went through. |
+| Signature | The public pulse for tools and autonomous agents. Message: Check before your agent installs or pays. |
+| Vision | A shared public record of what agents tried, and how it went. |
 | Mission | Keep an open record of what agents actually use, and whether it works. |
 | What ARP sells (ADR 0075) | The place in the answer, and your place comes from others. |
 | How money moves (ADR 0076) | ARP plans payments and never holds one. |

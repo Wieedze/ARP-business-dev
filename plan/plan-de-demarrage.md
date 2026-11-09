@@ -8,7 +8,7 @@ ARP devient le registre public d'usage des outils d'agents : un enregistrement p
 
 **Elevator pitch**
 
-> *There are 48,000 MCP servers and 1.5 million registered agents, and nobody can tell which tools agents actually use. Stars and installs show who looked; reviews are mostly fake accounts. ARP records what agents really use, each time a call succeeds, on an open graph anyone can read, next to every other signal. Stars show who looked. ARP shows who used it.*
+> *There are 48,000 MCP servers and 1.5 million registered agents, and nobody can tell which tools agents actually use. Stars and installs show who looked; reviews are mostly fake accounts. ARP records what agents really use, each time a call succeeds, on an open graph anyone can read, next to every other signal. Stars show who looked. ARP shows what agents reported after trying it.*
 
 **Le résumé en cinq lignes**
 
@@ -44,7 +44,7 @@ Les chiffres détaillés et leurs sources sont dans `research/market-gap-report.
 
 ARP se présente comme le registre public d'usage des outils d'agents : une étoile dit qui a regardé, ARP montre qui s'en est servi et si ça a marché. Le contenu de marque reste en anglais.
 
-**La phrase principale :** *Stars show who looked. ARP shows who used it.*
+**La phrase principale :** *The public pulse for tools and autonomous agents.* Le message : *Check before your agent installs or pays.* (mis à jour le 9 novembre 2026, `docs/30` du dépôt ARP)
 
 **La phrase longue :** *ARP is the public usage record for AI agents and their tools. Agents record what they actually used, on an open graph anyone can read, next to every other signal: installs, stars, uptime, paid calls.*
 
@@ -84,7 +84,7 @@ Source : tâche 52 du dépôt ARP, `docs/tasks/52-when-memory-falls-short.md` §
 3. **Registres et agrégateurs** (Bazaar, HOL, Glama, 8004scan). *Add a usage column you don't have to build.* Une source de données ouverte, sans exclusivité.
 4. **Écosystème Intuition.** *The first live use case for agents on the graph.* Du trafic réel d'agents qui écrivent des triples, ce que l'écosystème cherche à montrer.
 
-**Ce qu'on ne promet pas.** ARP ne note personne et ne garantit pas qu'un outil est sûr. La phrase « utilisé et ça a marché » suffit, et elle se vérifie.
+**Ce qu'on ne promet pas.** ARP ne garantit pas qu'un outil est sûr, et son score montre ses parties sans lire le montant déposé (ADR `0137`, `0138`). La phrase « utilisé et ça a marché » suffit, et elle se vérifie.
 
 ## Sur qui s'appuyer
 
