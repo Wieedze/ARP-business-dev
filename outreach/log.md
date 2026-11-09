@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-11-09 (launch contacts)
+
+Manual update, not a weekly run. Five people who described ARP's need in public, found while researching neighbours (the marketing plan's section « Premiers contacts et voisins »). Added `usr-04` (Vercel forum, outcome-based ranking), `par-06` (Hermes Agent RFC on skill outcomes), `usr-05` (Sampath Chanda, MCP reliability), `par-07` (MCP Registry #1273, receipts in `_meta`) as `to_contact`, and `par-08` (MCP Registry #635) as `to_prepare`. All are public replies Maxime posts himself; texts in `outreach/drafts/2026-12-*.md`. Planned for 2026-12-07 (usr-04, par-06), 2026-12-08 (usr-05) and 2026-12-15 (par-07, par-08), around Maxime's trip of 2026-12-10 to 2026-12-14, after his return from Japan, once the public site is live and testers have written lines; every `{placeholder}` is filled from the chain on the day of posting.
+
 ## 2026-11-09
 
 Manual update, not a weekly run. Added row `par-05` (x402 Doctor, Fizzl) as `replied`: Frits answered on 2026-11-05 with usage figures (see `notes/2026-11-09.md`). Reply drafted in Gmail without a call request; Maxime sends it. Next contact after Maxime's return from Japan (early December), with a demo and tester feedback. Maxime is away 2026-11-12 to early December: no follow-up should be drafted for him to send during that time unless urgent.
