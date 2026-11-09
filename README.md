@@ -16,6 +16,7 @@ Private workspace for ARP's market research, positioning and go-to-market. The p
 | --- | --- |
 | `plan/plan-de-demarrage.md` | Startup plan: market, positioning, allies, first users, plan to EthCC, business model, risks (French) |
 | `pitch/` | Pitch lines, the deck (sources and single-page HTML) and the presentation kit (`kit-de-presentation.md`) |
+| `pitch/video/` | The 59 s presentation video (`ARP-presentation.mp4`) and its Remotion source |
 | `plan/next-steps.md` | The plan to EthCC (Nov 2026 to Mar 2027) as a checklist |
 | `research/market-gap-report.md` | Market report: competitors, who pays, demand, failures of past reputation systems (English, sourced, read 2026-10-29) |
 | `research/notes/` | Raw research notes behind the report and the plan, every figure with its URL |
