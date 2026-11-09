@@ -2,7 +2,7 @@
 
 **Pipeline row:** `par-06`
 **Where:** comment on https://github.com/NousResearch/hermes-agent/issues/110704. The RFC proposes opt-in skill telemetry with outcome, cost and latency, then a public skill hub with success statistics. The reply by KeyArgo asks that the RFC first define what counts as a successful outcome, and that any telemetry reuse their existing consent-gated pipeline. Answer that question; do not pitch.
-**When:** week of 2026-12-07, after checking the issue is still open and nobody has defined the outcome since.
+**When:** Monday 2026-12-07, after checking the issue is still open and nobody has defined the outcome since.
 **Before posting:** re-read the thread. If the outcome has been defined since, adapt or drop this.
 
 ---

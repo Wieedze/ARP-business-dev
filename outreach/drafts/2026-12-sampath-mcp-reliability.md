@@ -2,7 +2,7 @@
 
 **Pipeline row:** `usr-05`
 **Where:** comment under https://dev.to/sampathchanda/the-mcp-reliability-problem-nobodys-talking-about-4k61. The post asks readers to share their experience with unreliable MCP servers and how they vet them, in comments or by message. A comment first; a message only if he answers.
-**When:** week of 2026-12-07.
+**When:** Tuesday 2026-12-08 (Maxime is away 2026-12-10 to 2026-12-14).
 **Before posting:** check `arp_agent_endpoints` and the probe readings still work, and fill `{placeholder}` from the latest reading.
 
 ---

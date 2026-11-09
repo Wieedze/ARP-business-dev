@@ -6,7 +6,7 @@ Linked to the plan's « Brancher » step: open a sub-registry with ARP's usage f
 
 **Pipeline row:** `par-07`
 **Where:** comment on https://github.com/modelcontextprotocol/registry/issues/1273. The issue proposes an optional field for external security scan results. Its refinement, draft #1404 by eeee2345 (Agent Threat Rules), puts a scanner-neutral receipt under `_meta` (`io.modelcontextprotocol.registry/security-scan`) with a `verdict` that can be `inconclusive`, plus a sibling `capability_posture`. When read on 2026-11-09, maintainers had not given direction yet.
-**When:** week of 2026-12-14, after re-reading #1273 and #1404. If maintainers have decided against third-party receipts, drop this.
+**When:** Tuesday 2026-12-15 (Maxime is away until the morning of 2026-12-14), after re-reading #1273 and #1404. If maintainers have decided against third-party receipts, drop this.
 
 ---
 

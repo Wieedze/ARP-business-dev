@@ -2,7 +2,7 @@
 
 **Pipeline row:** `usr-04`
 **Where:** reply in the thread https://community.vercel.com/t/proposal-for-outcome-based-ranking-and-telemetry-for-vercel-agent-skills/36644 (posted 2026-03-20, no reply from Vercel when read on 2026-11-09). The author's name is not shown on the page; reply in the thread, not by email.
-**When:** week of 2026-12-07.
+**When:** Monday 2026-12-07.
 **Before posting:** the public site is live (task 74), and at least a few lines from testers exist in one category. Fill every `{placeholder}` from the chain on the day you post; if they are zero, wait.
 
 ---
