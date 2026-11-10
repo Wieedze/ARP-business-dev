@@ -111,6 +111,7 @@
         if (cps) typeIn(tl, el, at, parseFloat(cps)); else printIn(tl, el, at);
       });
     }
+
       var tl = gsap.timeline({ paused: true });
       var wrap = document.getElementById("part3-wrap");
       tl.fromTo(wrap, { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0);

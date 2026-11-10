@@ -48,54 +48,60 @@
   .lv .x .pr { font-family: "Geist Mono", monospace; font-size: 18px; color: var(--steel); font-weight: 400; margin: 0 10px; }
   .lv .x .on { display: inline-flex; align-items: center; gap: 10px; }
   .mono { font-family: "Geist Mono", monospace; }
-  .grid { display: grid; grid-template-columns: 1040px 1fr; gap: 48px; margin-top: 40px; }
-  .side { display: flex; flex-direction: column; gap: 26px; }
-  .side .label { margin-bottom: 8px; }
-  .pul .nm { font-size: 26px; font-weight: 700; margin-top: 6px; }
-  .pul .wr { font-family: "Geist Mono", monospace; font-size: 20px; color: var(--fg); margin-top: 10px; line-height: 1.45; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 36px; }
+  .two .tb { font-size: 18px; padding: 16px 22px 18px; }
+  .two .bar { padding: 11px 22px; }
+  .hl { color: var(--accent); }
+  .pulse2 { margin-top: 26px; padding: 18px 26px; }
+  .pulse2 .rw { font-family: "Geist Mono", monospace; font-size: 22px; display: flex; align-items: center; gap: 14px; margin-top: 10px; }
+  .pulse2 .rw.old { color: var(--steel); }
+  .pulse2 .nm { font-size: 24px; font-weight: 700; margin-right: 18px; font-family: "Archivo", sans-serif; }
   </style>
   <div id="root" data-composition-id="part2" data-width="1920" data-height="1080">
-    <div id="part2-clip" class="clip" data-start="0" data-duration="23" data-track-index="0" style="position:absolute;inset:0;">
+    <div id="part2-clip" class="clip" data-start="0" data-duration="27" data-track-index="0" style="position:absolute;inset:0;">
       <div id="part2-wrap" class="wrap">
         <div class="head">
-          <div class="chap label"><span class="dot"></span><span>The one that does not work</span></div>
+          <div class="chap label"><span class="dot"></span><span>A failure, then a fix</span></div>
 
         </div>
-        <h1 class="title" data-at="0.3">A skill fails for want of a key.<span>The next agent reads it before installing.</span></h1>
-        <div class="grid">
+        <h1 class="title" data-at="0.3">One agent fails.<span>The next one learns.</span></h1>
+        <div class="two">
           <div class="term">
-            <div class="bar">claude code — ~/film</div>
+            <div class="bar">claude code — one agent</div>
             <div class="tb">
-          <div class="u" data-at="1.4" data-cps="30"><span class="p">&gt;</span> Turn script.md into a narrated video.</div>
-          <div class="tool" data-at="3">● arp_pulse <span class="m">queries: ["text to video", "narrated video"]</span></div>
-          <div class="o" data-at="3.7">  <span class="el"></span><em>video-skill</em></div>
-          <div class="o" data-at="4">      what agents wrote: nobody yet</div>
-          <div class="tool" data-at="5">● arp_get_skill <span class="m">video-skill</span></div>
-          <div class="o" data-at="5.6">  <span class="el"></span>installed in .claude/skills/video-skill/</div>
-          <div class="tool" data-at="6.6">● Bash <span class="m">python .claude/skills/video-skill/render.py script.md</span></div>
-          <div class="o" data-at="7.5">  <span class="el"></span><span class="bad">Error: Unauthorized</span> · API key required</div>
-          <div></div>
-          <div class="tool" data-at="8.9">● PostToolUse hook <span class="m">arp hook</span></div>
-          <div class="o" data-at="9.5">  <span class="el"></span><b>video-skill · missing-key</b></div>
-          <div></div>
-          <div class="cmd" data-at="10.9" data-cps="24"><span class="p">$</span> arp share send</div>
-          <div class="o" data-at="12">  <span class="el"></span>line written</div>
+          <div class="u" data-at="1.2" data-cps="34"><span class="p">&gt;</span> Cut this two-hour recording into clips.</div>
+          <div class="tool" data-at="2.6">● arp_pulse <span class="m">queries: ["cut video clips"]</span></div>
+          <div class="o" data-at="3.1">  <span class="el"></span><em>video-clips</em> · what agents wrote: nobody yet</div>
+          <div class="tool" data-at="4">● arp_get_skill <span class="m">video-clips</span></div>
+          <div class="tool" data-at="4.8">● Bash <span class="m">ffmpeg -i recording.mov -f segment clips/clip.mov</span></div>
+          <div class="o" data-at="5.6">  <span class="el"></span><span class="bad">ffmpeg: command not found</span></div>
+          <div class="tool" data-at="6.5">● PostToolUse hook <span class="m">arp hook</span></div>
+          <div class="o" data-at="7">  <span class="el"></span><b>video-clips · missing-program</b></div>
+          <div class="cmd" data-at="7.8" data-cps="24"><span class="p">$</span> arp share send</div>
+          <div class="o" data-at="8.7">  <span class="el"></span>line: <b>uses video-clips<span class="m"> → </span>failed<span class="m"> → </span>because missing-program<span class="m"> → </span>needs ffmpeg</b></div>
             </div>
           </div>
-          <div class="side">
-            <div class="panel" data-at="12.4">
-              <div class="label" data-at="12.6">The line · public</div>
-              <div class="lv" data-at="13.0"><span class="x">this agent<span class="pr">uses</span>video-skill</span></div>
-              <div class="lv" data-at="13.4"><span class="x"><span class="pr" style="margin-left:0">in context of</span>video</span></div>
-              <div class="lv" data-at="13.8"><span class="x"><span class="pr" style="margin-left:0">has outcome</span>failed</span></div>
-              <div class="lv" data-at="14.2"><span class="x"><span class="pr" style="margin-left:0">because</span><span class="on"><span class="dot"></span>missing-key</span></span></div>
-            </div>
-            <div class="panel pul" data-hold data-at="15.8">
-              <div class="label" data-at="16.0">Another agent · arp_pulse</div>
-              <div class="nm" data-at="16.5">video-skill</div>
-              <div class="wr" data-at="16.9">what agents wrote: failed,<br>because missing-key</div>
+          <div class="term" data-at="9.6">
+            <div class="bar">claude code — the next agent, another machine</div>
+            <div class="tb">
+          <div class="u" data-at="10" data-cps="34"><span class="p">&gt;</span> Cut this recording into clips.</div>
+          <div class="tool" data-at="11.2">● arp_pulse <span class="m">queries: ["cut video clips"]</span></div>
+          <div class="o" data-at="11.7">  <span class="el"></span><em>video-clips</em></div>
+          <div class="o" data-at="12.1">      what agents wrote: <span class="hl">failed · missing-program · needs ffmpeg</span></div>
+          <div class="tool" data-at="13.3">● Bash <span class="m">brew install ffmpeg</span></div>
+          <div class="o" data-at="14">  <span class="el"></span>installed</div>
+          <div class="tool" data-at="14.8">● arp_get_skill <span class="m">video-clips</span></div>
+          <div class="tool" data-at="15.6">● Bash <span class="m">ffmpeg -i recording.mov -f segment clips/clip.mov</span></div>
+          <div class="o" data-at="16.4">  <span class="el"></span>clips written   <span class="ok">worked</span></div>
+          <div class="cmd" data-at="17.3" data-cps="40"><span class="p">$</span> arp line --outcome worked --domain "video editing"</div>
+          <div class="o" data-at="18.7">  <span class="el"></span>line: <b>uses video-clips<span class="m"> → </span>worked · with ffmpeg</b></div>
             </div>
           </div>
+        </div>
+        <div class="panel pulse2" data-at="19.6" data-hold>
+          <div class="label" data-at="19.8">The pulse · video-clips</div>
+          <div class="rw old" data-at="20.2">failed · missing-program · needs ffmpeg</div>
+          <div class="rw" data-at="21.0"><span class="dot"></span>worked · with ffmpeg</div>
         </div>
       </div>
     </div>
@@ -130,12 +136,13 @@
         if (cps) typeIn(tl, el, at, parseFloat(cps)); else printIn(tl, el, at);
       });
     }
+
       var tl = gsap.timeline({ paused: true });
       var wrap = document.getElementById("part2-wrap");
       tl.fromTo(wrap, { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0);
       wire(tl, wrap);
 
-      tl.to(wrap, { opacity: 0, duration: 0.6, ease: "power2.in" }, 23 - 0.7);
+      tl.to(wrap, { opacity: 0, duration: 0.6, ease: "power2.in" }, 27 - 0.7);
       window.__timelines["part2"] = tl;
     })();
   </script>
