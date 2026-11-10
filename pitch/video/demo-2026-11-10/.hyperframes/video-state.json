@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "7c2221c7-1e93-494f-b8f0-14382c7126ff",
-  "currentRevision": "c1fd4dc8-d7b3-440d-ac20-6dc7894e88ba",
+  "currentRevision": "0379318f-7447-4fd8-bbf4-e5a750052925",
   "pendingChanges": false,
   "files": {
     "AGENTS.md": {
@@ -41,8 +41,8 @@
       "content": "/home/max/.cache/hyperframes/history/7c2221c7-1e93-494f-b8f0-14382c7126ff/blobs/ce/ce9bae41e4e611d94bda3b34e98ec00d7ddcd7df0076ff4ae50421cb30498915"
     },
     "compositions/outro.html": {
-      "hash": "b0f9c71ec64c12cd18d494079cc617612e83c11bdf0518f8fb9754ee01244dd6",
-      "content": "/home/max/.cache/hyperframes/history/7c2221c7-1e93-494f-b8f0-14382c7126ff/blobs/b0/b0f9c71ec64c12cd18d494079cc617612e83c11bdf0518f8fb9754ee01244dd6"
+      "hash": "5b6b35df66a7987b2a0469008349eb03147f75626bed59937ed62a8d1906a9f4",
+      "content": "/home/max/.cache/hyperframes/history/7c2221c7-1e93-494f-b8f0-14382c7126ff/blobs/5b/5b6b35df66a7987b2a0469008349eb03147f75626bed59937ed62a8d1906a9f4"
     },
     "compositions/part1.html": {
       "hash": "b055f313645980477df72f96ed32ec4fb5f08caaa0fe87b7f12e0db31cb3ad3d",
@@ -61,8 +61,8 @@
       "content": "/home/max/.cache/hyperframes/history/7c2221c7-1e93-494f-b8f0-14382c7126ff/blobs/69/696ca3f28e09c162a1858a9abc79b120f1092d4057118b2d65f189d409252f31"
     },
     "compositions/title.html": {
-      "hash": "dbe31610ae7a7869eb759d48067931e9d2ad28c50df0e0c16166bd2bafab4084",
-      "content": "/home/max/.cache/hyperframes/history/7c2221c7-1e93-494f-b8f0-14382c7126ff/blobs/db/dbe31610ae7a7869eb759d48067931e9d2ad28c50df0e0c16166bd2bafab4084"
+      "hash": "cf7caa784d0dfcff47b4ebe79ea3005b011a565f2cc7c1e2e6d5a874ebe33eea",
+      "content": "/home/max/.cache/hyperframes/history/7c2221c7-1e93-494f-b8f0-14382c7126ff/blobs/cf/cf7caa784d0dfcff47b4ebe79ea3005b011a565f2cc7c1e2e6d5a874ebe33eea"
     },
     "hyperframes.json": {
       "hash": "3c38388541dc55db09a0d96c9bc2bc85e88cf00135c1928e9224dcd464c03171",
@@ -462,12 +462,31 @@
           "after": "/home/max/.cache/hyperframes/history/7c2221c7-1e93-494f-b8f0-14382c7126ff/blobs/db/dbe31610ae7a7869eb759d48067931e9d2ad28c50df0e0c16166bd2bafab4084"
         }
       }
+    },
+    "0379318f-7447-4fd8-bbf4-e5a750052925": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1794301654017,
+      "endedAt": 1794301654022,
+      "files": {
+        "compositions/outro.html": {
+          "before": "/home/max/.cache/hyperframes/history/7c2221c7-1e93-494f-b8f0-14382c7126ff/blobs/b0/b0f9c71ec64c12cd18d494079cc617612e83c11bdf0518f8fb9754ee01244dd6",
+          "after": "/home/max/.cache/hyperframes/history/7c2221c7-1e93-494f-b8f0-14382c7126ff/blobs/5b/5b6b35df66a7987b2a0469008349eb03147f75626bed59937ed62a8d1906a9f4"
+        },
+        "compositions/title.html": {
+          "before": "/home/max/.cache/hyperframes/history/7c2221c7-1e93-494f-b8f0-14382c7126ff/blobs/db/dbe31610ae7a7869eb759d48067931e9d2ad28c50df0e0c16166bd2bafab4084",
+          "after": "/home/max/.cache/hyperframes/history/7c2221c7-1e93-494f-b8f0-14382c7126ff/blobs/cf/cf7caa784d0dfcff47b4ebe79ea3005b011a565f2cc7c1e2e6d5a874ebe33eea"
+        }
+      }
     }
   },
   "checks": {
     "latest": {
-      "revision": "c1fd4dc8-d7b3-440d-ac20-6dc7894e88ba",
-      "id": "de790a9d-6c9a-48ea-9bc1-2c263e1e85cb"
+      "revision": "0379318f-7447-4fd8-bbf4-e5a750052925",
+      "id": "0c961fc9-f4b4-4f57-b2dd-19e0c7229e22"
     },
     "revisions": {
       "83ac22a8-2b59-416e-a0c7-1bb11c810687": [
@@ -672,7 +691,6 @@
         {
           "id": "e1c1ef21-2f29-4954-b838-8c2fcb0c1950",
           "scope": "project",
-          "report": "/home/max/Project/ARP-business-dev/pitch/video/demo-2026-11-10/.hyperframes/artifacts/checks/e1c1ef21-2f29-4954-b838-8c2fcb0c1950.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -697,7 +715,9 @@
           "revision": "b53211d2-bcb4-4e6a-a472-738b17f9225f",
           "inputFingerprint": "838ec211a1285c7e2e144d18fb74b842b7551f4159eda623b89e2afe7ebf061b",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "ca682f10-2f90-46b7-826c-acadc1ce9e5b"
         }
       ],
       "c1fd4dc8-d7b3-440d-ac20-6dc7894e88ba": [
@@ -728,6 +748,38 @@
           "contentHash": "0646d66464b17a5b8dd8027533c9b1aa59d2cfc24ee1b52642f7f1215c4a1e3e",
           "revision": "c1fd4dc8-d7b3-440d-ac20-6dc7894e88ba",
           "inputFingerprint": "d655bbe595c03aad4c54e7183547fe8697727dda82fd6a4b682b3c457f080ff2",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "0379318f-7447-4fd8-bbf4-e5a750052925": [
+        {
+          "id": "0c961fc9-f4b4-4f57-b2dd-19e0c7229e22",
+          "scope": "project",
+          "report": "/home/max/Project/ARP-business-dev/pitch/video/demo-2026-11-10/.hyperframes/artifacts/checks/0c961fc9-f4b4-4f57-b2dd-19e0c7229e22.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1794301662416,
+          "contentHash": "0281241a8a9a424bee4e4ac086a0e50d8d82755c835ba37a799a4382e29a509b",
+          "revision": "0379318f-7447-4fd8-bbf4-e5a750052925",
+          "inputFingerprint": "7a795b72ce86a051e99620739c409bd3277f201e4c7b3b3c334059c69554e07c",
           "inputScope": "local-project-files",
           "attribution": "recorded-revision"
         }
@@ -1796,15 +1848,15 @@
   },
   "renders": {
     "latest": {
-      "id": "e7ed9b28-d92e-4492-bbb0-d1ce908f3671",
-      "completedAt": 1794301117638,
+      "id": "ca682f10-2f90-46b7-826c-acadc1ce9e5b",
+      "completedAt": 1794301711886,
       "output": "/home/max/Project/ARP-business-dev/pitch/video/demo-2026-11-10/ARP-demo-2026-11-10.mp4",
       "status": "completed",
-      "revision": "c1fd4dc8-d7b3-440d-ac20-6dc7894e88ba"
+      "revision": "0379318f-7447-4fd8-bbf4-e5a750052925"
     },
     "retainedRevisions": [
-      "c1fd4dc8-d7b3-440d-ac20-6dc7894e88ba",
-      "b53211d2-bcb4-4e6a-a472-738b17f9225f"
+      "0379318f-7447-4fd8-bbf4-e5a750052925",
+      "c1fd4dc8-d7b3-440d-ac20-6dc7894e88ba"
     ]
   },
   "pendingArtifactCleanup": []

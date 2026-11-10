@@ -28,7 +28,7 @@
         "severity": "info",
         "time": 5.556,
         "selector": "#title-gal",
-        "message": "Canvas content touches the frame edge (right, top).",
+        "message": "Canvas content touches the frame edge (right, top, bottom).",
         "rect": {
           "left": 0,
           "top": 0,
@@ -68,7 +68,7 @@
         "severity": "info",
         "time": 94.444,
         "selector": "#outro-gal",
-        "message": "Canvas content touches the frame edge (right).",
+        "message": "Canvas content touches the frame edge (left, right, top, bottom).",
         "rect": {
           "left": 0,
           "top": 0,
@@ -145,8 +145,8 @@
       72.222,
       94.444
     ],
-    "checked": 96,
-    "passed": 96
+    "checked": 97,
+    "passed": 97
   },
   "craft": {
     "ok": true,
@@ -630,7 +630,7 @@
           },
           {
             "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(10) > b:nth-of-type(1)",
-            "text": "uses video-clipsfailedbecause missing-programneeds ffmpeg",
+            "text": "video-clipsfailedmissing-programneeds ffmpeg",
             "fontPx": 18,
             "time": 38.898,
             "seconds": 18.03
