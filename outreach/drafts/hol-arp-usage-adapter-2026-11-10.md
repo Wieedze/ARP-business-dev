@@ -100,9 +100,27 @@ can recompute every count without trusting ARP. Today the trace is Intuition **t
 - A line is the writer's word. It proves who wrote it, not that the use happened. The three-wallet
   threshold and the per-wallet rule bound one writer's influence; they do not stop a set of colluding
   wallets.
-- Lines are about a skill, not yet about a commit. Binding an outcome to the exact file version is
-  possible (ARP's content receipts carry the file digest) and not built.
+- Lines are about a skill, not yet about a version. See "Planned: one score per version" below.
 - Testnet only, and almost no data from outside ARP yet (see the top of this file).
+
+### Planned: one score per version
+
+Not built. Half of it exists: ARP pins each catalogued skill repository to a commit, and its content
+receipt names the commit and a sha256 digest over **every file of the skill's directory** (paths
+relative to it, sorted, hashed again), so anyone can recompute it with `sha256sum`.
+
+The plan:
+
+1. A line carries that directory digest, computed by ARP's hook on the machine where the skill ran.
+   It is the digest of a public file set; it says nothing about the user.
+2. `arp-usage.score` is computed per digest: "this exact version worked for N distinct wallets".
+3. When the skill changes, earlier lines stay visible but no longer count for the new version:
+   "12 wallets on the previous version, 0 on this one". Guard can turn that into a warning: the files
+   changed since others used them. It complements `verification.repo-commit-integrity`, which says the
+   files are what was published, not that they were ever used.
+
+Whole directory, not `SKILL.md` alone, so a changed script changes the version. A skill edited locally
+matches no published digest, and its line is not written.
 
 ### Feed
 
