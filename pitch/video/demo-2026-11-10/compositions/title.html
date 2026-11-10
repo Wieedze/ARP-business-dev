@@ -48,7 +48,7 @@
   .lv .x .pr { font-family: "Geist Mono", monospace; font-size: 18px; color: var(--steel); font-weight: 400; margin: 0 10px; }
   .lv .x .on { display: inline-flex; align-items: center; gap: 10px; }
   .mono { font-family: "Geist Mono", monospace; }
-  #title-gal { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+  #title-gal, #title-side { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
   .t-mark { position: absolute; left: 1310px; top: 410px; width: 260px; height: 260px; }
   .t-mark svg { width: 100%; height: 100%; display: block; }
   .t-text { position: absolute; left: 120px; top: 360px; }
@@ -59,6 +59,7 @@
   <div id="root" data-composition-id="title" data-width="1920" data-height="1080">
     <div id="title-clip" class="clip" data-start="0" data-duration="6" data-track-index="0" style="position:absolute;inset:0;">
       <div id="title-wrap" class="wrap">
+        <canvas id="title-side" width="1920" height="1080"></canvas>
         <canvas id="title-gal" width="1920" height="1080"></canvas>
         <div class="t-mark" id="title-markbox"><svg viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg" aria-label="ARP"><g id="title-mark-ring1"><circle cx="54.00" cy="36.00" r="4.4" fill="#E6E8E6"/><circle cx="69.59" cy="45.00" r="4.4" fill="#E6E8E6"/><circle cx="69.59" cy="63.00" r="4.4" fill="#E6E8E6"/><circle cx="54.00" cy="72.00" r="4.4" fill="#E6E8E6"/><circle cx="38.41" cy="63.00" r="4.4" fill="#E6E8E6"/><circle cx="38.41" cy="45.00" r="4.4" fill="#E6E8E6"/></g><g id="title-mark-ring2"><circle cx="54.00" cy="21.00" r="3.4" fill="#E6E8E6"/><circle cx="70.50" cy="25.42" r="3.4" fill="#E6E8E6"/><circle cx="82.58" cy="37.50" r="3.4" fill="#E6E8E6"/><circle cx="87.00" cy="54.00" r="3.4" fill="#E6E8E6"/><circle cx="82.58" cy="70.50" r="3.4" fill="#E6E8E6"/><circle cx="70.50" cy="82.58" r="3.4" fill="#E6E8E6"/><circle cx="54.00" cy="87.00" r="3.4" fill="#E6E8E6"/><circle cx="37.50" cy="82.58" r="3.4" fill="#E6E8E6"/><circle cx="25.42" cy="70.50" r="3.4" fill="#E6E8E6"/><circle cx="21.00" cy="54.00" r="3.4" fill="#E6E8E6"/><circle cx="25.42" cy="37.50" r="3.4" fill="#E6E8E6"/><circle cx="37.50" cy="25.42" r="3.4" fill="#E6E8E6"/></g><g id="title-mark-ring3"><circle cx="54.00" cy="7.00" r="2.2" fill="#8A9096"/><circle cx="70.07" cy="9.83" r="2.2" fill="#8A9096"/><circle cx="84.21" cy="18.00" r="2.2" fill="#8A9096"/><circle cx="94.70" cy="30.50" r="2.2" fill="#8A9096"/><circle cx="100.29" cy="45.84" r="2.2" fill="#8A9096"/><circle cx="100.29" cy="62.16" r="2.2" fill="#8A9096"/><circle cx="94.70" cy="77.50" r="2.2" fill="#8A9096"/><circle cx="84.21" cy="90.00" r="2.2" fill="#8A9096"/><circle cx="70.07" cy="98.17" r="2.2" fill="#8A9096"/><circle cx="54.00" cy="101.00" r="2.2" fill="#8A9096"/><circle cx="37.93" cy="98.17" r="2.2" fill="#8A9096"/><circle cx="23.79" cy="90.00" r="2.2" fill="#8A9096"/><circle cx="13.30" cy="77.50" r="2.2" fill="#8A9096"/><circle cx="7.71" cy="62.16" r="2.2" fill="#8A9096"/><circle cx="7.71" cy="45.84" r="2.2" fill="#8A9096"/><circle cx="13.30" cy="30.50" r="2.2" fill="#8A9096"/><circle cx="23.79" cy="18.00" r="2.2" fill="#8A9096"/><circle cx="37.93" cy="9.83" r="2.2" fill="#8A9096"/></g><circle id="title-mark-core" cx="54" cy="54" r="6" fill="#FFB020"/></svg></div>
         <div class="t-text">
@@ -146,12 +147,28 @@
         ctx.globalAlpha = 1;
       };
     }
+    // The sparse stars of every other page (side-galaxy-geometry.ts, seed 23), spread over the whole frame.
+    function sideField(canvas) {
+      var ctx = canvas.getContext("2d"), rnd = seededRandom(23);
+      var count = Math.round((1920 * 1080 * 420) / 1000000);
+      for (var i = 0; i < count; i += 1) {
+        var x = rnd() * 1920, y = rnd() * 1080, s = rnd();
+        var t = rnd() < 0.06 ? 2 : rnd() < 0.4 ? 1 : 0;
+        ctx.globalAlpha = 0.95 * (0.45 + s * 0.55);
+        ctx.fillStyle = TONES[t];
+        ctx.beginPath();
+        ctx.arc(x, y, t === 2 ? 1.2 + s : 0.5 + s * 0.9, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+    }
 
       var tl = gsap.timeline({ paused: true });
       var wrap = document.getElementById("title-wrap");
       
       wire(tl, wrap);
 
+      sideField(document.getElementById("title-side"));
       var drawT = galaxy(document.getElementById("title-gal"), 1440, 540);
       var g = { t: 0, a: 0.25 };
       drawT(0, 0.25);

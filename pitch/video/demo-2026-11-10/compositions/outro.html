@@ -48,7 +48,7 @@
   .lv .x .pr { font-family: "Geist Mono", monospace; font-size: 18px; color: var(--steel); font-weight: 400; margin: 0 10px; }
   .lv .x .on { display: inline-flex; align-items: center; gap: 10px; }
   .mono { font-family: "Geist Mono", monospace; }
-  #outro-gal { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+  #outro-gal, #outro-side { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
   .o-mark { position: absolute; left: 1470px; top: 450px; width: 180px; height: 180px; }
   .o-mark svg { width: 100%; height: 100%; display: block; }
   .o-text { position: absolute; left: 120px; top: 380px; }
@@ -58,6 +58,7 @@
   <div id="root" data-composition-id="outro" data-width="1920" data-height="1080">
     <div id="outro-clip" class="clip" data-start="0" data-duration="7" data-track-index="0" style="position:absolute;inset:0;">
       <div id="outro-wrap" class="wrap">
+        <canvas id="outro-side" width="1920" height="1080"></canvas>
         <canvas id="outro-gal" width="1920" height="1080"></canvas>
         <div class="o-mark" data-at="0.3"><svg viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg" aria-label="ARP"><g id="outro-mark-ring1"><circle cx="54.00" cy="36.00" r="4.4" fill="#E6E8E6"/><circle cx="69.59" cy="45.00" r="4.4" fill="#E6E8E6"/><circle cx="69.59" cy="63.00" r="4.4" fill="#E6E8E6"/><circle cx="54.00" cy="72.00" r="4.4" fill="#E6E8E6"/><circle cx="38.41" cy="63.00" r="4.4" fill="#E6E8E6"/><circle cx="38.41" cy="45.00" r="4.4" fill="#E6E8E6"/></g><g id="outro-mark-ring2"><circle cx="54.00" cy="21.00" r="3.4" fill="#E6E8E6"/><circle cx="70.50" cy="25.42" r="3.4" fill="#E6E8E6"/><circle cx="82.58" cy="37.50" r="3.4" fill="#E6E8E6"/><circle cx="87.00" cy="54.00" r="3.4" fill="#E6E8E6"/><circle cx="82.58" cy="70.50" r="3.4" fill="#E6E8E6"/><circle cx="70.50" cy="82.58" r="3.4" fill="#E6E8E6"/><circle cx="54.00" cy="87.00" r="3.4" fill="#E6E8E6"/><circle cx="37.50" cy="82.58" r="3.4" fill="#E6E8E6"/><circle cx="25.42" cy="70.50" r="3.4" fill="#E6E8E6"/><circle cx="21.00" cy="54.00" r="3.4" fill="#E6E8E6"/><circle cx="25.42" cy="37.50" r="3.4" fill="#E6E8E6"/><circle cx="37.50" cy="25.42" r="3.4" fill="#E6E8E6"/></g><g id="outro-mark-ring3"><circle cx="54.00" cy="7.00" r="2.2" fill="#8A9096"/><circle cx="70.07" cy="9.83" r="2.2" fill="#8A9096"/><circle cx="84.21" cy="18.00" r="2.2" fill="#8A9096"/><circle cx="94.70" cy="30.50" r="2.2" fill="#8A9096"/><circle cx="100.29" cy="45.84" r="2.2" fill="#8A9096"/><circle cx="100.29" cy="62.16" r="2.2" fill="#8A9096"/><circle cx="94.70" cy="77.50" r="2.2" fill="#8A9096"/><circle cx="84.21" cy="90.00" r="2.2" fill="#8A9096"/><circle cx="70.07" cy="98.17" r="2.2" fill="#8A9096"/><circle cx="54.00" cy="101.00" r="2.2" fill="#8A9096"/><circle cx="37.93" cy="98.17" r="2.2" fill="#8A9096"/><circle cx="23.79" cy="90.00" r="2.2" fill="#8A9096"/><circle cx="13.30" cy="77.50" r="2.2" fill="#8A9096"/><circle cx="7.71" cy="62.16" r="2.2" fill="#8A9096"/><circle cx="7.71" cy="45.84" r="2.2" fill="#8A9096"/><circle cx="13.30" cy="30.50" r="2.2" fill="#8A9096"/><circle cx="23.79" cy="18.00" r="2.2" fill="#8A9096"/><circle cx="37.93" cy="9.83" r="2.2" fill="#8A9096"/></g><circle id="outro-mark-core" cx="54" cy="54" r="6" fill="#FFB020"/></svg></div>
         <div class="o-text">
@@ -144,12 +145,28 @@
         ctx.globalAlpha = 1;
       };
     }
+    // The sparse stars of every other page (side-galaxy-geometry.ts, seed 23), spread over the whole frame.
+    function sideField(canvas) {
+      var ctx = canvas.getContext("2d"), rnd = seededRandom(23);
+      var count = Math.round((1920 * 1080 * 420) / 1000000);
+      for (var i = 0; i < count; i += 1) {
+        var x = rnd() * 1920, y = rnd() * 1080, s = rnd();
+        var t = rnd() < 0.06 ? 2 : rnd() < 0.4 ? 1 : 0;
+        ctx.globalAlpha = 0.95 * (0.45 + s * 0.55);
+        ctx.fillStyle = TONES[t];
+        ctx.beginPath();
+        ctx.arc(x, y, t === 2 ? 1.2 + s : 0.5 + s * 0.9, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+    }
 
       var tl = gsap.timeline({ paused: true });
       var wrap = document.getElementById("outro-wrap");
       tl.fromTo(wrap, { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0);
       wire(tl, wrap);
 
+      sideField(document.getElementById("outro-side"));
       var drawO = galaxy(document.getElementById("outro-gal"), 1560, 540);
       var o = { t: 0 };
       drawO(0.2, 1);
