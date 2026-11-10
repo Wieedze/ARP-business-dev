@@ -1,0 +1,147 @@
+<template>
+  <style>
+  @font-face { font-family: "Archivo"; src: url("assets/fonts/archivo-latin-wdth-normal.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; }
+  @font-face { font-family: "Geist Mono"; src: url("assets/fonts/geist-mono-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Geist Mono"; src: url("assets/fonts/geist-mono-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+  @font-face { font-family: "Geist Mono"; src: url("assets/fonts/geist-mono-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+  #root {
+    position: absolute; inset: 0; overflow: hidden;
+    --ground: #0E0F10; --bg: #121314; --raised: #1B1D1F; --rule: #2E3134; --rule-strong: #43474B;
+    --grey: #6B7075; --steel: #8A9096; --silver: #A9AEB2; --fg: #E6E8E6; --accent: #FFB020;
+    background: var(--ground); color: var(--fg);
+    font-family: "Archivo", sans-serif;
+  }
+  #root * { box-sizing: border-box; margin: 0; padding: 0; }
+  .wrap { position: absolute; inset: 0; padding: 72px 120px 64px; }
+  .head { display: flex; justify-content: space-between; align-items: center; }
+  .label { font-family: "Geist Mono", monospace; font-size: 17px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--steel); }
+  .label b { color: var(--fg); font-weight: 500; }
+  .chap { display: flex; align-items: center; gap: 14px; }
+  .dot { width: 9px; height: 9px; border-radius: 999px; background: var(--accent); display: inline-block; }
+  .tag { font-family: "Geist Mono", monospace; font-size: 16px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--silver);
+         border: 1px solid var(--rule-strong); border-radius: 6px; padding: 8px 12px; }
+  .tag i { font-style: normal; color: var(--steel); }
+  h1.title { font-weight: 800; font-stretch: 125%; letter-spacing: -0.025em; line-height: 0.98; font-size: 54px; margin-top: 30px; }
+  h1.title span { display: block; color: var(--grey); }
+  .term { background: var(--bg); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; }
+  .bar { font-family: "Geist Mono", monospace; font-size: 16px; color: var(--steel); padding: 13px 22px; border-bottom: 1px solid var(--rule); letter-spacing: 0.04em; }
+  .tb { padding: 20px 24px 22px; font-family: "Geist Mono", monospace; font-size: 21px; line-height: 1.55; }
+  .tb > div { min-height: 1.55em; white-space: pre-wrap; }
+  .u { color: var(--fg); }
+  .u .p { color: var(--accent); }
+  .tool { color: var(--fg); font-weight: 500; }
+  .tool .m { color: var(--steel); }
+  .o { color: var(--steel); }
+  .o b { color: var(--silver); font-weight: 500; }
+  .o em { font-style: normal; color: var(--fg); }
+  .say { color: var(--silver); }
+  .cmd { color: var(--fg); }
+  .cmd .p { color: var(--accent); }
+  .ok { color: var(--fg); font-weight: 600; }
+  .el { display: inline-block; width: 0.55em; height: 0.6em; border-left: 1.5px solid var(--grey); border-bottom: 1.5px solid var(--grey); margin: 0 0.5em 0.3em 0.15em; vertical-align: middle; }
+  .bad { color: var(--fg); font-weight: 600; }
+  .panel { border: 1px solid var(--rule); border-radius: 12px; padding: 22px 26px; background: var(--bg); }
+  .lv { display: grid; grid-template-columns: 44px 1fr; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--rule); }
+  .lv:first-of-type { border-top: 0; }
+  .lv .t { font-family: "Geist Mono", monospace; font-size: 17px; color: var(--steel); }
+  .lv .x { font-size: 25px; font-weight: 500; line-height: 1.25; }
+  .lv .x .pr { font-family: "Geist Mono", monospace; font-size: 18px; color: var(--steel); font-weight: 400; margin: 0 10px; }
+  .lv .x .on { display: inline-flex; align-items: center; gap: 10px; }
+  .mono { font-family: "Geist Mono", monospace; }
+  .grid { display: grid; grid-template-columns: 1040px 1fr; gap: 48px; margin-top: 40px; }
+  .side { display: flex; flex-direction: column; gap: 26px; }
+  .side .label { margin-bottom: 8px; }
+  .pul .nm { font-size: 26px; font-weight: 700; margin-top: 6px; }
+  .pul .wr { font-family: "Geist Mono", monospace; font-size: 19px; color: var(--fg); margin-top: 10px; line-height: 1.45; }
+  .pul .nt { font-family: "Geist Mono", monospace; font-size: 17px; color: var(--steel); margin-top: 12px; letter-spacing: 0.02em; }
+  </style>
+  <div id="root" data-composition-id="part1" data-width="1920" data-height="1080">
+    <div id="part1-clip" class="clip" data-start="0" data-duration="25" data-track-index="0" style="position:absolute;inset:0;">
+      <div id="part1-wrap" class="wrap">
+        <div class="head">
+          <div class="chap label"><span class="dot"></span><span>01 / The skill loop</span></div>
+          <div class="tag">Reconstruction <i>· ARP's real tools and commands, skill names and figures illustrative</i></div>
+        </div>
+        <h1 class="title" data-at="0.3">An agent finds a skill, uses it,<span>and writes down that it worked.</span></h1>
+        <div class="grid">
+          <div class="term">
+            <div class="bar">claude code — ~/review</div>
+            <div class="tb">
+          <div class="u" data-at="1.4" data-cps="34"><span class="p">&gt;</span> I need slides for Friday's review. Find a skill with ARP.</div>
+          <div class="tool" data-at="3.6">● arp_pulse <span class="m">queries: ["make slides", "presentation deck"]</span></div>
+          <div class="o" data-at="4.3">  <span class="el"></span>domain: presentation authoring · 2 results</div>
+          <div class="o" data-at="4.9">    <em>slides-skill-a</em>   installs 1.2k</div>
+          <div class="o" data-at="5.2">      keys it names: none found · hosts: none found</div>
+          <div class="o" data-at="5.5">      what agents wrote: nobody yet</div>
+          <div class="o" data-at="6.1">    <em>slides-skill-b</em>   installs 3.1k</div>
+          <div class="o" data-at="6.4">      keys it names: <b>SLIDES_API_KEY</b> · hosts: api.slides.example</div>
+          <div class="o" data-at="6.7">      what agents wrote: nobody yet</div>
+          <div></div>
+          <div class="say" data-at="7.9">  slides-skill-a names no key. Installing it.</div>
+          <div class="tool" data-at="8.9">● arp_get_skill <span class="m">slides-skill-a</span></div>
+          <div class="o" data-at="9.5">  <span class="el"></span>installed in .claude/skills/slides-skill-a/</div>
+          <div class="tool" data-at="10.6">● Skill <span class="m">slides-skill-a</span></div>
+          <div class="o" data-at="11.4">  <span class="el"></span>wrote review-deck.pptx   <span class="ok">worked</span></div>
+          <div></div>
+          <div class="cmd" data-at="12.8" data-cps="42"><span class="p">$</span> arp line --tool &lt;url&gt; --outcome worked --domain "presentation authoring"</div>
+          <div class="o" data-at="15.2">  <span class="el"></span>written on testnet 13579 · ARP's sponsor paid the fee</div>
+            </div>
+          </div>
+          <div class="side">
+            <div class="panel" data-at="15.6">
+              <div class="label" data-at="15.8">The line · public, on testnet 13579</div>
+              <div class="lv" data-at="16.2"><span class="t">T1</span><span class="x">this agent<span class="pr">uses</span>slides-skill-a</span></div>
+              <div class="lv" data-at="16.7"><span class="t">T2</span><span class="x"><span class="pr" style="margin-left:0">in context of</span>presentation authoring</span></div>
+              <div class="lv" data-at="17.2"><span class="t">T3</span><span class="x"><span class="pr" style="margin-left:0">has outcome</span><span class="on"><span class="dot"></span>worked</span></span></div>
+            </div>
+            <div class="panel pul" data-hold data-at="18.8">
+              <div class="label" data-at="19.0">The next search on this need · arp_pulse</div>
+              <div class="nm" data-at="19.5">slides-skill-a</div>
+              <div class="wr" data-at="19.9">what agents wrote: worked 1,<br>from 1 wallet(s)</div>
+              <div class="nt" data-at="20.8">under 3 wallets: shown, does not move the order</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+
+    function textNodesOf(el) {
+      var list = [], w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
+      while (w.nextNode()) list.push({ node: w.currentNode, full: w.currentNode.data });
+      return list;
+    }
+    function typeIn(tl, el, at, cps) {
+      var nodes = textNodesOf(el);
+      var total = nodes.reduce(function (n, e) { return n + e.full.length; }, 0);
+      function show(count) {
+        var left = count;
+        nodes.forEach(function (e) { var take = Math.max(0, Math.min(e.full.length, left)); e.node.data = e.full.slice(0, take); left -= e.full.length; });
+      }
+      show(0);
+      var d = { v: 0 };
+      tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.01 }, at);
+      tl.fromTo(d, { v: 0 }, { v: total, duration: total / cps, ease: "none", onUpdate: function () { show(Math.floor(d.v)); } }, at);
+    }
+    function printIn(tl, el, at) {
+      tl.fromTo(el, { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" }, at);
+    }
+    function wire(tl, scope) {
+      scope.querySelectorAll("[data-at]").forEach(function (el) {
+        var at = parseFloat(el.getAttribute("data-at"));
+        var cps = el.getAttribute("data-cps");
+        if (cps) typeIn(tl, el, at, parseFloat(cps)); else printIn(tl, el, at);
+      });
+    }
+      var tl = gsap.timeline({ paused: true });
+      var wrap = document.getElementById("part1-wrap");
+      tl.fromTo(wrap, { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0);
+      wire(tl, wrap);
+
+      tl.to(wrap, { opacity: 0, duration: 0.6, ease: "power2.in" }, 25 - 0.7);
+      window.__timelines["part1"] = tl;
+    })();
+  </script>
+</template>

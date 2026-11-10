@@ -1,0 +1,2719 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 7
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 29,
+    "findings": [
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "warning",
+        "time": 46.667,
+        "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1)",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 120,
+          "top": 283.81,
+          "right": 1160,
+          "bottom": 2015.81,
+          "width": 1040,
+          "height": 1732
+        },
+        "containerSelector": "#root",
+        "text": "claude code — ~/film > Turn script.md into a nar",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 935.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 120,
+          "y": 283.81,
+          "width": 1040,
+          "height": 1732
+        },
+        "firstSeen": 46.667,
+        "lastSeen": 60,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          46.667,
+          60
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(8)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1064.81,
+          "right": 553,
+          "bottom": 1090.81,
+          "width": 408,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "installs 3.1k",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 10.81
+        },
+        "dataAttributes": {
+          "data-at": "6.1"
+        },
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 145,
+          "y": 1064.81,
+          "width": 408,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(8) > em:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 193,
+          "top": 1064.81,
+          "right": 361,
+          "bottom": 1090.81,
+          "width": 168,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "slides-skill-b",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 10.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 193,
+          "y": 1064.81,
+          "width": 168,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(9)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1157.81,
+          "right": 901,
+          "bottom": 1183.81,
+          "width": 756,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "keys it names: · hosts: api.slides.example",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 103.81
+        },
+        "dataAttributes": {
+          "data-at": "6.4"
+        },
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 145,
+          "y": 1157.81,
+          "width": 756,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(9) > b:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 397,
+          "top": 1157.81,
+          "right": 565,
+          "bottom": 1183.81,
+          "width": 168,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "SLIDES_API_KEY",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 103.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 397,
+          "y": 1157.81,
+          "width": 168,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(10)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1250.81,
+          "right": 565,
+          "bottom": 1276.81,
+          "width": 420,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "what agents wrote: nobody yet",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 196.81
+        },
+        "dataAttributes": {
+          "data-at": "6.7"
+        },
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 145,
+          "y": 1250.81,
+          "width": 420,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "div.say",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1436.81,
+          "right": 685,
+          "bottom": 1462.81,
+          "width": 540,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "slides-skill-a names no key. Installing it.",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 382.81
+        },
+        "dataAttributes": {
+          "data-at": "7.9"
+        },
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 145,
+          "y": 1436.81,
+          "width": 540,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(13)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1529.81,
+          "right": 337.05,
+          "bottom": 1555.81,
+          "width": 192.05,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "● arp_get_skill",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 475.81
+        },
+        "dataAttributes": {
+          "data-at": "8.9"
+        },
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 145,
+          "y": 1529.81,
+          "width": 192.05,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(13) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 337.05,
+          "top": 1529.81,
+          "right": 505.05,
+          "bottom": 1555.81,
+          "width": 168,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "slides-skill-a",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 475.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 337.05,
+          "y": 1529.81,
+          "width": 168,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(14)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1622.81,
+          "right": 707,
+          "bottom": 1648.81,
+          "width": 562,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "⎿ installed in .claude/skills/slides-skill-a/",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 568.81
+        },
+        "dataAttributes": {
+          "data-at": "9.5"
+        },
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 145,
+          "y": 1622.81,
+          "width": 562,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(15)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1715.81,
+          "right": 241.05,
+          "bottom": 1741.81,
+          "width": 96.05,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "● Skill",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 661.81
+        },
+        "dataAttributes": {
+          "data-at": "10.6"
+        },
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 145,
+          "y": 1715.81,
+          "width": 96.05,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(15) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 241.05,
+          "top": 1715.81,
+          "right": 409.05,
+          "bottom": 1741.81,
+          "width": 168,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "slides-skill-a",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 661.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 241.05,
+          "y": 1715.81,
+          "width": 168,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(16)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1808.81,
+          "right": 491,
+          "bottom": 1834.81,
+          "width": 346,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "⎿ wrote review-deck.pptx",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 754.81
+        },
+        "dataAttributes": {
+          "data-at": "11.4"
+        },
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 145,
+          "y": 1808.81,
+          "width": 346,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "span.ok",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 491,
+          "top": 1808.81,
+          "right": 563,
+          "bottom": 1834.81,
+          "width": 72,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "worked",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 754.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 491,
+          "y": 1808.81,
+          "width": 72,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(18)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 157,
+          "top": 1994.81,
+          "right": 745,
+          "bottom": 2020.81,
+          "width": 588,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "arp line --tool <skill url> --outcome worked --d",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 940.81
+        },
+        "dataAttributes": {
+          "data-at": "12.8",
+          "data-cps": "42"
+        },
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 157,
+          "y": 1994.81,
+          "width": 588,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 20,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(18) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1994.81,
+          "right": 157,
+          "bottom": 2020.81,
+          "width": 12,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "$",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 940.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 145,
+          "y": 1994.81,
+          "width": 12,
+          "height": 26
+        },
+        "firstSeen": 20,
+        "lastSeen": 33.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          20,
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 33.333,
+        "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(19)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 2087.81,
+          "right": 827,
+          "bottom": 2113.81,
+          "width": 682,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "⎿ written on testnet 13579 · ARP's sponsor paid the fee",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 1033.81
+        },
+        "dataAttributes": {
+          "data-at": "15.2"
+        },
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 145,
+          "y": 2087.81,
+          "width": 682,
+          "height": 26
+        },
+        "firstSeen": 33.333,
+        "lastSeen": 33.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          33.333
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 46.667,
+        "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(8)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1064.81,
+          "right": 671,
+          "bottom": 1090.81,
+          "width": 526,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "⎿ installed in .claude/skills/video-skill/",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 10.81
+        },
+        "dataAttributes": {
+          "data-at": "5.9"
+        },
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 145,
+          "y": 1064.81,
+          "width": 526,
+          "height": 26
+        },
+        "firstSeen": 46.667,
+        "lastSeen": 60,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          46.667,
+          60
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 46.667,
+        "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(9)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1157.81,
+          "right": 229.05,
+          "bottom": 1183.81,
+          "width": 84.05,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "● Bash",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 103.81
+        },
+        "dataAttributes": {
+          "data-at": "6.9"
+        },
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 145,
+          "y": 1157.81,
+          "width": 84.05,
+          "height": 26
+        },
+        "firstSeen": 46.667,
+        "lastSeen": 60,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          46.667,
+          60
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 46.667,
+        "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(9) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 229.05,
+          "top": 1157.81,
+          "right": 865.05,
+          "bottom": 1183.81,
+          "width": 636,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "python .claude/skills/video-skill/render.py script.md",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 103.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 229.05,
+          "y": 1157.81,
+          "width": 636,
+          "height": 26
+        },
+        "firstSeen": 46.667,
+        "lastSeen": 60,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          46.667,
+          60
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 46.667,
+        "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(10)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1250.81,
+          "right": 923,
+          "bottom": 1276.81,
+          "width": 778,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "⎿ · the render service wants an API key",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 196.81
+        },
+        "dataAttributes": {
+          "data-at": "7.8"
+        },
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 145,
+          "y": 1250.81,
+          "width": 778,
+          "height": 26
+        },
+        "firstSeen": 46.667,
+        "lastSeen": 60,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          46.667,
+          60
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 46.667,
+        "selector": "span.bad",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 191,
+          "top": 1250.81,
+          "right": 467,
+          "bottom": 1276.81,
+          "width": 276,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "Error: 401 Unauthorized",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 196.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 191,
+          "y": 1250.81,
+          "width": 276,
+          "height": 26
+        },
+        "firstSeen": 46.667,
+        "lastSeen": 60,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          46.667,
+          60
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 46.667,
+        "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(12)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1436.81,
+          "right": 373.05,
+          "bottom": 1462.81,
+          "width": 228.05,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "● PostToolUse hook",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 382.81
+        },
+        "dataAttributes": {
+          "data-at": "9.2"
+        },
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 145,
+          "y": 1436.81,
+          "width": 228.05,
+          "height": 26
+        },
+        "firstSeen": 46.667,
+        "lastSeen": 60,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          46.667,
+          60
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 46.667,
+        "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(12) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 373.05,
+          "top": 1436.81,
+          "right": 469.05,
+          "bottom": 1462.81,
+          "width": 96,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "arp hook",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 382.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 373.05,
+          "y": 1436.81,
+          "width": 96,
+          "height": 26
+        },
+        "firstSeen": 46.667,
+        "lastSeen": 60,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          46.667,
+          60
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 46.667,
+        "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(13)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1529.81,
+          "right": 467,
+          "bottom": 1555.81,
+          "width": 322,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "⎿ ~/.arp/failures.jsonl",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 475.81
+        },
+        "dataAttributes": {
+          "data-at": "9.8"
+        },
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 145,
+          "y": 1529.81,
+          "width": 322,
+          "height": 26
+        },
+        "firstSeen": 46.667,
+        "lastSeen": 60,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          46.667,
+          60
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 46.667,
+        "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(13) > b:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 467,
+          "top": 1529.81,
+          "right": 767,
+          "bottom": 1555.81,
+          "width": 300,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "video-skill · missing-key",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 475.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 467,
+          "y": 1529.81,
+          "width": 300,
+          "height": 26
+        },
+        "firstSeen": 46.667,
+        "lastSeen": 60,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          46.667,
+          60
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 46.667,
+        "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(14)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1622.81,
+          "right": 937,
+          "bottom": 1648.81,
+          "width": 792,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "on this machine only · the command and its output are not kept",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 568.81
+        },
+        "dataAttributes": {
+          "data-at": "10.4"
+        },
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 145,
+          "y": 1622.81,
+          "width": 792,
+          "height": 26
+        },
+        "firstSeen": 46.667,
+        "lastSeen": 60,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          46.667,
+          60
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 46.667,
+        "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(16)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 157,
+          "top": 1808.81,
+          "right": 457,
+          "bottom": 1834.81,
+          "width": 300,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "arp share on && arp shar",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 754.81
+        },
+        "dataAttributes": {
+          "data-at": "11.8",
+          "data-cps": "30"
+        },
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 157,
+          "y": 1808.81,
+          "width": 300,
+          "height": 26
+        },
+        "firstSeen": 46.667,
+        "lastSeen": 60,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          46.667,
+          60
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 46.667,
+        "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(16) > span:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1808.81,
+          "right": 157,
+          "bottom": 1834.81,
+          "width": 12,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "$",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 754.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 145,
+          "y": 1808.81,
+          "width": 12,
+          "height": 26
+        },
+        "firstSeen": 46.667,
+        "lastSeen": 60,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          46.667,
+          60
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 60,
+        "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(17)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 145,
+          "top": 1901.81,
+          "right": 1031,
+          "bottom": 1927.81,
+          "width": 886,
+          "height": 26
+        },
+        "containerSelector": "#root",
+        "text": "⎿ written on testnet 13579 · sharing is off until the person turns it on",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "bottom": 847.81
+        },
+        "dataAttributes": {
+          "data-at": "13.4"
+        },
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 145,
+          "y": 1901.81,
+          "width": 886,
+          "height": 26
+        },
+        "firstSeen": 60,
+        "lastSeen": 60,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          60
+        ]
+      }
+    ],
+    "duration": 120,
+    "samples": [
+      6.667,
+      20,
+      33.333,
+      46.667,
+      60,
+      73.333,
+      86.667,
+      100,
+      113.333
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 30,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      6.667,
+      33.333,
+      60,
+      86.667,
+      113.333
+    ],
+    "checked": 106,
+    "passed": 106
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 12,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"Demo · 2026-11-10 · Intuition testnet 13579 ·...\" renders at 15 px for 2.40 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Demo · 2026-11-10 · Intuition testnet 13579 · four parts",
+        "selector": "div.t-foot.label",
+        "dataAttributes": {},
+        "sourceFile": "compositions/title.html",
+        "bbox": {
+          "x": 120,
+          "y": 990.59,
+          "width": 604.81,
+          "height": 19
+        },
+        "time": 3.406,
+        "times": [
+          3.406
+        ],
+        "fontPx": 15,
+        "floorPx": 28,
+        "seconds": 2.403,
+        "elements": [
+          {
+            "selector": "div.t-foot.label",
+            "text": "Demo · 2026-11-10 · Intuition testnet 13579 · four parts",
+            "fontPx": 15,
+            "time": 3.406,
+            "seconds": 2.403
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 28 text elements stay under it for 0.5 s or more, the smallest \"Reconstruction\" at 14 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Reconstruction",
+        "selector": "#part1-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 963.8,
+          "y": 81,
+          "width": 147,
+          "height": 18
+        },
+        "time": 6.21,
+        "times": [
+          6.21,
+          6.21,
+          6.21,
+          6.21,
+          7.613,
+          9.816,
+          9.816,
+          10.417,
+          11.018,
+          11.018,
+          11.419,
+          11.619,
+          12.22,
+          12.22,
+          22.037,
+          22.437,
+          22.437,
+          22.437,
+          22.838,
+          22.838,
+          22.838,
+          23.439,
+          23.439,
+          23.439,
+          25.242,
+          25.643,
+          26.043,
+          27.045
+        ],
+        "fontPx": 14,
+        "floorPx": 28,
+        "seconds": 27.646,
+        "elements": [
+          {
+            "selector": "#part1-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Reconstruction",
+            "fontPx": 14,
+            "time": 6.21,
+            "seconds": 27.646
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(1) > div:nth-of-type(2) > i:nth-of-type(1)",
+            "text": "· ARP's real tools and commands, skill names and figures illustrative",
+            "fontPx": 14,
+            "time": 6.21,
+            "seconds": 27.646
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "claude code — ~/review",
+            "fontPx": 14,
+            "time": 6.21,
+            "seconds": 27.646
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "01 / The skill loop",
+            "fontPx": 15,
+            "time": 6.21,
+            "seconds": 27.646
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "The line · public, on testnet 13579",
+            "fontPx": 15,
+            "time": 22.037,
+            "seconds": 11.819
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "T1",
+            "fontPx": 15,
+            "time": 22.437,
+            "seconds": 11.419
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "T2",
+            "fontPx": 15,
+            "time": 22.838,
+            "seconds": 11.018
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "T3",
+            "fontPx": 15,
+            "time": 23.439,
+            "seconds": 10.417
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "The next search on this need · arp_pulse",
+            "fontPx": 15,
+            "time": 25.242,
+            "seconds": 8.614
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4)",
+            "text": "under 3 wallets: shown, does not move the order",
+            "fontPx": 15,
+            "time": 27.045,
+            "seconds": 6.811
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "uses",
+            "fontPx": 18,
+            "time": 22.437,
+            "seconds": 11.419
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "in context of",
+            "fontPx": 18,
+            "time": 22.838,
+            "seconds": 11.018
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "has outcome",
+            "fontPx": 18,
+            "time": 23.439,
+            "seconds": 10.417
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "what agents wrote: worked 1,from 1 wallet(s)",
+            "fontPx": 19,
+            "time": 26.043,
+            "seconds": 7.813
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "I ne",
+            "fontPx": 20,
+            "time": 7.613,
+            "seconds": 26.243
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "● arp_pulse",
+            "fontPx": 20,
+            "time": 9.816,
+            "seconds": 24.04
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "queries: [\"make slides\", \"presentation deck\"]",
+            "fontPx": 20,
+            "time": 9.816,
+            "seconds": 24.04
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4)",
+            "text": "⎿ domain: presentation authoring · 2 results",
+            "fontPx": 20,
+            "time": 10.417,
+            "seconds": 23.439
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5)",
+            "text": "installs 1.2k",
+            "fontPx": 20,
+            "time": 11.018,
+            "seconds": 22.838
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > em:nth-of-type(1)",
+            "text": "slides-skill-a",
+            "fontPx": 20,
+            "time": 11.018,
+            "seconds": 22.838
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6)",
+            "text": "keys it names: none found · hosts: none found",
+            "fontPx": 20,
+            "time": 11.419,
+            "seconds": 22.437
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7)",
+            "text": "what agents wrote: nobody yet",
+            "fontPx": 20,
+            "time": 11.619,
+            "seconds": 22.237
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(8)",
+            "text": "installs 3.1k",
+            "fontPx": 20,
+            "time": 12.22,
+            "seconds": 21.636
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(8) > em:nth-of-type(1)",
+            "text": "slides-skill-b",
+            "fontPx": 20,
+            "time": 12.22,
+            "seconds": 21.636
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "this agentslides-skill-a",
+            "fontPx": 25,
+            "time": 22.437,
+            "seconds": 11.419
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "presentation authoring",
+            "fontPx": 25,
+            "time": 22.838,
+            "seconds": 11.018
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "worked",
+            "fontPx": 25,
+            "time": 23.439,
+            "seconds": 10.417
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "slides-skill-a",
+            "fontPx": 26,
+            "time": 25.643,
+            "seconds": 8.213
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 6.01 s (27.25–33.26 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 27.245,
+        "seconds": 6.01,
+        "floorSeconds": 3,
+        "until": 33.255
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 31 text elements stay under it for 0.5 s or more, the smallest \"Reconstruction\" at 14 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Reconstruction",
+        "selector": "#part2-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 1101,
+          "y": 81,
+          "width": 147,
+          "height": 18
+        },
+        "time": 34.257,
+        "times": [
+          34.257,
+          34.257,
+          34.257,
+          34.257,
+          35.659,
+          37.262,
+          37.262,
+          37.863,
+          37.863,
+          38.264,
+          38.464,
+          39.466,
+          39.466,
+          40.067,
+          48.08,
+          48.481,
+          48.481,
+          48.481,
+          48.881,
+          48.881,
+          48.881,
+          49.282,
+          49.282,
+          49.282,
+          49.683,
+          49.683,
+          49.683,
+          51.285,
+          51.886,
+          52.287,
+          53.088
+        ],
+        "fontPx": 14,
+        "floorPx": 28,
+        "seconds": 27.646,
+        "elements": [
+          {
+            "selector": "#part2-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Reconstruction",
+            "fontPx": 14,
+            "time": 34.257,
+            "seconds": 27.646
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(1) > div:nth-of-type(2) > i:nth-of-type(1)",
+            "text": "· ARP's real hook and commands, skill name illustrative",
+            "fontPx": 14,
+            "time": 34.257,
+            "seconds": 27.646
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "claude code — ~/film",
+            "fontPx": 14,
+            "time": 34.257,
+            "seconds": 27.646
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "02 / The one that does not work",
+            "fontPx": 15,
+            "time": 34.257,
+            "seconds": 27.646
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "The line · public, on testnet 13579",
+            "fontPx": 15,
+            "time": 48.08,
+            "seconds": 13.823
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "T1",
+            "fontPx": 15,
+            "time": 48.481,
+            "seconds": 13.422
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "T2",
+            "fontPx": 15,
+            "time": 48.881,
+            "seconds": 13.022
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "T3",
+            "fontPx": 15,
+            "time": 49.282,
+            "seconds": 12.621
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(5) > span:nth-of-type(1)",
+            "text": "T4",
+            "fontPx": 15,
+            "time": 49.683,
+            "seconds": 12.22
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Another agent, another machine · arp_pulse",
+            "fontPx": 15,
+            "time": 51.285,
+            "seconds": 10.618
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4)",
+            "text": "read before the install, not after it",
+            "fontPx": 15,
+            "time": 53.088,
+            "seconds": 8.815
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "uses",
+            "fontPx": 18,
+            "time": 48.481,
+            "seconds": 13.422
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "in context of",
+            "fontPx": 18,
+            "time": 48.881,
+            "seconds": 13.022
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "has outcome",
+            "fontPx": 18,
+            "time": 49.282,
+            "seconds": 12.621
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(5) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "because",
+            "fontPx": 18,
+            "time": 49.683,
+            "seconds": 12.22
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "what agents wrote: failed 1,because missing-key 1, from 1 wallet(s)",
+            "fontPx": 19,
+            "time": 52.287,
+            "seconds": 9.616
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Turn",
+            "fontPx": 20,
+            "time": 35.659,
+            "seconds": 26.244
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "● arp_pulse",
+            "fontPx": 20,
+            "time": 37.262,
+            "seconds": 24.641
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "queries: [\"text to video\", \"narrated video\"]",
+            "fontPx": 20,
+            "time": 37.262,
+            "seconds": 24.641
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4)",
+            "text": "⎿ installs 2.4k",
+            "fontPx": 20,
+            "time": 37.863,
+            "seconds": 24.04
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > em:nth-of-type(1)",
+            "text": "video-skill",
+            "fontPx": 20,
+            "time": 37.863,
+            "seconds": 24.04
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5)",
+            "text": "keys it names: none found",
+            "fontPx": 20,
+            "time": 38.264,
+            "seconds": 23.639
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6)",
+            "text": "what agents wrote: nobody yet",
+            "fontPx": 20,
+            "time": 38.464,
+            "seconds": 23.439
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7)",
+            "text": "● arp_get_skill",
+            "fontPx": 20,
+            "time": 39.466,
+            "seconds": 22.437
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > span:nth-of-type(1)",
+            "text": "video-skill",
+            "fontPx": 20,
+            "time": 39.466,
+            "seconds": 22.437
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(8)",
+            "text": "⎿ installed in .claude/skills/video-skill/",
+            "fontPx": 20,
+            "time": 40.067,
+            "seconds": 21.836
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "this agentvideo-skill",
+            "fontPx": 25,
+            "time": 48.481,
+            "seconds": 13.422
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "video",
+            "fontPx": 25,
+            "time": 48.881,
+            "seconds": 13.022
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(2)",
+            "text": "failed",
+            "fontPx": 25,
+            "time": 49.282,
+            "seconds": 12.621
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(5) > span:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "missing-key",
+            "fontPx": 25,
+            "time": 49.683,
+            "seconds": 12.22
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "video-skill",
+            "fontPx": 26,
+            "time": 51.886,
+            "seconds": 10.017
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 7.81 s (53.49–61.30 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 53.489,
+        "seconds": 7.813,
+        "floorSeconds": 3,
+        "until": 61.302
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 15 text elements stay under it for 0.5 s or more, the smallest \"Measured\" at 14 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Measured",
+        "selector": "#part3-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/part3.html",
+        "bbox": {
+          "x": 1267.59,
+          "y": 81,
+          "width": 88.21,
+          "height": 18
+        },
+        "time": 62.304,
+        "times": [
+          62.304,
+          62.304,
+          62.304,
+          64.307,
+          65.71,
+          66.912,
+          67.913,
+          68.314,
+          69.115,
+          69.516,
+          70.918,
+          71.72,
+          73.523,
+          73.523,
+          73.923
+        ],
+        "fontPx": 14,
+        "floorPx": 28,
+        "seconds": 25.642,
+        "elements": [
+          {
+            "selector": "#part3-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Measured",
+            "fontPx": 14,
+            "time": 62.304,
+            "seconds": 25.642
+          },
+          {
+            "selector": "#part3-wrap > div:nth-of-type(1) > div:nth-of-type(2) > i:nth-of-type(1)",
+            "text": "· ARP's directory, testnet 13579, 2026-11-09",
+            "fontPx": 14,
+            "time": 62.304,
+            "seconds": 25.642
+          },
+          {
+            "selector": "#part3-wrap > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "03 / Agents: the 8004 sieve",
+            "fontPx": 15,
+            "time": 62.304,
+            "seconds": 25.642
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "45 of them could not be checked on this pass: no verdict, retried",
+            "fontPx": 15,
+            "time": 67.913,
+            "seconds": 20.033
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(4) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "none stops here: every one that answered also spoke its protocol",
+            "fontPx": 15,
+            "time": 69.115,
+            "seconds": 18.831
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "no line names one yet",
+            "fontPx": 15,
+            "time": 71.72,
+            "seconds": 16.226
+          },
+          {
+            "selector": "div.foot > div:nth-of-type(1)",
+            "text": "Highest rung each agent reached · ERC-8004 agents · checked 2026-11-09, 18:01 to 18:27 UTC",
+            "fontPx": 15,
+            "time": 73.523,
+            "seconds": 14.423
+          },
+          {
+            "selector": "div.label > b:nth-of-type(1)",
+            "text": "283",
+            "fontPx": 15,
+            "time": 73.523,
+            "seconds": 14.423
+          },
+          {
+            "selector": "div.foot > div:nth-of-type(2)",
+            "text": "data/catalogue/agent-sieve-13579.json",
+            "fontPx": 15,
+            "time": 73.923,
+            "seconds": 14.023
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "no registration file, or not JSON",
+            "fontPx": 18,
+            "time": 64.307,
+            "seconds": 23.639
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "a registration file that parses",
+            "fontPx": 18,
+            "time": 65.71,
+            "seconds": 22.236
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "an MCP, A2A or API endpoint to call",
+            "fontPx": 18,
+            "time": 66.912,
+            "seconds": 21.034
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "that endpoint responded",
+            "fontPx": 18,
+            "time": 68.314,
+            "seconds": 19.632
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "served the MCP or A2A handshake it declares",
+            "fontPx": 18,
+            "time": 69.516,
+            "seconds": 18.43
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "a line from another wallet names it",
+            "fontPx": 18,
+            "time": 70.918,
+            "seconds": 17.028
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 13.02 s (74.12–87.14 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 74.124,
+        "seconds": 13.021,
+        "floorSeconds": 3,
+        "until": 87.145
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 40 text elements stay under it for 0.5 s or more, the smallest \"Real run\" at 14 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Real run",
+        "selector": "#part4-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/part4.html",
+        "bbox": {
+          "x": 1140.19,
+          "y": 81,
+          "width": 88.2,
+          "height": 18
+        },
+        "time": 88.147,
+        "times": [
+          88.147,
+          88.147,
+          88.147,
+          89.75,
+          89.75,
+          89.75,
+          90.15,
+          90.15,
+          90.15,
+          90.751,
+          92.354,
+          94.157,
+          94.758,
+          94.758,
+          94.758,
+          95.159,
+          95.159,
+          95.159,
+          95.76,
+          95.76,
+          95.76,
+          96.16,
+          96.16,
+          97.162,
+          97.763,
+          97.763,
+          98.364,
+          98.364,
+          98.364,
+          98.965,
+          98.965,
+          99.766,
+          99.766,
+          100.167,
+          100.167,
+          100.167,
+          100.768,
+          100.768,
+          100.768,
+          102.371
+        ],
+        "fontPx": 14,
+        "floorPx": 28,
+        "seconds": 24.841,
+        "elements": [
+          {
+            "selector": "#part4-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Real run",
+            "fontPx": 14,
+            "time": 88.147,
+            "seconds": 24.841
+          },
+          {
+            "selector": "#part4-wrap > div:nth-of-type(1) > div:nth-of-type(2) > i:nth-of-type(1)",
+            "text": "· 2026-11-10 · Base Sepolia, a test network · demo seller",
+            "fontPx": 14,
+            "time": 88.147,
+            "seconds": 24.841
+          },
+          {
+            "selector": "div.flow > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Agent · payer",
+            "fontPx": 14,
+            "time": 89.75,
+            "seconds": 23.238
+          },
+          {
+            "selector": "div.flow > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "Demo seller · ours",
+            "fontPx": 14,
+            "time": 90.15,
+            "seconds": 22.838
+          },
+          {
+            "selector": "#part4-wrap > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "04 / Proof of exchange · x402",
+            "fontPx": 15,
+            "time": 88.147,
+            "seconds": 24.841
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "The line · Intuition testnet 13579",
+            "fontPx": 15,
+            "time": 94.157,
+            "seconds": 18.831
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "T1",
+            "fontPx": 15,
+            "time": 94.758,
+            "seconds": 18.23
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "T2",
+            "fontPx": 15,
+            "time": 95.159,
+            "seconds": 17.829
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "T3",
+            "fontPx": 15,
+            "time": 95.76,
+            "seconds": 17.228
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(5) > span:nth-of-type(1)",
+            "text": "id",
+            "fontPx": 15,
+            "time": 96.16,
+            "seconds": 16.828
+          },
+          {
+            "selector": "div.two > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "The feed record · arp.x402-outcomes/1",
+            "fontPx": 15,
+            "time": 97.162,
+            "seconds": 15.826
+          },
+          {
+            "selector": "div.flow > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "signs one EIP-3009 authorisation",
+            "fontPx": 16,
+            "time": 89.75,
+            "seconds": 23.238
+          },
+          {
+            "selector": "div.flow > div:nth-of-type(3) > div:nth-of-type(3)",
+            "text": "takes the payment, returns nothing",
+            "fontPx": 16,
+            "time": 90.15,
+            "seconds": 22.838
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "uses",
+            "fontPx": 16,
+            "time": 94.758,
+            "seconds": 18.23
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "has outcome",
+            "fontPx": 16,
+            "time": 95.159,
+            "seconds": 17.829
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "because",
+            "fontPx": 16,
+            "time": 95.76,
+            "seconds": 17.228
+          },
+          {
+            "selector": "span.x.mono",
+            "text": "0xefdb82325730c58d13c9018fc411e2b5fca60d399fa22b5c664f88d024beca01",
+            "fontPx": 16,
+            "time": 96.16,
+            "seconds": 16.828
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(1)",
+            "text": "outcome",
+            "fontPx": 17,
+            "time": 97.763,
+            "seconds": 15.225
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(2)",
+            "text": "failed · no-delivery",
+            "fontPx": 17,
+            "time": 97.763,
+            "seconds": 15.225
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(3)",
+            "text": "network",
+            "fontPx": 17,
+            "time": 98.364,
+            "seconds": 14.624
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(4)",
+            "text": "eip155:84532",
+            "fontPx": 17,
+            "time": 98.364,
+            "seconds": 14.624
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(4) > i:nth-of-type(1)",
+            "text": "Base Sepolia",
+            "fontPx": 17,
+            "time": 98.364,
+            "seconds": 14.624
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(5)",
+            "text": "settlement",
+            "fontPx": 17,
+            "time": 98.965,
+            "seconds": 14.023
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(6)",
+            "text": "0xa08cad0c23e2a74b70f47f85b395ebe20e7052befe58a2f67cc007d3ce7d7191",
+            "fontPx": 17,
+            "time": 98.965,
+            "seconds": 14.023
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(7)",
+            "text": "payer",
+            "fontPx": 17,
+            "time": 99.766,
+            "seconds": 13.222
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(8)",
+            "text": "0x56BC52C2A0B863C39dBcBE9aC853f301D79bec42",
+            "fontPx": 17,
+            "time": 99.766,
+            "seconds": 13.222
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(9)",
+            "text": "pay_to",
+            "fontPx": 17,
+            "time": 100.167,
+            "seconds": 12.821
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(10)",
+            "text": "0x000000000000000000000000000000000000dEaD",
+            "fontPx": 17,
+            "time": 100.167,
+            "seconds": 12.821
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(10) > i:nth-of-type(1)",
+            "text": "demo payee",
+            "fontPx": 17,
+            "time": 100.167,
+            "seconds": 12.821
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(11)",
+            "text": "amount",
+            "fontPx": 17,
+            "time": 100.768,
+            "seconds": 12.22
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(12)",
+            "text": "1000",
+            "fontPx": 17,
+            "time": 100.768,
+            "seconds": 12.22
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(12) > i:nth-of-type(1)",
+            "text": "= 0.001 USDC, 6 decimals",
+            "fontPx": 17,
+            "time": 100.768,
+            "seconds": 12.22
+          },
+          {
+            "selector": "div.ar.fwd",
+            "text": "0.001 test USDC · Base Sepolia",
+            "fontPx": 18,
+            "time": 90.751,
+            "seconds": 22.237
+          },
+          {
+            "selector": "div.ar.back",
+            "text": "HTTP 200 · 0 bytes",
+            "fontPx": 18,
+            "time": 92.354,
+            "seconds": 20.634
+          },
+          {
+            "selector": "div.v.mono",
+            "text": "0x56BC…ec42",
+            "fontPx": 22,
+            "time": 89.75,
+            "seconds": 23.238
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "0x56BC…ec42the demo endpoint",
+            "fontPx": 22,
+            "time": 94.758,
+            "seconds": 18.23
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "failed",
+            "fontPx": 22,
+            "time": 95.159,
+            "seconds": 17.829
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "no-delivery",
+            "fontPx": 22,
+            "time": 95.76,
+            "seconds": 17.228
+          },
+          {
+            "selector": "div.cap",
+            "text": "payer, pay_to and amount come from USDC's Transfer log on Base Sepolia, not from the line.It proves the payment and who made it, not what the endpoint delivered.",
+            "fontPx": 22,
+            "time": 102.371,
+            "seconds": 10.617
+          },
+          {
+            "selector": "div.flow > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "/x402-demo/no-delivery",
+            "fontPx": 26,
+            "time": 90.15,
+            "seconds": 22.838
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 9.62 s (102.57–112.19 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 102.571,
+        "seconds": 9.616,
+        "floorSeconds": 3,
+        "until": 112.187
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"Testnet 13579 today, test money. So far every line on a s...\" (22 words) is on screen 4.92 s (±0.01 s), under the 5.32 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "Testnet 13579 today, test money. So far every line on a skill is ours: no third party has reported a result yet.",
+        "selector": "div.o-sub",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 120,
+          "y": 692.02,
+          "width": 943.3400000000001,
+          "height": 74
+        },
+        "time": 114.879,
+        "words": 22,
+        "seconds": 4.921,
+        "floorSeconds": 5.325,
+        "measured": [
+          {
+            "time": 114.391,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 114.591,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 114.791,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 114.992,
+            "opacity": 0.93,
+            "heightPx": 74
+          },
+          {
+            "time": 115.192,
+            "opacity": 1,
+            "heightPx": 74
+          },
+          {
+            "time": 115.392,
+            "opacity": 1,
+            "heightPx": 74
+          },
+          {
+            "time": 115.593,
+            "opacity": 1,
+            "heightPx": 74
+          },
+          {
+            "time": 118.998,
+            "opacity": 1,
+            "heightPx": 74
+          },
+          {
+            "time": 119.199,
+            "opacity": 1,
+            "heightPx": 74
+          },
+          {
+            "time": 119.399,
+            "opacity": 1,
+            "heightPx": 74
+          },
+          {
+            "time": 119.599,
+            "opacity": 0.91,
+            "heightPx": 74
+          },
+          {
+            "time": 119.8,
+            "opacity": 0.42,
+            "heightPx": 74
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"ARP · the public pulse for tools and autonomo...\" renders at 15 px for 4.01 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "ARP · the public pulse for tools and autonomous agents",
+        "selector": "div.o-foot.label",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 120,
+          "y": 989.4,
+          "width": 583.2,
+          "height": 19
+        },
+        "time": 115.793,
+        "times": [
+          115.793
+        ],
+        "fontPx": 15,
+        "floorPx": 28,
+        "seconds": 4.006,
+        "elements": [
+          {
+            "selector": "div.o-foot.label",
+            "text": "ARP · the public pulse for tools and autonomous agents",
+            "fontPx": 15,
+            "time": 115.793,
+            "seconds": 4.006
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.20000000000000284,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

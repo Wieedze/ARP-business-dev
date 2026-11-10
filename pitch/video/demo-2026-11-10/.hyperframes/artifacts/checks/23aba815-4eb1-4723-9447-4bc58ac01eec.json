@@ -1,0 +1,1398 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 7
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 112,
+    "samples": [
+      6.222,
+      18.667,
+      31.111,
+      43.556,
+      56,
+      68.444,
+      80.889,
+      93.333,
+      105.778
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      6.222,
+      31.111,
+      56,
+      80.889,
+      105.778
+    ],
+    "checked": 19,
+    "passed": 19
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"Demo · 2026-11-10 · Intuition testnet 13579 ·...\" renders at 17 px for 3.36 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Demo · 2026-11-10 · Intuition testnet 13579 · four parts",
+        "selector": "div.t-foot.label",
+        "dataAttributes": {},
+        "sourceFile": "compositions/title.html",
+        "bbox": {
+          "x": 120,
+          "y": 987.59,
+          "width": 685.45,
+          "height": 22
+        },
+        "time": 2.618,
+        "times": [
+          2.618
+        ],
+        "fontPx": 17,
+        "floorPx": 28,
+        "seconds": 3.365,
+        "elements": [
+          {
+            "selector": "div.t-foot.label",
+            "text": "Demo · 2026-11-10 · Intuition testnet 13579 · four parts",
+            "fontPx": 17,
+            "time": 2.618,
+            "seconds": 3.365
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 42 text elements stay under it for 0.5 s or more, the smallest \"Reconstruction\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Reconstruction",
+        "selector": "#part1-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/part1.html",
+        "bbox": {
+          "x": 846.17,
+          "y": 81,
+          "width": 168.02,
+          "height": 21
+        },
+        "time": 6.17,
+        "times": [
+          6.17,
+          6.17,
+          6.17,
+          6.17,
+          7.666,
+          9.723,
+          9.723,
+          10.471,
+          11.032,
+          11.032,
+          11.406,
+          11.593,
+          12.341,
+          12.341,
+          12.528,
+          12.528,
+          12.902,
+          14.023,
+          15.145,
+          15.145,
+          15.706,
+          16.828,
+          16.828,
+          17.576,
+          17.576,
+          18.885,
+          19.072,
+          21.316,
+          21.876,
+          22.437,
+          22.437,
+          22.437,
+          22.811,
+          22.811,
+          22.811,
+          23.372,
+          23.372,
+          23.372,
+          25.242,
+          25.616,
+          25.99,
+          26.925
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 24.681,
+        "elements": [
+          {
+            "selector": "#part1-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Reconstruction",
+            "fontPx": 16,
+            "time": 6.17,
+            "seconds": 24.681
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(1) > div:nth-of-type(2) > i:nth-of-type(1)",
+            "text": "· ARP's real tools and commands, skill names and figures illustrative",
+            "fontPx": 16,
+            "time": 6.17,
+            "seconds": 24.681
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "claude code — ~/review",
+            "fontPx": 16,
+            "time": 6.17,
+            "seconds": 24.681
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "01 / The skill loop",
+            "fontPx": 17,
+            "time": 6.17,
+            "seconds": 24.681
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "The line · public, on testnet 13579",
+            "fontPx": 17,
+            "time": 21.876,
+            "seconds": 8.975
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "T1",
+            "fontPx": 17,
+            "time": 22.437,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "T2",
+            "fontPx": 17,
+            "time": 22.811,
+            "seconds": 8.04
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "T3",
+            "fontPx": 17,
+            "time": 23.372,
+            "seconds": 7.479
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "The next search on this need · arp_pulse",
+            "fontPx": 17,
+            "time": 25.242,
+            "seconds": 5.609
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4)",
+            "text": "under 3 wallets: shown, does not move the order",
+            "fontPx": 17,
+            "time": 26.925,
+            "seconds": 3.926
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "uses",
+            "fontPx": 18,
+            "time": 22.437,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "in context of",
+            "fontPx": 18,
+            "time": 22.811,
+            "seconds": 8.04
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "has outcome",
+            "fontPx": 18,
+            "time": 23.372,
+            "seconds": 7.479
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "what agents wrote: worked 1,from 1 wallet(s)",
+            "fontPx": 19,
+            "time": 25.99,
+            "seconds": 4.861
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "I nee",
+            "fontPx": 21,
+            "time": 7.666,
+            "seconds": 23.185
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "● arp_pulse",
+            "fontPx": 21,
+            "time": 9.723,
+            "seconds": 21.128
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "queries: [\"make slides\", \"presentation deck\"]",
+            "fontPx": 21,
+            "time": 9.723,
+            "seconds": 21.128
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "⎿ domain: presentation authoring · 2 results",
+            "fontPx": 21,
+            "time": 10.471,
+            "seconds": 20.38
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4)",
+            "text": "installs 1.2k",
+            "fontPx": 21,
+            "time": 11.032,
+            "seconds": 19.819
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > em:nth-of-type(1)",
+            "text": "slides-skill-a",
+            "fontPx": 21,
+            "time": 11.032,
+            "seconds": 19.819
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5)",
+            "text": "keys it names: none found · hosts: none found",
+            "fontPx": 21,
+            "time": 11.406,
+            "seconds": 19.445
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6)",
+            "text": "what agents wrote: nobody yet",
+            "fontPx": 21,
+            "time": 11.593,
+            "seconds": 19.258
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7)",
+            "text": "installs 3.1k",
+            "fontPx": 21,
+            "time": 12.341,
+            "seconds": 18.51
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > em:nth-of-type(1)",
+            "text": "slides-skill-b",
+            "fontPx": 21,
+            "time": 12.341,
+            "seconds": 18.51
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(8)",
+            "text": "keys it names: · hosts: api.slides.example",
+            "fontPx": 21,
+            "time": 12.528,
+            "seconds": 18.323
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(8) > b:nth-of-type(1)",
+            "text": "SLIDES_API_KEY",
+            "fontPx": 21,
+            "time": 12.528,
+            "seconds": 18.323
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(9)",
+            "text": "what agents wrote: nobody yet",
+            "fontPx": 21,
+            "time": 12.902,
+            "seconds": 17.949
+          },
+          {
+            "selector": "div.say",
+            "text": "slides-skill-a names no key. Installing it.",
+            "fontPx": 21,
+            "time": 14.023,
+            "seconds": 16.828
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(12)",
+            "text": "● arp_get_skill",
+            "fontPx": 21,
+            "time": 15.145,
+            "seconds": 15.706
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(12) > span:nth-of-type(1)",
+            "text": "slides-skill-a",
+            "fontPx": 21,
+            "time": 15.145,
+            "seconds": 15.706
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(13)",
+            "text": "⎿ installed in .claude/skills/slides-skill-a/",
+            "fontPx": 21,
+            "time": 15.706,
+            "seconds": 15.145
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(14)",
+            "text": "● Skill",
+            "fontPx": 21,
+            "time": 16.828,
+            "seconds": 14.023
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(14) > span:nth-of-type(1)",
+            "text": "slides-skill-a",
+            "fontPx": 21,
+            "time": 16.828,
+            "seconds": 14.023
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(15)",
+            "text": "⎿ wrote review-deck.pptx",
+            "fontPx": 21,
+            "time": 17.576,
+            "seconds": 13.275
+          },
+          {
+            "selector": "span.ok",
+            "text": "worked",
+            "fontPx": 21,
+            "time": 17.576,
+            "seconds": 13.275
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(17) > span:nth-of-type(1)",
+            "text": "$",
+            "fontPx": 21,
+            "time": 18.885,
+            "seconds": 11.966
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(17)",
+            "text": "arp line",
+            "fontPx": 21,
+            "time": 19.072,
+            "seconds": 11.779
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(18)",
+            "text": "⎿ written on testnet 13579 · ARP's sponsor paid the fee",
+            "fontPx": 21,
+            "time": 21.316,
+            "seconds": 9.535
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "this agentslides-skill-a",
+            "fontPx": 25,
+            "time": 22.437,
+            "seconds": 8.414
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "presentation authoring",
+            "fontPx": 25,
+            "time": 22.811,
+            "seconds": 8.04
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "worked",
+            "fontPx": 25,
+            "time": 23.372,
+            "seconds": 7.479
+          },
+          {
+            "selector": "#part1-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "slides-skill-a",
+            "fontPx": 26,
+            "time": 25.616,
+            "seconds": 5.235
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 43 text elements stay under it for 0.5 s or more, the smallest \"Reconstruction\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Reconstruction",
+        "selector": "#part2-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/part2.html",
+        "bbox": {
+          "x": 1002.97,
+          "y": 81,
+          "width": 168.01,
+          "height": 21
+        },
+        "time": 31.225,
+        "times": [
+          31.225,
+          31.225,
+          31.225,
+          31.225,
+          32.534,
+          34.217,
+          34.217,
+          34.778,
+          34.778,
+          35.152,
+          35.526,
+          36.461,
+          36.461,
+          37.022,
+          38.144,
+          38.144,
+          38.891,
+          38.891,
+          40.387,
+          40.387,
+          40.948,
+          40.948,
+          41.509,
+          43.005,
+          43.005,
+          44.501,
+          45.062,
+          45.436,
+          45.436,
+          45.436,
+          45.81,
+          45.81,
+          45.81,
+          46.184,
+          46.184,
+          46.184,
+          46.745,
+          46.745,
+          46.745,
+          48.427,
+          48.801,
+          49.175,
+          50.11
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 24.682,
+        "elements": [
+          {
+            "selector": "#part2-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Reconstruction",
+            "fontPx": 16,
+            "time": 31.225,
+            "seconds": 24.682
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(1) > div:nth-of-type(2) > i:nth-of-type(1)",
+            "text": "· ARP's real hook and commands, skill name illustrative",
+            "fontPx": 16,
+            "time": 31.225,
+            "seconds": 24.682
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "claude code — ~/film",
+            "fontPx": 16,
+            "time": 31.225,
+            "seconds": 24.682
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "02 / The one that does not work",
+            "fontPx": 17,
+            "time": 31.225,
+            "seconds": 24.682
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "The line · public, on testnet 13579",
+            "fontPx": 17,
+            "time": 45.062,
+            "seconds": 10.845
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "T1",
+            "fontPx": 17,
+            "time": 45.436,
+            "seconds": 10.471
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "T2",
+            "fontPx": 17,
+            "time": 45.81,
+            "seconds": 10.097
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "T3",
+            "fontPx": 17,
+            "time": 46.184,
+            "seconds": 9.723
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(5) > span:nth-of-type(1)",
+            "text": "T4",
+            "fontPx": 17,
+            "time": 46.745,
+            "seconds": 9.162
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Another agent, another machine · arp_pulse",
+            "fontPx": 17,
+            "time": 48.427,
+            "seconds": 7.48
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4)",
+            "text": "read before the install, not after it",
+            "fontPx": 17,
+            "time": 50.11,
+            "seconds": 5.797
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "uses",
+            "fontPx": 18,
+            "time": 45.436,
+            "seconds": 10.471
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "in context of",
+            "fontPx": 18,
+            "time": 45.81,
+            "seconds": 10.097
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "has outcome",
+            "fontPx": 18,
+            "time": 46.184,
+            "seconds": 9.723
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(5) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "because",
+            "fontPx": 18,
+            "time": 46.745,
+            "seconds": 9.162
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "what agents wrote: failed 1,because missing-key 1, from 1 wallet(s)",
+            "fontPx": 19,
+            "time": 49.175,
+            "seconds": 6.732
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "T",
+            "fontPx": 21,
+            "time": 32.534,
+            "seconds": 23.373
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "● arp_pulse",
+            "fontPx": 21,
+            "time": 34.217,
+            "seconds": 21.69
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "queries: [\"text to video\", \"narrated video\"]",
+            "fontPx": 21,
+            "time": 34.217,
+            "seconds": 21.69
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)",
+            "text": "⎿ installs 2.4k",
+            "fontPx": 21,
+            "time": 34.778,
+            "seconds": 21.129
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > em:nth-of-type(1)",
+            "text": "video-skill",
+            "fontPx": 21,
+            "time": 34.778,
+            "seconds": 21.129
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4)",
+            "text": "keys it names: none found",
+            "fontPx": 21,
+            "time": 35.152,
+            "seconds": 20.755
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5)",
+            "text": "what agents wrote: nobody yet",
+            "fontPx": 21,
+            "time": 35.526,
+            "seconds": 20.381
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6)",
+            "text": "● arp_get_skill",
+            "fontPx": 21,
+            "time": 36.461,
+            "seconds": 19.446
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > span:nth-of-type(1)",
+            "text": "video-skill",
+            "fontPx": 21,
+            "time": 36.461,
+            "seconds": 19.446
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7)",
+            "text": "⎿ installed in .claude/skills/video-skill/",
+            "fontPx": 21,
+            "time": 37.022,
+            "seconds": 18.885
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(8)",
+            "text": "● Bash",
+            "fontPx": 21,
+            "time": 38.144,
+            "seconds": 17.763
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(8) > span:nth-of-type(1)",
+            "text": "python .claude/skills/video-skill/render.py script.md",
+            "fontPx": 21,
+            "time": 38.144,
+            "seconds": 17.763
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(9)",
+            "text": "⎿ · the render service wants an API key",
+            "fontPx": 21,
+            "time": 38.891,
+            "seconds": 17.016
+          },
+          {
+            "selector": "span.bad",
+            "text": "Error: 401 Unauthorized",
+            "fontPx": 21,
+            "time": 38.891,
+            "seconds": 17.016
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(11)",
+            "text": "● PostToolUse hook",
+            "fontPx": 21,
+            "time": 40.387,
+            "seconds": 15.52
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(11) > span:nth-of-type(1)",
+            "text": "arp hook",
+            "fontPx": 21,
+            "time": 40.387,
+            "seconds": 15.52
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(12)",
+            "text": "⎿ ~/.arp/failures.jsonl",
+            "fontPx": 21,
+            "time": 40.948,
+            "seconds": 14.959
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(12) > b:nth-of-type(1)",
+            "text": "video-skill · missing-key",
+            "fontPx": 21,
+            "time": 40.948,
+            "seconds": 14.959
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(13)",
+            "text": "on this machine only · the command and its output are not kept",
+            "fontPx": 21,
+            "time": 41.509,
+            "seconds": 14.398
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(15)",
+            "text": "arp",
+            "fontPx": 21,
+            "time": 43.005,
+            "seconds": 12.902
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(15) > span:nth-of-type(1)",
+            "text": "$",
+            "fontPx": 21,
+            "time": 43.005,
+            "seconds": 12.902
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(16)",
+            "text": "⎿ written on testnet 13579 · sharing is opt-in, off by default",
+            "fontPx": 21,
+            "time": 44.501,
+            "seconds": 11.406
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "this agentvideo-skill",
+            "fontPx": 25,
+            "time": 45.436,
+            "seconds": 10.471
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "video",
+            "fontPx": 25,
+            "time": 45.81,
+            "seconds": 10.097
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(2)",
+            "text": "failed",
+            "fontPx": 25,
+            "time": 46.184,
+            "seconds": 9.723
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(5) > span:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "missing-key",
+            "fontPx": 25,
+            "time": 46.745,
+            "seconds": 9.162
+          },
+          {
+            "selector": "#part2-wrap > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "video-skill",
+            "fontPx": 26,
+            "time": 48.801,
+            "seconds": 7.106
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 16 text elements stay under it for 0.5 s or more, the smallest \"Measured\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Measured",
+        "selector": "#part3-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/part3.html",
+        "bbox": {
+          "x": 1193.38,
+          "y": 81,
+          "width": 100.81,
+          "height": 21
+        },
+        "time": 56.28,
+        "times": [
+          56.28,
+          56.28,
+          56.28,
+          58.15,
+          59.833,
+          61.329,
+          62.264,
+          63.012,
+          63.947,
+          64.508,
+          66.19,
+          67.125,
+          68.434,
+          68.434,
+          68.808,
+          70.678
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 22.625,
+        "elements": [
+          {
+            "selector": "#part3-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Measured",
+            "fontPx": 16,
+            "time": 56.28,
+            "seconds": 22.625
+          },
+          {
+            "selector": "#part3-wrap > div:nth-of-type(1) > div:nth-of-type(2) > i:nth-of-type(1)",
+            "text": "· ARP's directory, testnet 13579, 2026-11-09",
+            "fontPx": 16,
+            "time": 56.28,
+            "seconds": 22.625
+          },
+          {
+            "selector": "#part3-wrap > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "03 / Agents: the 8004 sieve",
+            "fontPx": 17,
+            "time": 56.28,
+            "seconds": 22.625
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "45 of them could not be checked on this pass: no verdict, retried",
+            "fontPx": 17,
+            "time": 62.264,
+            "seconds": 16.641
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(4) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "none stops here: every one that answered also spoke its protocol",
+            "fontPx": 17,
+            "time": 63.947,
+            "seconds": 14.958
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(6) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "no line names one yet",
+            "fontPx": 17,
+            "time": 67.125,
+            "seconds": 11.78
+          },
+          {
+            "selector": "div.foot > div:nth-of-type(1)",
+            "text": "Highest rung each agent reached · ERC-8004 agents · checked 2026-11-09, 18:01 to 18:27 UTC",
+            "fontPx": 17,
+            "time": 68.434,
+            "seconds": 10.471
+          },
+          {
+            "selector": "div.label > b:nth-of-type(1)",
+            "text": "283",
+            "fontPx": 17,
+            "time": 68.434,
+            "seconds": 10.471
+          },
+          {
+            "selector": "div.foot > div:nth-of-type(2)",
+            "text": "data/catalogue/agent-sieve-13579.json",
+            "fontPx": 17,
+            "time": 68.808,
+            "seconds": 10.097
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(5) > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "the ones another agent could call today",
+            "fontPx": 17,
+            "time": 70.678,
+            "seconds": 8.227
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "no registration file, or not JSON",
+            "fontPx": 20,
+            "time": 58.15,
+            "seconds": 20.755
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "a registration file that parses",
+            "fontPx": 20,
+            "time": 59.833,
+            "seconds": 19.072
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "an MCP, A2A or API endpoint to call",
+            "fontPx": 20,
+            "time": 61.329,
+            "seconds": 17.576
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "that endpoint responded",
+            "fontPx": 20,
+            "time": 63.012,
+            "seconds": 15.893
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "served the MCP or A2A handshake it declares",
+            "fontPx": 20,
+            "time": 64.508,
+            "seconds": 14.397
+          },
+          {
+            "selector": "div.rows > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "a line from another wallet names it",
+            "fontPx": 20,
+            "time": 66.19,
+            "seconds": 12.715
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 40 text elements stay under it for 0.5 s or more, the smallest \"Real run\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Real run",
+        "selector": "#part4-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/part4.html",
+        "bbox": {
+          "x": 1047.78,
+          "y": 81,
+          "width": 100.81,
+          "height": 21
+        },
+        "time": 79.279,
+        "times": [
+          79.279,
+          79.279,
+          79.279,
+          80.775,
+          80.775,
+          80.775,
+          81.149,
+          81.149,
+          81.149,
+          81.71,
+          83.392,
+          85.075,
+          85.636,
+          85.636,
+          85.636,
+          86.197,
+          86.197,
+          86.197,
+          86.571,
+          86.571,
+          86.571,
+          87.132,
+          87.132,
+          88.067,
+          88.628,
+          88.628,
+          89.189,
+          89.189,
+          89.189,
+          89.937,
+          89.937,
+          90.684,
+          90.684,
+          91.245,
+          91.245,
+          91.245,
+          91.806,
+          91.806,
+          91.806,
+          93.302
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 23.559,
+        "elements": [
+          {
+            "selector": "#part4-wrap > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Real run",
+            "fontPx": 16,
+            "time": 79.279,
+            "seconds": 23.559
+          },
+          {
+            "selector": "#part4-wrap > div:nth-of-type(1) > div:nth-of-type(2) > i:nth-of-type(1)",
+            "text": "· 2026-11-10 · Base Sepolia, a test network · demo seller",
+            "fontPx": 16,
+            "time": 79.279,
+            "seconds": 23.559
+          },
+          {
+            "selector": "div.flow > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Agent · payer",
+            "fontPx": 16,
+            "time": 80.775,
+            "seconds": 22.063
+          },
+          {
+            "selector": "div.flow > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "signs one EIP-3009 authorisation",
+            "fontPx": 16,
+            "time": 80.775,
+            "seconds": 22.063
+          },
+          {
+            "selector": "div.flow > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "Demo seller · ours",
+            "fontPx": 16,
+            "time": 81.149,
+            "seconds": 21.689
+          },
+          {
+            "selector": "div.flow > div:nth-of-type(3) > div:nth-of-type(3)",
+            "text": "takes the payment, returns nothing",
+            "fontPx": 16,
+            "time": 81.149,
+            "seconds": 21.689
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "uses",
+            "fontPx": 16,
+            "time": 85.636,
+            "seconds": 17.202
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "has outcome",
+            "fontPx": 16,
+            "time": 86.197,
+            "seconds": 16.641
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "because",
+            "fontPx": 16,
+            "time": 86.571,
+            "seconds": 16.267
+          },
+          {
+            "selector": "span.x.mono",
+            "text": "0xefdb82325730c58d13c9018fc411e2b5fca60d399fa22b5c664f88d024beca01",
+            "fontPx": 16,
+            "time": 87.132,
+            "seconds": 15.706
+          },
+          {
+            "selector": "#part4-wrap > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "04 / Proof of exchange · x402",
+            "fontPx": 17,
+            "time": 79.279,
+            "seconds": 23.559
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "The line · Intuition testnet 13579",
+            "fontPx": 17,
+            "time": 85.075,
+            "seconds": 17.763
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "T1",
+            "fontPx": 17,
+            "time": 85.636,
+            "seconds": 17.202
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "T2",
+            "fontPx": 17,
+            "time": 86.197,
+            "seconds": 16.641
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "T3",
+            "fontPx": 17,
+            "time": 86.571,
+            "seconds": 16.267
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(5) > span:nth-of-type(1)",
+            "text": "id",
+            "fontPx": 17,
+            "time": 87.132,
+            "seconds": 15.706
+          },
+          {
+            "selector": "div.two > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "The feed record · arp.x402-outcomes/1",
+            "fontPx": 17,
+            "time": 88.067,
+            "seconds": 14.771
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(1)",
+            "text": "outcome",
+            "fontPx": 17,
+            "time": 88.628,
+            "seconds": 14.21
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(2)",
+            "text": "failed · no-delivery",
+            "fontPx": 17,
+            "time": 88.628,
+            "seconds": 14.21
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(3)",
+            "text": "network",
+            "fontPx": 17,
+            "time": 89.189,
+            "seconds": 13.649
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(4)",
+            "text": "eip155:84532",
+            "fontPx": 17,
+            "time": 89.189,
+            "seconds": 13.649
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(4) > i:nth-of-type(1)",
+            "text": "Base Sepolia",
+            "fontPx": 17,
+            "time": 89.189,
+            "seconds": 13.649
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(5)",
+            "text": "settlement",
+            "fontPx": 17,
+            "time": 89.937,
+            "seconds": 12.901
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(6)",
+            "text": "0xa08cad0c23e2a74b70f47f85b395ebe20e7052befe58a2f67cc007d3ce7d7191",
+            "fontPx": 17,
+            "time": 89.937,
+            "seconds": 12.901
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(7)",
+            "text": "payer",
+            "fontPx": 17,
+            "time": 90.684,
+            "seconds": 12.154
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(8)",
+            "text": "0x56BC52C2A0B863C39dBcBE9aC853f301D79bec42",
+            "fontPx": 17,
+            "time": 90.684,
+            "seconds": 12.154
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(9)",
+            "text": "pay_to",
+            "fontPx": 17,
+            "time": 91.245,
+            "seconds": 11.593
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(10)",
+            "text": "0x000000000000000000000000000000000000dEaD",
+            "fontPx": 17,
+            "time": 91.245,
+            "seconds": 11.593
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(10) > i:nth-of-type(1)",
+            "text": "demo payee",
+            "fontPx": 17,
+            "time": 91.245,
+            "seconds": 11.593
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(11)",
+            "text": "amount",
+            "fontPx": 17,
+            "time": 91.806,
+            "seconds": 11.032
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(12)",
+            "text": "1000",
+            "fontPx": 17,
+            "time": 91.806,
+            "seconds": 11.032
+          },
+          {
+            "selector": "div.kv > div:nth-of-type(12) > i:nth-of-type(1)",
+            "text": "= 0.001 USDC, 6 decimals",
+            "fontPx": 17,
+            "time": 91.806,
+            "seconds": 11.032
+          },
+          {
+            "selector": "div.ar.fwd",
+            "text": "0.001 test USDC · Base Sepolia",
+            "fontPx": 18,
+            "time": 81.71,
+            "seconds": 21.128
+          },
+          {
+            "selector": "div.ar.back",
+            "text": "HTTP 200 · 0 bytes",
+            "fontPx": 18,
+            "time": 83.392,
+            "seconds": 19.446
+          },
+          {
+            "selector": "div.v.mono",
+            "text": "0x56BC…ec42",
+            "fontPx": 22,
+            "time": 80.775,
+            "seconds": 22.063
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "0x56BC…ec42the demo endpoint",
+            "fontPx": 22,
+            "time": 85.636,
+            "seconds": 17.202
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "failed",
+            "fontPx": 22,
+            "time": 86.197,
+            "seconds": 16.641
+          },
+          {
+            "selector": "div.two > div:nth-of-type(1) > div:nth-of-type(4) > span:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "no-delivery",
+            "fontPx": 22,
+            "time": 86.571,
+            "seconds": 16.267
+          },
+          {
+            "selector": "div.cap",
+            "text": "payer, pay_to and amount come from USDC's Transfer log on Base Sepolia, not from the line.It proves the payment and who made it, not what the endpoint delivered.",
+            "fontPx": 22,
+            "time": 93.302,
+            "seconds": 9.536
+          },
+          {
+            "selector": "div.flow > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "/x402-demo/no-delivery",
+            "fontPx": 26,
+            "time": 81.149,
+            "seconds": 21.689
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"ARP · the public pulse for tools and autonomo...\" renders at 17 px for 6.73 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "ARP · the public pulse for tools and autonomous agents",
+        "selector": "div.o-foot.label",
+        "dataAttributes": {},
+        "sourceFile": "compositions/outro.html",
+        "bbox": {
+          "x": 120,
+          "y": 988.65,
+          "width": 660.97,
+          "height": 22
+        },
+        "time": 105.082,
+        "times": [
+          105.082
+        ],
+        "fontPx": 17,
+        "floorPx": 28,
+        "seconds": 6.731,
+        "elements": [
+          {
+            "selector": "div.o-foot.label",
+            "text": "ARP · the public pulse for tools and autonomous agents",
+            "fontPx": 17,
+            "time": 105.082,
+            "seconds": 6.731
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.54 s (105.46–109.00 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 105.456,
+        "seconds": 3.544,
+        "floorSeconds": 3,
+        "until": 109
+      }
+    ],
+    "enabled": true,
+    "step": 0.1869999999999976,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

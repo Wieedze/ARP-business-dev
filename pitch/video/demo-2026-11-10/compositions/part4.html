@@ -1,0 +1,154 @@
+<template>
+  <style>
+  @font-face { font-family: "Archivo"; src: url("assets/fonts/archivo-latin-wdth-normal.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; }
+  @font-face { font-family: "Geist Mono"; src: url("assets/fonts/geist-mono-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Geist Mono"; src: url("assets/fonts/geist-mono-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+  @font-face { font-family: "Geist Mono"; src: url("assets/fonts/geist-mono-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+  #root {
+    position: absolute; inset: 0; overflow: hidden;
+    --ground: #0E0F10; --bg: #121314; --raised: #1B1D1F; --rule: #2E3134; --rule-strong: #43474B;
+    --grey: #6B7075; --steel: #8A9096; --silver: #A9AEB2; --fg: #E6E8E6; --accent: #FFB020;
+    background: var(--ground); color: var(--fg);
+    font-family: "Archivo", sans-serif;
+  }
+  #root * { box-sizing: border-box; margin: 0; padding: 0; }
+  .wrap { position: absolute; inset: 0; padding: 72px 120px 64px; }
+  .head { display: flex; justify-content: space-between; align-items: center; }
+  .label { font-family: "Geist Mono", monospace; font-size: 17px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--steel); }
+  .label b { color: var(--fg); font-weight: 500; }
+  .chap { display: flex; align-items: center; gap: 14px; }
+  .dot { width: 9px; height: 9px; border-radius: 999px; background: var(--accent); display: inline-block; }
+  .tag { font-family: "Geist Mono", monospace; font-size: 16px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--silver);
+         border: 1px solid var(--rule-strong); border-radius: 6px; padding: 8px 12px; }
+  .tag i { font-style: normal; color: var(--steel); }
+  h1.title { font-weight: 800; font-stretch: 125%; letter-spacing: -0.025em; line-height: 0.98; font-size: 54px; margin-top: 30px; }
+  h1.title span { display: block; color: var(--grey); }
+  .term { background: var(--bg); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; }
+  .bar { font-family: "Geist Mono", monospace; font-size: 16px; color: var(--steel); padding: 13px 22px; border-bottom: 1px solid var(--rule); letter-spacing: 0.04em; }
+  .tb { padding: 20px 24px 22px; font-family: "Geist Mono", monospace; font-size: 21px; line-height: 1.55; }
+  .tb > div { min-height: 1.55em; white-space: pre-wrap; }
+  .u { color: var(--fg); }
+  .u .p { color: var(--accent); }
+  .tool { color: var(--fg); font-weight: 500; }
+  .tool .m { color: var(--steel); }
+  .o { color: var(--steel); }
+  .o b { color: var(--silver); font-weight: 500; }
+  .o em { font-style: normal; color: var(--fg); }
+  .say { color: var(--silver); }
+  .cmd { color: var(--fg); }
+  .cmd .p { color: var(--accent); }
+  .ok { color: var(--fg); font-weight: 600; }
+  .el { display: inline-block; width: 0.55em; height: 0.6em; border-left: 1.5px solid var(--grey); border-bottom: 1.5px solid var(--grey); margin: 0 0.5em 0.3em 0.15em; vertical-align: middle; }
+  .bad { color: var(--fg); font-weight: 600; }
+  .panel { border: 1px solid var(--rule); border-radius: 12px; padding: 22px 26px; background: var(--bg); }
+  .lv { display: grid; grid-template-columns: 44px 1fr; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--rule); }
+  .lv:first-of-type { border-top: 0; }
+  .lv .t { font-family: "Geist Mono", monospace; font-size: 17px; color: var(--steel); }
+  .lv .x { font-size: 25px; font-weight: 500; line-height: 1.25; }
+  .lv .x .pr { font-family: "Geist Mono", monospace; font-size: 18px; color: var(--steel); font-weight: 400; margin: 0 10px; }
+  .lv .x .on { display: inline-flex; align-items: center; gap: 10px; }
+  .mono { font-family: "Geist Mono", monospace; }
+  .flow { display: grid; grid-template-columns: 420px 1fr 420px; align-items: center; margin-top: 40px; }
+  .node { border: 1px solid var(--rule-strong); border-radius: 12px; padding: 18px 22px; background: var(--bg); }
+  .node .k { font-family: "Geist Mono", monospace; font-size: 16px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--steel); }
+  .node .v { font-size: 26px; font-weight: 700; margin-top: 6px; }
+  .node .s { font-family: "Geist Mono", monospace; font-size: 16px; color: var(--silver); margin-top: 6px; }
+  .arrows { padding: 0 28px; display: flex; flex-direction: column; gap: 22px; }
+  .ar { position: relative; font-family: "Geist Mono", monospace; font-size: 18px; text-align: center; padding-bottom: 10px; }
+  .ar .ln { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--silver); }
+  .ar.back .ln { background: var(--grey); }
+  .ar .hd { position: absolute; bottom: -6px; width: 0; height: 0; border-top: 7px solid transparent; border-bottom: 7px solid transparent; }
+  .ar.fwd .hd { right: -2px; border-left: 12px solid var(--silver); }
+  .ar.back .hd { left: -2px; border-right: 12px solid var(--grey); }
+  .ar.back { color: var(--fg); }
+  .two { display: grid; grid-template-columns: 640px 1fr; gap: 40px; margin-top: 36px; }
+  .kv { display: grid; grid-template-columns: 150px 1fr; row-gap: 9px; font-family: "Geist Mono", monospace; font-size: 17px; margin-top: 14px; }
+  .kv .k { color: var(--steel); }
+  .kv .v { color: var(--fg); word-break: break-all; }
+  .kv .v i { font-style: normal; color: var(--steel); }
+  .cap { margin-top: 26px; font-size: 22px; color: var(--silver); line-height: 1.4; }
+  .lv .x { font-size: 22px; }
+  .lv .x .pr { font-size: 16px; }
+  </style>
+  <div id="root" data-composition-id="part4" data-width="1920" data-height="1080">
+    <div id="part4-clip" class="clip" data-start="0" data-duration="24" data-track-index="0" style="position:absolute;inset:0;">
+      <div id="part4-wrap" class="wrap">
+        <div class="head">
+          <div class="chap label"><span class="dot"></span><span>04 / Proof of exchange · x402</span></div>
+          <div class="tag">Real run <i>· 2026-11-10 · Base Sepolia, a test network · demo seller</i></div>
+        </div>
+        <h1 class="title" data-at="0.3">Paid, and nothing came back.<span>The payment is read on its own chain.</span></h1>
+        <div class="flow">
+          <div class="node" data-at="1.6"><div class="k">Agent · payer</div><div class="v mono" style="font-size:22px">0x56BC…ec42</div><div class="s">signs one EIP-3009 authorisation</div></div>
+          <div class="arrows">
+            <div class="ar fwd" data-at="2.6">0.001 test USDC · Base Sepolia<div class="ln" id="p4-l1"></div><div class="hd"></div></div>
+            <div class="ar back" data-at="4.2">HTTP 200 · 0 bytes<div class="ln" id="p4-l2"></div><div class="hd"></div></div>
+          </div>
+          <div class="node" data-at="2.0"><div class="k">Demo seller · ours</div><div class="v">/x402-demo/no-delivery</div><div class="s">takes the payment, returns nothing</div></div>
+        </div>
+        <div class="two">
+          <div class="panel" data-at="5.8">
+            <div class="label" data-at="6.0">The line · Intuition testnet 13579</div>
+            <div class="lv" data-at="6.5"><span class="t">T1</span><span class="x">0x56BC…ec42<span class="pr">uses</span>the demo endpoint</span></div>
+            <div class="lv" data-at="7.0"><span class="t">T2</span><span class="x"><span class="pr" style="margin-left:0">has outcome</span>failed</span></div>
+            <div class="lv" data-at="7.5"><span class="t">T3</span><span class="x"><span class="pr" style="margin-left:0">because</span><span class="on"><span class="dot"></span>no-delivery</span></span></div>
+            <div class="lv" data-at="8.0"><span class="t">id</span><span class="x mono" style="font-size:16px;color:var(--silver);word-break:break-all">0xefdb82325730c58d13c9018fc411e2b5fca60d399fa22b5c664f88d024beca01</span></div>
+          </div>
+          <div class="panel" data-at="8.8">
+            <div class="label" data-at="9.0">The feed record · arp.x402-outcomes/1</div>
+            <div class="kv">
+              <div class="k" data-at="9.5">outcome</div><div class="v" data-at="9.5">failed · no-delivery</div>
+              <div class="k" data-at="10.1">network</div><div class="v" data-at="10.1">eip155:84532 <i>Base Sepolia</i></div>
+              <div class="k" data-at="10.7">settlement</div><div class="v" data-at="10.7">0xa08cad0c23e2a74b70f47f85b395ebe20e7052befe58a2f67cc007d3ce7d7191</div>
+              <div class="k" data-at="11.5">payer</div><div class="v" data-at="11.5">0x56BC52C2A0B863C39dBcBE9aC853f301D79bec42</div>
+              <div class="k" data-at="12.1">pay_to</div><div class="v" data-at="12.1">0x000000000000000000000000000000000000dEaD <i>demo payee</i></div>
+              <div class="k" data-at="12.7">amount</div><div class="v" data-at="12.7">1000 <i>= 0.001 USDC, 6 decimals</i></div>
+            </div>
+          </div>
+        </div>
+        <div class="cap" data-at="14.2" data-hold>payer, pay_to and amount come from USDC's Transfer log on Base Sepolia, not from the line.<br>It proves the payment and who made it, not what the endpoint delivered.</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+
+    function textNodesOf(el) {
+      var list = [], w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
+      while (w.nextNode()) list.push({ node: w.currentNode, full: w.currentNode.data });
+      return list;
+    }
+    function typeIn(tl, el, at, cps) {
+      var nodes = textNodesOf(el);
+      var total = nodes.reduce(function (n, e) { return n + e.full.length; }, 0);
+      function show(count) {
+        var left = count;
+        nodes.forEach(function (e) { var take = Math.max(0, Math.min(e.full.length, left)); e.node.data = e.full.slice(0, take); left -= e.full.length; });
+      }
+      show(0);
+      var d = { v: 0 };
+      tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.01 }, at);
+      tl.fromTo(d, { v: 0 }, { v: total, duration: total / cps, ease: "none", onUpdate: function () { show(Math.floor(d.v)); } }, at);
+    }
+    function printIn(tl, el, at) {
+      tl.fromTo(el, { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" }, at);
+    }
+    function wire(tl, scope) {
+      scope.querySelectorAll("[data-at]").forEach(function (el) {
+        var at = parseFloat(el.getAttribute("data-at"));
+        var cps = el.getAttribute("data-cps");
+        if (cps) typeIn(tl, el, at, parseFloat(cps)); else printIn(tl, el, at);
+      });
+    }
+      var tl = gsap.timeline({ paused: true });
+      var wrap = document.getElementById("part4-wrap");
+      tl.fromTo(wrap, { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0);
+      wire(tl, wrap);
+
+      tl.fromTo("#p4-l1", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.9, ease: "power2.inOut" }, 2.6);
+      tl.fromTo("#p4-l2", { scaleX: 0, transformOrigin: "100% 50%" }, { scaleX: 1, duration: 0.9, ease: "power2.inOut" }, 4.2);
+      tl.to(wrap, { opacity: 0, duration: 0.6, ease: "power2.in" }, 24 - 0.7);
+      window.__timelines["part4"] = tl;
+    })();
+  </script>
+</template>
