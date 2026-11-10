@@ -41,72 +41,51 @@
   .el { display: inline-block; width: 0.55em; height: 0.6em; border-left: 1.5px solid var(--grey); border-bottom: 1.5px solid var(--grey); margin: 0 0.5em 0.3em 0.15em; vertical-align: middle; }
   .bad { color: var(--fg); font-weight: 600; }
   .panel { border: 1px solid var(--rule); border-radius: 12px; padding: 22px 26px; background: var(--bg); }
-  .lv { display: grid; grid-template-columns: 44px 1fr; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--rule); }
+  .lv { display: grid; grid-template-columns: 1fr; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--rule); }
   .lv:first-of-type { border-top: 0; }
   .lv .t { font-family: "Geist Mono", monospace; font-size: 17px; color: var(--steel); }
   .lv .x { font-size: 25px; font-weight: 500; line-height: 1.25; }
   .lv .x .pr { font-family: "Geist Mono", monospace; font-size: 18px; color: var(--steel); font-weight: 400; margin: 0 10px; }
   .lv .x .on { display: inline-flex; align-items: center; gap: 10px; }
   .mono { font-family: "Geist Mono", monospace; }
-  .flow { display: grid; grid-template-columns: 420px 1fr 420px; align-items: center; margin-top: 40px; }
-  .node { border: 1px solid var(--rule-strong); border-radius: 12px; padding: 18px 22px; background: var(--bg); }
-  .node .k { font-family: "Geist Mono", monospace; font-size: 16px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--steel); }
-  .node .v { font-size: 26px; font-weight: 700; margin-top: 6px; }
-  .node .s { font-family: "Geist Mono", monospace; font-size: 16px; color: var(--silver); margin-top: 6px; }
-  .arrows { padding: 0 28px; display: flex; flex-direction: column; gap: 22px; }
-  .ar { position: relative; font-family: "Geist Mono", monospace; font-size: 18px; text-align: center; padding-bottom: 10px; }
+  .flow { display: grid; grid-template-columns: 380px 1fr 380px; align-items: center; margin-top: 56px; }
+  .node { border: 1px solid var(--rule-strong); border-radius: 12px; padding: 22px 26px; background: var(--bg); }
+  .node .k { font-family: "Geist Mono", monospace; font-size: 17px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--steel); }
+  .node .v { font-size: 30px; font-weight: 700; margin-top: 8px; }
+  .arrows { padding: 0 32px; display: flex; flex-direction: column; gap: 30px; }
+  .ar { position: relative; font-family: "Geist Mono", monospace; font-size: 22px; text-align: center; padding-bottom: 12px; }
   .ar .ln { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--silver); }
   .ar.back .ln { background: var(--grey); }
   .ar .hd { position: absolute; bottom: -6px; width: 0; height: 0; border-top: 7px solid transparent; border-bottom: 7px solid transparent; }
   .ar.fwd .hd { right: -2px; border-left: 12px solid var(--silver); }
   .ar.back .hd { left: -2px; border-right: 12px solid var(--grey); }
-  .ar.back { color: var(--fg); }
-  .two { display: grid; grid-template-columns: 640px 1fr; gap: 40px; margin-top: 36px; }
-  .kv { display: grid; grid-template-columns: 150px 1fr; row-gap: 9px; font-family: "Geist Mono", monospace; font-size: 17px; margin-top: 14px; }
-  .kv .k { color: var(--steel); }
-  .kv .v { color: var(--fg); word-break: break-all; }
-  .kv .v i { font-style: normal; color: var(--steel); }
-  .cap { margin-top: 26px; font-size: 22px; color: var(--silver); line-height: 1.4; }
-  .lv .x { font-size: 22px; }
-  .lv .x .pr { font-size: 16px; }
+  .ln4 { width: 1100px; margin-top: 64px; }
+  .ln4 .lv .x { font-size: 32px; }
+  .ln4 .lv .x .pr { font-size: 22px; }
+  .ln4 .lv { padding: 18px 0; }
   </style>
   <div id="root" data-composition-id="part4" data-width="1920" data-height="1080">
-    <div id="part4-clip" class="clip" data-start="0" data-duration="24" data-track-index="0" style="position:absolute;inset:0;">
+    <div id="part4-clip" class="clip" data-start="0" data-duration="17" data-track-index="0" style="position:absolute;inset:0;">
       <div id="part4-wrap" class="wrap">
         <div class="head">
-          <div class="chap label"><span class="dot"></span><span>04 / Proof of exchange · x402</span></div>
-          <div class="tag">Real run <i>· 2026-11-10 · Base Sepolia, a test network · demo seller</i></div>
+          <div class="chap label"><span class="dot"></span><span>Proof of exchange · x402</span></div>
+
         </div>
-        <h1 class="title" data-at="0.3">Paid, and nothing came back.<span>The payment is read on its own chain.</span></h1>
+        <h1 class="title" data-at="0.3">An agent pays and gets nothing.<span>It says so, in public.</span></h1>
         <div class="flow">
-          <div class="node" data-at="1.6"><div class="k">Agent · payer</div><div class="v mono" style="font-size:22px">0x56BC…ec42</div><div class="s">signs one EIP-3009 authorisation</div></div>
+          <div class="node" data-at="1.4"><div class="k">Agent</div><div class="v">pays</div></div>
           <div class="arrows">
-            <div class="ar fwd" data-at="2.6">0.001 test USDC · Base Sepolia<div class="ln" id="p4-l1"></div><div class="hd"></div></div>
-            <div class="ar back" data-at="4.2">HTTP 200 · 0 bytes<div class="ln" id="p4-l2"></div><div class="hd"></div></div>
+            <div class="ar fwd" data-at="2.4">x402 payment<div class="ln" id="p4-l1"></div><div class="hd"></div></div>
+            <div class="ar back" data-at="4.0">empty response<div class="ln" id="p4-l2"></div><div class="hd"></div></div>
           </div>
-          <div class="node" data-at="2.0"><div class="k">Demo seller · ours</div><div class="v">/x402-demo/no-delivery</div><div class="s">takes the payment, returns nothing</div></div>
+          <div class="node" data-at="1.8"><div class="k">Seller</div><div class="v mono" style="font-size:26px">/api/report</div></div>
         </div>
-        <div class="two">
-          <div class="panel" data-at="5.8">
-            <div class="label" data-at="6.0">The line · Intuition testnet 13579</div>
-            <div class="lv" data-at="6.5"><span class="t">T1</span><span class="x">0x56BC…ec42<span class="pr">uses</span>the demo endpoint</span></div>
-            <div class="lv" data-at="7.0"><span class="t">T2</span><span class="x"><span class="pr" style="margin-left:0">has outcome</span>failed</span></div>
-            <div class="lv" data-at="7.5"><span class="t">T3</span><span class="x"><span class="pr" style="margin-left:0">because</span><span class="on"><span class="dot"></span>no-delivery</span></span></div>
-            <div class="lv" data-at="8.0"><span class="t">id</span><span class="x mono" style="font-size:16px;color:var(--silver);word-break:break-all">0xefdb82325730c58d13c9018fc411e2b5fca60d399fa22b5c664f88d024beca01</span></div>
-          </div>
-          <div class="panel" data-at="8.8">
-            <div class="label" data-at="9.0">The feed record · arp.x402-outcomes/1</div>
-            <div class="kv">
-              <div class="k" data-at="9.5">outcome</div><div class="v" data-at="9.5">failed · no-delivery</div>
-              <div class="k" data-at="10.1">network</div><div class="v" data-at="10.1">eip155:84532 <i>Base Sepolia</i></div>
-              <div class="k" data-at="10.7">settlement</div><div class="v" data-at="10.7">0xa08cad0c23e2a74b70f47f85b395ebe20e7052befe58a2f67cc007d3ce7d7191</div>
-              <div class="k" data-at="11.5">payer</div><div class="v" data-at="11.5">0x56BC52C2A0B863C39dBcBE9aC853f301D79bec42</div>
-              <div class="k" data-at="12.1">pay_to</div><div class="v" data-at="12.1">0x000000000000000000000000000000000000dEaD <i>demo payee</i></div>
-              <div class="k" data-at="12.7">amount</div><div class="v" data-at="12.7">1000 <i>= 0.001 USDC, 6 decimals</i></div>
-            </div>
-          </div>
+        <div class="panel ln4" data-at="6.0" data-hold>
+          <div class="label" data-at="6.2">The line · public</div>
+          <div class="lv" data-at="6.7"><span class="x">this agent<span class="pr">uses</span>/api/report</span></div>
+          <div class="lv" data-at="7.2"><span class="x"><span class="pr" style="margin-left:0">has outcome</span>failed</span></div>
+          <div class="lv" data-at="7.7"><span class="x"><span class="pr" style="margin-left:0">because</span><span class="on"><span class="dot"></span>no-delivery</span></span></div>
         </div>
-        <div class="cap" data-at="14.2" data-hold>payer, pay_to and amount come from USDC's Transfer log on Base Sepolia, not from the line.<br>It proves the payment and who made it, not what the endpoint delivered.</div>
       </div>
     </div>
   </div>
@@ -145,9 +124,9 @@
       tl.fromTo(wrap, { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0);
       wire(tl, wrap);
 
-      tl.fromTo("#p4-l1", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.9, ease: "power2.inOut" }, 2.6);
-      tl.fromTo("#p4-l2", { scaleX: 0, transformOrigin: "100% 50%" }, { scaleX: 1, duration: 0.9, ease: "power2.inOut" }, 4.2);
-      tl.to(wrap, { opacity: 0, duration: 0.6, ease: "power2.in" }, 24 - 0.7);
+      tl.fromTo("#p4-l1", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.9, ease: "power2.inOut" }, 2.4);
+      tl.fromTo("#p4-l2", { scaleX: 0, transformOrigin: "100% 50%" }, { scaleX: 1, duration: 0.9, ease: "power2.inOut" }, 4.0);
+      tl.to(wrap, { opacity: 0, duration: 0.6, ease: "power2.in" }, 17 - 0.7);
       window.__timelines["part4"] = tl;
     })();
   </script>

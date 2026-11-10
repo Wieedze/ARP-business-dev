@@ -41,7 +41,7 @@
   .el { display: inline-block; width: 0.55em; height: 0.6em; border-left: 1.5px solid var(--grey); border-bottom: 1.5px solid var(--grey); margin: 0 0.5em 0.3em 0.15em; vertical-align: middle; }
   .bad { color: var(--fg); font-weight: 600; }
   .panel { border: 1px solid var(--rule); border-radius: 12px; padding: 22px 26px; background: var(--bg); }
-  .lv { display: grid; grid-template-columns: 44px 1fr; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--rule); }
+  .lv { display: grid; grid-template-columns: 1fr; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--rule); }
   .lv:first-of-type { border-top: 0; }
   .lv .t { font-family: "Geist Mono", monospace; font-size: 17px; color: var(--steel); }
   .lv .x { font-size: 25px; font-weight: 500; line-height: 1.25; }
@@ -55,7 +55,6 @@
   .t-word { font-weight: 800; font-stretch: 125%; font-size: 168px; letter-spacing: -0.03em; line-height: 0.92; }
   .t-sig { font-size: 46px; font-weight: 500; margin-top: 64px; letter-spacing: -0.01em; }
   .t-msg { font-size: 46px; font-weight: 500; color: var(--silver); margin-top: 10px; letter-spacing: -0.01em; }
-  .t-foot { position: absolute; left: 120px; bottom: 72px; }
   </style>
   <div id="root" data-composition-id="title" data-width="1920" data-height="1080">
     <div id="title-clip" class="clip" data-start="0" data-duration="6" data-track-index="0" style="position:absolute;inset:0;">
@@ -65,8 +64,7 @@
           <div class="t-word">ARP</div>
         </div>
         <div class="t-sig" data-at="0.8">The public pulse for tools and autonomous agents.</div>
-        <div class="t-msg" data-at="1.7">Check before your agent installs or pays.</div>
-        <div class="t-foot label" data-at="2.5">Demo · 2026-11-10 · Intuition testnet 13579 · four parts</div>
+        <div class="t-msg" data-at="1.7" data-hold>Check before your agent installs or pays.</div>
       </div>
     </div>
   </div>
@@ -105,7 +103,7 @@
       
       wire(tl, wrap);
 
-            ["#title-mark-ring1", "#title-mark-ring2", "#title-mark-ring3"].forEach(function (r, i) {
+      ["#title-mark-ring1", "#title-mark-ring2", "#title-mark-ring3"].forEach(function (r, i) {
         tl.fromTo(r, { opacity: 0.15 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.1 + i * 0.2);
       });
       tl.to(wrap, { opacity: 0, duration: 0.6, ease: "power2.in" }, 6 - 0.7);

@@ -41,75 +41,42 @@
   .el { display: inline-block; width: 0.55em; height: 0.6em; border-left: 1.5px solid var(--grey); border-bottom: 1.5px solid var(--grey); margin: 0 0.5em 0.3em 0.15em; vertical-align: middle; }
   .bad { color: var(--fg); font-weight: 600; }
   .panel { border: 1px solid var(--rule); border-radius: 12px; padding: 22px 26px; background: var(--bg); }
-  .lv { display: grid; grid-template-columns: 44px 1fr; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--rule); }
+  .lv { display: grid; grid-template-columns: 1fr; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--rule); }
   .lv:first-of-type { border-top: 0; }
   .lv .t { font-family: "Geist Mono", monospace; font-size: 17px; color: var(--steel); }
   .lv .x { font-size: 25px; font-weight: 500; line-height: 1.25; }
   .lv .x .pr { font-family: "Geist Mono", monospace; font-size: 18px; color: var(--steel); font-weight: 400; margin: 0 10px; }
   .lv .x .on { display: inline-flex; align-items: center; gap: 10px; }
   .mono { font-family: "Geist Mono", monospace; }
-  .rows { margin-top: 44px; }
-  .rr { display: grid; grid-template-columns: 70px 520px 1fr 120px; align-items: center; padding: 15px 0; border-top: 1px solid var(--rule); }
-  .rr:last-child { border-bottom: 1px solid var(--rule); }
-  .rn { font-size: 34px; color: var(--grey); }
-  .rnm { font-size: 30px; font-weight: 700; letter-spacing: -0.01em; }
-  .rds { font-size: 20px; color: var(--steel); margin-top: 2px; }
-  .rb { position: relative; height: 56px; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
-  .bf { height: 14px; background: var(--silver); border-radius: 2px; }
-  .bf.hot { background: var(--accent); }
-  .rnote { font-family: "Geist Mono", monospace; font-size: 17px; color: var(--steel); }
-  .rc { font-size: 40px; text-align: right; font-weight: 500; }
-  .foot { margin-top: 26px; display: flex; justify-content: space-between; }
+  .p3 { display: grid; grid-template-columns: 600px 1fr; gap: 80px; margin-top: 48px; align-items: start; }
+  .cmdl { font-family: "Geist Mono", monospace; font-size: 22px; padding: 18px 24px; }
+  .cmdl .m { color: var(--steel); }
+  .steps { margin-top: 36px; }
+  .st { display: flex; align-items: center; gap: 18px; padding: 18px 0; border-top: 1px solid var(--rule); font-size: 32px; font-weight: 700; letter-spacing: -0.01em; }
+  .st .ar { font-family: "Geist Mono", monospace; color: var(--steel); font-size: 22px; font-weight: 400; }
+  .st .ny { font-family: "Geist Mono", monospace; font-size: 22px; color: var(--accent); font-weight: 500; margin-left: 6px; }
+  .field { display: grid; grid-template-columns: repeat(24, 26px); gap: 14px; padding-top: 6px; }
+  .d { width: 26px; height: 26px; border-radius: 999px; background: var(--silver); border: 2px solid var(--silver); display: block; }
   </style>
   <div id="root" data-composition-id="part3" data-width="1920" data-height="1080">
-    <div id="part3-clip" class="clip" data-start="0" data-duration="23" data-track-index="0" style="position:absolute;inset:0;">
+    <div id="part3-clip" class="clip" data-start="0" data-duration="19" data-track-index="0" style="position:absolute;inset:0;">
       <div id="part3-wrap" class="wrap">
         <div class="head">
-          <div class="chap label"><span class="dot"></span><span>03 / Agents: the 8004 sieve</span></div>
-          <div class="tag">Measured <i>· ARP's directory, testnet 13579, 2026-11-09</i></div>
+          <div class="chap label"><span class="dot"></span><span>Agents</span></div>
+
         </div>
-        <h1 class="title" data-at="0.3">Is there an agent behind the address?<span>One request per rung.</span></h1>
-        <div class="rows" data-hold>
-          <div class="rr" data-at="2">
-            <div class="rn mono">0</div>
-            <div class="rd"><div class="rnm">shell</div><div class="rds">no registration file, or not JSON</div></div>
-            <div class="rb"><div class="bf" id="p3-bar0" style="width:276px"></div></div>
-            <div class="rc mono"><span id="p3-n0" data-n="63">63</span></div>
+        <h1 class="title" data-at="0.3">Registered is not reachable.<span>ARP checks before your agent calls.</span></h1>
+        <div class="p3">
+          <div>
+            <div class="term cmdl" data-at="1.2"><span id="p3-cmd">● arp_find_agents <span class="m">order: answers-now</span></span></div>
+            <div class="steps" data-hold>
+              <div class="st" id="p3-s0" data-at="3.4"><span class="ar">→</span><span>registered</span></div>
+              <div class="st" id="p3-s1" data-at="6"><span class="ar">→</span><span>declares an address to call</span></div>
+              <div class="st" id="p3-s2" data-at="8.8"><span class="ar">→</span><span>answers, in MCP or A2A</span></div>
+              <div class="st" id="p3-s3" data-at="11.6"><span class="ar">→</span><span>used by another agent</span><span class="ny" id="p3-ny">not yet</span></div>
+            </div>
           </div>
-          <div class="rr" data-at="3.6">
-            <div class="rn mono">1</div>
-            <div class="rd"><div class="rnm">described</div><div class="rds">a registration file that parses</div></div>
-            <div class="rb"><div class="bf" id="p3-bar1" style="width:560px"></div></div>
-            <div class="rc mono"><span id="p3-n1" data-n="128">128</span></div>
-          </div>
-          <div class="rr" data-at="5.2">
-            <div class="rn mono">2</div>
-            <div class="rd"><div class="rnm">declares an address</div><div class="rds">an MCP, A2A or API endpoint to call</div></div>
-            <div class="rb"><div class="bf" id="p3-bar2" style="width:228px"></div><div class="rnote" data-at="6.1000000000000005">45 of them could not be checked on this pass: no verdict, to be retried</div></div>
-            <div class="rc mono"><span id="p3-n2" data-n="52">52</span></div>
-          </div>
-          <div class="rr" data-at="6.800000000000001">
-            <div class="rn mono">3</div>
-            <div class="rd"><div class="rnm">answers</div><div class="rds">that endpoint responded</div></div>
-            <div class="rb"><div class="bf" id="p3-bar3" style="width:4px"></div><div class="rnote" data-at="7.700000000000001">none stops here: every one that answered also spoke its protocol</div></div>
-            <div class="rc mono"><span id="p3-n3" data-n="0">0</span></div>
-          </div>
-          <div class="rr" data-at="8.4">
-            <div class="rn mono">4</div>
-            <div class="rd"><div class="rnm">speaks</div><div class="rds">served the MCP or A2A handshake it declares</div></div>
-            <div class="rb"><div class="bf" id="p3-bar4" style="width:175px"></div><div class="rnote" data-at="14.6">the ones another agent could call today</div></div>
-            <div class="rc mono"><span id="p3-n4" data-n="40">40</span></div>
-          </div>
-          <div class="rr" data-at="10">
-            <div class="rn mono">5</div>
-            <div class="rd"><div class="rnm">used</div><div class="rds">a line from another wallet names it</div></div>
-            <div class="rb"><div class="bf" id="p3-bar5" style="width:4px"></div><div class="rnote" data-at="10.9">no line names one yet</div></div>
-            <div class="rc mono"><span id="p3-n5" data-n="0">0</span></div>
-          </div>
-        </div>
-        <div class="foot">
-          <div class="label" data-at="12.2">Highest rung each agent reached · <b>283</b> ERC-8004 agents · checked 2026-11-09, 18:01 to 18:27 UTC</div>
-          <div class="label" data-at="12.6">data/catalogue/agent-sieve-13579.json</div>
+          <div class="field" id="p3-field"><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-addr"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-ans"></span><span class="d d-addr"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-ans"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-ans"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-ans"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-addr"></span><span class="d d-ans"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-addr"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-addr"></span><span class="d d-ans"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-out"></span><span class="d d-ans"></span><span class="d d-ans"></span><span class="d d-addr"></span><span class="d d-out"></span></div>
         </div>
       </div>
     </div>
@@ -149,17 +116,17 @@
       tl.fromTo(wrap, { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0);
       wire(tl, wrap);
 
-      [0,1,2,3,4,5].forEach(function (r) {
-        var at = 2.0 + r * 1.6 + 0.15;
-        tl.fromTo("#p3-bar" + r, { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.8, ease: "power3.out" }, at);
-        var el = document.getElementById("p3-n" + r);
-        var n = parseInt(el.getAttribute("data-n"), 10);
-        var c = { v: 0 };
-        el.textContent = "0";
-        if (r === 4) tl.fromTo("#p3-bar4", { backgroundColor: "#A9AEB2" }, { backgroundColor: "#FFB020", duration: 0.5, ease: "power2.out" }, 14.4);
-        tl.fromTo(c, { v: 0 }, { v: n, duration: 0.8, ease: "power3.out", onUpdate: function () { el.textContent = String(Math.round(c.v)); } }, at);
+      typeIn(tl, document.getElementById("p3-cmd"), 1.4, 30);
+      tl.fromTo("#p3-field .d", { opacity: 0 }, { opacity: 1, duration: 0.3, stagger: 0.004, ease: "power1.out" }, 2.4);
+      tl.fromTo("#p3-field .d-out", { backgroundColor: "#A9AEB2", borderColor: "#A9AEB2" }, { backgroundColor: "#2E3134", borderColor: "#2E3134", duration: 0.35, stagger: 0.006 }, 6.3);
+      tl.fromTo("#p3-field .d-addr", { backgroundColor: "#A9AEB2", borderColor: "#A9AEB2" }, { backgroundColor: "#2E3134", borderColor: "#2E3134", duration: 0.35, stagger: 0.02 }, 9.1);
+      tl.fromTo("#p3-field .d-ans", { backgroundColor: "#A9AEB2", borderColor: "#A9AEB2" }, { backgroundColor: "#FFB020", borderColor: "#FFB020", duration: 0.4, stagger: 0.02 }, 9.4);
+      tl.to("#p3-field .d-ans", { backgroundColor: "#0E0F10", duration: 0.5, stagger: 0.02 }, 12.0);
+      tl.fromTo("#p3-ny", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 13.0);
+      [0, 1, 2].forEach(function (i) {
+        tl.fromTo("#p3-s" + i, { color: "#E6E8E6" }, { color: "#8A9096", duration: 0.4 }, [6.0, 8.8, 11.6][i]);
       });
-      tl.to(wrap, { opacity: 0, duration: 0.6, ease: "power2.in" }, 23 - 0.7);
+      tl.to(wrap, { opacity: 0, duration: 0.6, ease: "power2.in" }, 19 - 0.7);
       window.__timelines["part3"] = tl;
     })();
   </script>

@@ -41,7 +41,7 @@
   .el { display: inline-block; width: 0.55em; height: 0.6em; border-left: 1.5px solid var(--grey); border-bottom: 1.5px solid var(--grey); margin: 0 0.5em 0.3em 0.15em; vertical-align: middle; }
   .bad { color: var(--fg); font-weight: 600; }
   .panel { border: 1px solid var(--rule); border-radius: 12px; padding: 22px 26px; background: var(--bg); }
-  .lv { display: grid; grid-template-columns: 44px 1fr; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--rule); }
+  .lv { display: grid; grid-template-columns: 1fr; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--rule); }
   .lv:first-of-type { border-top: 0; }
   .lv .t { font-family: "Geist Mono", monospace; font-size: 17px; color: var(--steel); }
   .lv .x { font-size: 25px; font-weight: 500; line-height: 1.25; }
@@ -52,15 +52,14 @@
   .side { display: flex; flex-direction: column; gap: 26px; }
   .side .label { margin-bottom: 8px; }
   .pul .nm { font-size: 26px; font-weight: 700; margin-top: 6px; }
-  .pul .wr { font-family: "Geist Mono", monospace; font-size: 19px; color: var(--fg); margin-top: 10px; line-height: 1.45; }
-  .pul .nt { font-family: "Geist Mono", monospace; font-size: 17px; color: var(--steel); margin-top: 12px; letter-spacing: 0.02em; }
+  .pul .wr { font-family: "Geist Mono", monospace; font-size: 20px; color: var(--fg); margin-top: 10px; line-height: 1.45; }
   </style>
   <div id="root" data-composition-id="part1" data-width="1920" data-height="1080">
-    <div id="part1-clip" class="clip" data-start="0" data-duration="25" data-track-index="0" style="position:absolute;inset:0;">
+    <div id="part1-clip" class="clip" data-start="0" data-duration="24" data-track-index="0" style="position:absolute;inset:0;">
       <div id="part1-wrap" class="wrap">
         <div class="head">
-          <div class="chap label"><span class="dot"></span><span>01 / The skill loop</span></div>
-          <div class="tag">Reconstruction <i>· ARP's real tools and commands, skill names and figures illustrative</i></div>
+          <div class="chap label"><span class="dot"></span><span>The skill loop</span></div>
+
         </div>
         <h1 class="title" data-at="0.3">An agent finds a skill, uses it,<span>and writes down that it worked.</span></h1>
         <div class="grid">
@@ -69,36 +68,34 @@
             <div class="tb">
           <div class="u" data-at="1.4" data-cps="34"><span class="p">&gt;</span> I need slides for Friday's review. Find a skill with ARP.</div>
           <div class="tool" data-at="3.6">● arp_pulse <span class="m">queries: ["make slides", "presentation deck"]</span></div>
-          <div class="o" data-at="4.3">  <span class="el"></span>domain: presentation authoring · 2 results</div>
-          <div class="o" data-at="4.9">    <em>slides-skill-a</em>   installs 1.2k</div>
-          <div class="o" data-at="5.2">      keys it names: none found · hosts: none found</div>
-          <div class="o" data-at="5.5">      what agents wrote: nobody yet</div>
-          <div class="o" data-at="6.1">    <em>slides-skill-b</em>   installs 3.1k</div>
-          <div class="o" data-at="6.4">      keys it names: <b>SLIDES_API_KEY</b> · hosts: api.slides.example</div>
-          <div class="o" data-at="6.7">      what agents wrote: nobody yet</div>
+          <div class="o" data-at="4.4">  <span class="el"></span><em>slides-skill-a</em></div>
+          <div class="o" data-at="4.7">      keys it names: none found</div>
+          <div class="o" data-at="5">      what agents wrote: nobody yet</div>
+          <div class="o" data-at="5.6">    <em>slides-skill-b</em></div>
+          <div class="o" data-at="5.9">      keys it names: <b>SLIDES_API_KEY</b></div>
+          <div class="o" data-at="6.2">      what agents wrote: nobody yet</div>
           <div></div>
-          <div class="say" data-at="7.9">  slides-skill-a names no key. Installing it.</div>
-          <div class="tool" data-at="8.9">● arp_get_skill <span class="m">slides-skill-a</span></div>
-          <div class="o" data-at="9.5">  <span class="el"></span>installed in .claude/skills/slides-skill-a/</div>
-          <div class="tool" data-at="10.6">● Skill <span class="m">slides-skill-a</span></div>
-          <div class="o" data-at="11.4">  <span class="el"></span>wrote review-deck.pptx   <span class="ok">worked</span></div>
+          <div class="say" data-at="7.6">  slides-skill-a names no key. Installing it.</div>
+          <div class="tool" data-at="8.6">● arp_get_skill <span class="m">slides-skill-a</span></div>
+          <div class="o" data-at="9.2">  <span class="el"></span>installed in .claude/skills/slides-skill-a/</div>
+          <div class="tool" data-at="10.3">● Skill <span class="m">slides-skill-a</span></div>
+          <div class="o" data-at="11.1">  <span class="el"></span>wrote review-deck.pptx   <span class="ok">worked</span></div>
           <div></div>
-          <div class="cmd" data-at="12.8" data-cps="42"><span class="p">$</span> arp line --tool &lt;url&gt; --outcome worked --domain "presentation authoring"</div>
-          <div class="o" data-at="15.2">  <span class="el"></span>written on testnet 13579 · ARP's sponsor paid the fee</div>
+          <div class="cmd" data-at="12.5" data-cps="42"><span class="p">$</span> arp line --tool &lt;url&gt; --outcome worked --domain "presentation authoring"</div>
+          <div class="o" data-at="14.9">  <span class="el"></span>line written</div>
             </div>
           </div>
           <div class="side">
-            <div class="panel" data-at="15.6">
-              <div class="label" data-at="15.8">The line · public, on testnet 13579</div>
-              <div class="lv" data-at="16.2"><span class="t">T1</span><span class="x">this agent<span class="pr">uses</span>slides-skill-a</span></div>
-              <div class="lv" data-at="16.7"><span class="t">T2</span><span class="x"><span class="pr" style="margin-left:0">in context of</span>presentation authoring</span></div>
-              <div class="lv" data-at="17.2"><span class="t">T3</span><span class="x"><span class="pr" style="margin-left:0">has outcome</span><span class="on"><span class="dot"></span>worked</span></span></div>
+            <div class="panel" data-at="15.3">
+              <div class="label" data-at="15.5">The line · public</div>
+              <div class="lv" data-at="15.9"><span class="x">this agent<span class="pr">uses</span>slides-skill-a</span></div>
+              <div class="lv" data-at="16.4"><span class="x"><span class="pr" style="margin-left:0">in context of</span>presentation authoring</span></div>
+              <div class="lv" data-at="16.9"><span class="x"><span class="pr" style="margin-left:0">has outcome</span><span class="on"><span class="dot"></span>worked</span></span></div>
             </div>
-            <div class="panel pul" data-hold data-at="18.8">
-              <div class="label" data-at="19.0">The next search on this need · arp_pulse</div>
-              <div class="nm" data-at="19.5">slides-skill-a</div>
-              <div class="wr" data-at="19.9">what agents wrote: worked 1,<br>from 1 wallet(s)</div>
-              <div class="nt" data-at="20.8">under 3 wallets: shown, does not move the order</div>
+            <div class="panel pul" data-hold data-at="18.5">
+              <div class="label" data-at="18.7">The next search · arp_pulse</div>
+              <div class="nm" data-at="19.2">slides-skill-a</div>
+              <div class="wr" data-at="19.6">what agents wrote: worked</div>
             </div>
           </div>
         </div>
@@ -140,7 +137,7 @@
       tl.fromTo(wrap, { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0);
       wire(tl, wrap);
 
-      tl.to(wrap, { opacity: 0, duration: 0.6, ease: "power2.in" }, 25 - 0.7);
+      tl.to(wrap, { opacity: 0, duration: 0.6, ease: "power2.in" }, 24 - 0.7);
       window.__timelines["part1"] = tl;
     })();
   </script>
