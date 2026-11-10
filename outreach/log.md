@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-11-10 (three channels that need no production)
+
+Manual update, not a weekly run. Maxime chose to start with the three contacts that do not need ARP online: x402 Doctor, Bhived and HOL. `par-05` Fizzl: reply drafted in Gmail in the existing thread, sending the x402 outcomes feed link in the fields Frits asked for, and saying it is empty until a real buyer writes a line. `par-20` Bhived added: the only contact on its own pages is the form at bhived.ai/contact; text in `drafts/bhived-2026-11-10.md`. `par-02` HOL moved to `to_contact`: HOL Guard scores skills with the HCS-28 baseline, which has no usage or outcome adapter, so `drafts/hol-arp-usage-adapter-2026-11-10.md` holds an `arp-usage` adapter sheet in that shape, a hol-guard issue and a short message. All ten skill lines in ARP's feed are ARP's own rehearsals; every text says so. Nothing sent or posted.
+
 ## 2026-11-09 (agent marketplaces, targeted)
 
 Same day, second pass at Maxime's request: each message now opens on a problem that marketplace has, from public evidence only, with the source and its date. `drafts/agent-marketplaces-2026-11-09.md` starts with a table (problem, evidence, ARP answer, today or next, ask, priority) and the eight texts were rewritten around it, under 140 words each. Order: Apify (Store test checks only a default-input run; failures surface in Issues tabs agents do not read), Nevermined (no refund after paying), x402scan (volume rankings gamed), Olas Mech (missed deadlines, failure reasons not visible), Virtuals ACP (evaluator incentives, wrong provider picked), Agentverse (popularity ranking, offline agents listed), AI Agent Store (listing quality not verifiable, per an independent review), Swarms (no documented review step; its own research names Sybil sellers). No public evidence of a problem was found for Heurist Mesh: `par-14` set to `watch`, no text. Pipeline `why` updated for the nine rows. Still no Gmail draft and nothing sent.
