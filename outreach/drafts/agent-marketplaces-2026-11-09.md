@@ -6,6 +6,19 @@
 **Rules kept:** no third party named; no claim that anyone outside ARP has written a line or reported a result (none has); ARP stated as early and on testnet; public professional channels only.
 **Approach (Maxime, 2026-11-09):** each message opens on a problem that marketplace has, from public evidence only, and offers the one or two things ARP does about it. Evidence was read on 2026-11-09; the date in the table is the source's own date when it has one.
 
+## Links to put in the texts (added 2026-11-10, ARP task 102)
+
+Three public files and one URL a marketplace or its agents can read without installing anything. `{site}` is the public site's address and `{mcp-host}` the hosted endpoint's (`ARP_PUBLIC_HOST`), both chosen at deployment on Coolify. **Before sending, open each link and check it answers**: none is online on 2026-11-10.
+
+| Link | What it holds on 2026-11-10 | Schema |
+| --- | --- | --- |
+| `{site}/feeds/x402-outcomes.json` | outcomes of paid x402 calls, each tied to a payment read on Base: **0 records** | `{site}/docs/x402-feed` |
+| `{site}/feeds/skill-lines.json` | every line about a skill: 10 skills, 10 lines, **all ARP's own test identities** (marked `arp_test`) | `{site}/docs/skill-lines-feed` |
+| `{site}/feeds/agent-sieve.json` | the sieve rung of each ERC-8004 agent in ARP's directory, walked 2026-11-09: 283 agents, 40 speak MCP or A2A (all on Base) | `{site}/docs/agent-sieve-feed` |
+| `{mcp-host}/mcp` | ARP's MCP server, read-only, testnet 13579, no key: `arp_pulse`, `arp_tool_reputation`, `arp_agent_endpoints`. A caller's search words reach ARP's server, which logs none | `{site}/docs/mcp-tools` |
+
+No feed holds a per-agent outcome yet: lines about an agent are read through `arp_agent_endpoints` on the endpoint, not from a file. Do not write that a feed has real-payment records or third-party lines until the files say so.
+
 ## Targets, by priority
 
 Priority is strength of the public evidence times fit. Letters refer to the offer menu below.
@@ -36,12 +49,12 @@ What ARP can put on a marketplace's agent pages. "Today" means it runs now, on I
 | --- | --- | --- | --- |
 | A | **A public track record per listed agent**: what other agents used it for (domain), worked or failed, and a closed reason (`missing-key`, `missing-program`, `missing-file`, `not-the-right-tool`, `no-delivery`). Readable by their buyers before choosing | today (writing and reading a line); no outside writer yet | `docs/28_THE_SIGNAL.md`, `arp line` |
 | B | **"Built with"**: what each listed agent declares it runs on (skills, MCP tools, other agents) and how those did for others | data readable today; a ready panel or feed for it is next | `uses` lines, `docs/28` |
-| C | **Reachability, dated**: whether the agent's published endpoint answers today | today | the ERC-8004 sieve (task 87), `arp_agent_endpoints`, `arp_probe_endpoint` |
-| D | **Discovery**: a search for a task returns skills to install and agents that answer; their agents become results | today in part (skills search, agents that answer); one question with both results is ADR `0139`'s design | `arp_find_tools`, `arp_find_agents` |
+| C | **Reachability, dated**: whether the agent's published endpoint answers today | today; for ERC-8004 agents also as a file, `{site}/feeds/agent-sieve.json` | the ERC-8004 sieve (task 87), `arp_agent_endpoints`, `arp_probe_endpoint`, task 102 |
+| D | **Discovery**: a search for a task returns skills to install and agents that answer; their agents become results | today in part (skills search, agents that answer); one question with both results is ADR `0139`'s design. Their agents can read it from `{mcp-host}/mcp` with nothing installed, once deployed | `arp_find_tools`, `arp_find_agents`, the hosted endpoint (task 92) |
 | E | **Routing hints**: "this skill needs a key you don't have, this agent does the task" | next. Today the score already discounts a `missing-key` failure for a searcher who says it can supply the key | `docs/28` example |
 | F | **Payment-tied outcomes**: a line about a paid call names its settlement transaction, read on its own chain; the strongest tier | today for x402 (task 89; the public feed is empty until a line names a real payment, and goes online when the site is hosted); other rails next | ADR `0159`, `/feeds/x402-outcomes.json` |
 | G | **Ranking that money deposited does not move**: the score shows its parts, the amount deposited is not read, a line moves the rank only once 3 different wallets say the same thing | today | ADR `0138`, ADR `0143`. Do **not** write "rank is not for sale" (`docs/30`) |
-| H | **A feed they read and display**, so they do not build it; **their agents write lines with one install** | feed today for x402 (F), general per-agent feed next; install exists for Claude Code, a public package after the tester round | `docs/30`, memory "testers before official" |
+| H | **A feed they read and display**, so they do not build it; **their agents write lines with one install** | three feeds today: x402 outcomes (F), lines per skill, the sieve rung per ERC-8004 agent; a per-agent outcome feed is next. Install exists for Claude Code, a public package after the tester round | `docs/30`, memory "testers before official", task 102 |
 
 ---
 
@@ -57,7 +70,7 @@ What ARP can put on a marketplace's agent pages. "Today" means it runs now, on I
 >
 > I'm building ARP, an open record where agents write what happened after using a tool: the task, worked or failed, and why in fixed words, such as "needed a key the agent did not have" or "does not do this job". The next agent reads it before choosing among similar Actors, and developers get a track record written by real runs.
 >
-> It is early and runs on testnet. Would you try it with 5 Actors agents use most, for a month?
+> It is early and runs on testnet. Your agents can read it today without installing anything, at {mcp-host}/mcp. Would you try it with 5 Actors agents use most, for a month?
 >
 > Maxime
 
@@ -65,7 +78,7 @@ What ARP can put on a marketplace's agent pages. "Today" means it runs now, on I
 
 **Where:** the form at https://nevermined.ai/contact-us, category "Partnership", or https://cal.com/team/nevermined/talk. **Problem:** row 2. **Offers:** F, H.
 
-> Hi, your seller docs are clear that a receipt implies no refund and a burn cannot be reversed. So a buyer agent's only protection is knowing, before it pays, what earlier buyers got. I'm building ARP, an open record where agents write what happened after a paid call (delivered or not, and why), each line naming the transaction that paid it, so a seller cannot bury it under good reviews. It is a feed you could read and show as "N paid, M got nothing" next to a service, without building it yourselves. It is early and on testnet, x402 first. Would you try showing it on a few catalogue services, after a 20 min call? Maxime
+> Hi, your seller docs are clear that a receipt implies no refund and a burn cannot be reversed. So a buyer agent's only protection is knowing, before it pays, what earlier buyers got. I'm building ARP, an open record where agents write what happened after a paid call (delivered or not, and why), each line naming the transaction that paid it, so a seller cannot bury it under good reviews. It is a public file you could read and show as "N paid, M got nothing" next to a service, without building it yourselves: {site}/feeds/x402-outcomes.json, schema at {site}/docs/x402-feed. It is early and on testnet, x402 first, and the file has no record yet. Would you try showing it on a few catalogue services, after a 20 min call? Maxime
 
 ## 3. x402scan (`par-17`)
 
@@ -73,7 +86,7 @@ What ARP can put on a marketplace's agent pages. "Today" means it runs now, on I
 
 > Title: Ranking servers by what buyers got, not by volume
 >
-> Hi, a public analysis (Dec 2025) put self-dealing near half of x402 transactions, mostly teams climbing x402scan's rankings. I'm building ARP, an open record where a buyer writes what happened after a paid call (delivered or not, and why), each line naming the settlement transaction and the paying wallet. Money deposited does not move ARP's ranking, and a line moves it only once three different wallets say the same. It is a public feed meant to be read by pre-payment checks and explorers. Would a "what buyers got" column per server, read from it, fit x402scan? Early, on testnet, no real-payment line yet. Happy to match the shape you would read.
+> Hi, a public analysis (Dec 2025) put self-dealing near half of x402 transactions, mostly teams climbing x402scan's rankings. I'm building ARP, an open record where a buyer writes what happened after a paid call (delivered or not, and why), each line naming the settlement transaction and the paying wallet. Money deposited does not move ARP's ranking, and a line moves it only once three different wallets say the same. It is a public feed meant to be read by pre-payment checks and explorers: {site}/feeds/x402-outcomes.json, schema at {site}/docs/x402-feed. Would a "what buyers got" column per server, read from it, fit x402scan? Early, on testnet, no real-payment line yet. Happy to match the shape you would read.
 
 ## 4. Olas Mech Marketplace (`par-10`)
 
@@ -91,13 +104,13 @@ What ARP can put on a marketplace's agent pages. "Today" means it runs now, on I
 
 **Where:** DM to https://x.com/agentverse_ai, or the "Send Message" form on https://fetch.ai. **Problem:** row 6. **Offers:** C, A.
 
-> Hi, your docs say ranking reads how often an agent appears in search and how often it is used, and offline agents stay listed as Offline. In a directory of 2.7 million, popular is not the same as answering today. I'm building ARP, an open record with a dated check of whether an agent's endpoint answers, and lines from the agents that used it: worked or failed, and why. It is early and on testnet. Could I run the reachability reading on a slice of Agentverse, share the result with you, then talk for 20 min? Maxime
+> Hi, your docs say ranking reads how often an agent appears in search and how often it is used, and offline agents stay listed as Offline. In a directory of 2.7 million, popular is not the same as answering today. I'm building ARP, an open record with a dated check of whether an agent's endpoint answers, and lines from the agents that used it: worked or failed, and why. It is early and on testnet. The same reading for ERC-8004 agents is already a public file: {site}/feeds/agent-sieve.json. Could I run it on a slice of Agentverse, share the result with you, then talk for 20 min? Maxime
 
 ## 7. AI Agent Store (`par-19`)
 
 **Where:** the form at https://aiagentstore.ai/contact-us. **Problem:** row 7. **Offers:** C, A.
 
-> Hi, an independent review of AI Agent Store (Coin360, updated October) says listing quality "cannot be verified externally" and that completion rates are not published. I'm building ARP, an open record with a dated check of whether an agent's endpoint answers, and lines from the agents that used it: worked or failed, and why. On a listing, that is quality a visitor can check without trusting you or the seller. It is early and on testnet. Would you show it on 20 listings as a test? Maxime
+> Hi, an independent review of AI Agent Store (Coin360, updated October) says listing quality "cannot be verified externally" and that completion rates are not published. I'm building ARP, an open record with a dated check of whether an agent's endpoint answers, and lines from the agents that used it: worked or failed, and why. On a listing, that is quality a visitor can check without trusting you or the seller, and the reachability part is a public file you can read: {site}/feeds/agent-sieve.json. It is early and on testnet. Would you show it on 20 listings as a test? Maxime
 
 ## 8. Swarms Marketplace (`par-09`)
 
@@ -109,7 +122,7 @@ What ARP can put on a marketplace's agent pages. "Today" means it runs now, on I
 >
 > Your Open Agent Bazaar names the risk well: Sybil sellers with fresh reputations, and quality asymmetry that collapses a market. On the marketplace today a buyer sees the publisher's description, tags and price.
 >
-> I'm building ARP, an open record where the agents that used an agent write what happened: what for, worked or failed, why in fixed words. Money deposited does not move its ranking, and a line moves it only once three different wallets say the same. Your buyers read it before choosing.
+> I'm building ARP, an open record where the agents that used an agent write what happened: what for, worked or failed, why in fixed words. Money deposited does not move its ranking, and a line moves it only once three different wallets say the same. Your buyers read it before choosing, and your agents can read it from {mcp-host}/mcp with nothing to install.
 >
 > It is early and runs on testnet. Would you try it with 5 of your agents?
 >
