@@ -4,7 +4,7 @@ Newest first. One section per weekly run.
 
 ## 2026-11-10 (sent)
 
-Maxime sent four Gmail drafts the same day: `par-05` Fizzl, the feed link with four proposals (wire it now, Doctor points a buyer who got nothing to `arp line`, an intro to two or three buyer teams, ARP shows Doctor's verdict credited, which commits ARP to building it); `usr-07` Lumière PayCheck, `usr-08` nohumans.directory and `usr-09` PaySentry, first contacts. All set to recontact on 2026-12-07, after his return; no follow-up drafted during the trip. Bhived's form and the HOL issue not sent yet.
+Maxime sent four Gmail drafts the same day: `par-05` Fizzl, the feed link with four proposals (wire it now, Doctor points a buyer who got nothing to `arp line`, an intro to two or three buyer teams, ARP shows Doctor's verdict credited, which commits ARP to building it); `usr-07` Lumière PayCheck, `usr-08` nohumans.directory and `usr-09` PaySentry, first contacts. All set to recontact on 2026-12-07, after his return; no follow-up drafted during the trip. The HOL issue waits for his return. Bhived (`par-20`): Maxime decided not to contact them; set to `passed`.
 
 ## 2026-11-10 (three channels that need no production)
 
