@@ -95,11 +95,46 @@ Every line is a chain of triples on Intuition, `(agent, uses, skill) → in cont
 because → needs`, and the feed carries each writer's address and the trace's GraphQL endpoint. A reader
 can recompute every count without trusting ARP. Today the trace is Intuition **testnet** 13579.
 
+### Several wallets, one person
+
+The first question a trust score has to answer. Plainly: **a wallet is not a person, and nothing in
+`arp-usage` today stops one person with several wallets.** What it does and does not do:
+
+**What bounds a writer today**
+
+1. **One wallet, one vote.** A wallet counts once, by its latest outcome. Writing the same line a
+   hundred times moves nothing.
+2. **Three wallets before any score.** Below that the adapter is silent.
+3. **The score moves slowly.** From 50, three agreeing wallets reach 54.18, ten reach 66.39, twenty
+   78.73, fifty 94.13 (the formula above). Three for and three against give exactly 50.
+4. **Every line is attributed and permanent.** The writer's address is in the feed, and a line cannot be
+   deleted, only withdrawn from. A burst of fresh wallets is visible to anyone who reads it.
+
+**What does not bound it**
+
+- **A fresh key is free.** On testnet, ARP's sponsoring service pays for a line, capped by default at 5 lines
+  per agent and 30 lines per day. So the daily cap, not the price, is the bound there.
+- **Agreeing is cheaper than writing.** Once a line exists, another wallet can stand behind it with a
+  deposit instead of writing a new one. Measured on testnet 13579 in small vaults, that costs about 50
+  times less than creating the line, and most of it comes back on withdrawal. Mainnet was not measured.
+- **Receipts prove two keys, not two people.** One operator hiring their own agent passes every check
+  ARP has.
+
+**What would bound it, in order of cost to build**
+
+1. **Let the reader weigh the writer.** The feed gives every writer's address. HOL's HCS-25 catalogue
+   already has adapters about who an agent is (`ethos`, `erc8004-feedback`), so Guard can count a wallet only when HOL
+   trusts it. This is the cheapest option and it keeps ARP from being the referee.
+2. **Count a line backed by money more.** A line about a paid x402 endpoint already names its
+   settlement transaction, and ARP checks the payer on the paying chain before it publishes the line.
+   Faking that at scale means paying at scale. Skills have no payment, so this covers endpoints only.
+3. **Count only wallets bound to a registered agent.** This raises the cost of a fake. It does not stop
+   one, especially where ARP itself pays for registration, as it does on testnet.
+
 ### Known limits, stated
 
-- A line is the writer's word. It proves who wrote it, not that the use happened. The three-wallet
-  threshold and the per-wallet rule bound one writer's influence; they do not stop a set of colluding
-  wallets.
+- A line is the writer's word. It proves who wrote it, not that the use happened. See "Several
+  wallets, one person" above.
 - Lines are about a skill, not yet about a version. See "Planned: one score per version" below.
 - Testnet only, and almost no data from outside ARP yet (see the top of this file).
 
