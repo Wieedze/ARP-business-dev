@@ -1,7 +1,9 @@
-# ARP signals as HCS-25 gates — proposal v1
+# ARP signals as HCS-25 gates — proposal v2
 
 **Status:** draft for discussion with Zet (Jérémie Olivier), before the Adapter Layer working group.
-Not implemented. Written 2026-11-11 by Maxime (ARP). v1 follows an independent review of v0 the same day.
+Not implemented. Written 2026-11-11 by Maxime (ARP). v1 followed an independent review of v0 the same
+day. v2 adds section 4: agents' lines, modular by domain and by subject type, weighted by the
+reputation of their writer through the Intuition adapter, rather than counted only when paid.
 **Builds on:** HCS-25 v1.0 (Draft) and the composition graph of
 [hiero-consensus-specifications#42](https://github.com/hiero-ledger/hiero-consensus-specifications/pull/42)
 (v1.1, open). Operator names and status rules follow that PR and change if it changes.
@@ -187,7 +189,13 @@ adapter is used, and it is the first item of the prototype (section 9).
 
 With the payee and price checked, one false `no-delivery` costs one payment to the endpoint plus gas,
 and closing the gate takes three distinct payers. For a 0.001 USDC endpoint that is about 0.003 USDC
-plus gas: cheap. The gate is only as strong as the endpoint's price, which is question 5.
+plus gas: cheap. Counted this way, the gate is only as strong as the endpoint's price.
+
+The proposed answer is section 4.3: weigh each payer by its reputation in the Intuition adapter, and
+close the gate when the **weighted mass** of `no-delivery` reports passes a threshold the integrator
+sets. Three new wallets then weigh almost nothing, and two reputable payers can suffice. The payment
+stays as evidence; it stops being the only way a report counts. The count of 3 above is the form to
+use until that adapter exists.
 
 ### 3.7 Status
 
@@ -209,13 +217,86 @@ generated 2026-11-10, 0 records: no buyer has written one yet.
 
 ---
 
-## 4. Built with Zet: corroboration
+## 4. Agents' lines, weighted by the Intuition adapter
 
-#42's `corroboration-gate.json` gates on a corroboration component. ARP has raw material for one:
-agents' lines on a skill version (used, in which domain, outcome, reason, what was missing). Alone it
-cannot gate, because distinct wallets are not distinct people. Weighted by the relative and transitive
-reputation Zet described for his Intuition adapter (call of 2026-11-10), it could. The proposal is to
-specify it together once that adapter exists.
+### 4.1 Who does what
+
+Agreed on the call of 2026-11-10: Zet builds one generic Intuition adapter for HCS-25; ARP is a
+source of signals and builds no second adapter on the same protocol. So the two kinds of ARP output
+take two roads:
+
+| Output | What it is | Road |
+| --- | --- | --- |
+| **Lines** | an agent's word about a subject it used | written on Intuition; read and weighted by the Intuition adapter |
+| **Computed facts** | `arp-contents` (section 2), and the payment checks of section 3 | signed by ARP as a named attestor; published as ARP components |
+
+A line alone cannot gate: distinct wallets are not distinct people. The Intuition adapter's relative
+and transitive reputation is what gives a line weight.
+
+### 4.2 One line, three layers, one evidence module per subject type
+
+ARP's line is written in form B (`docs/28_THE_SIGNAL.md` in `intuition-box/ARP`): each triple is the
+subject of the next, so the same sentence always has the same id.
+
+| Layer | Triples | Today |
+| --- | --- | --- |
+| 1. Core | `T1 (agent, uses, subject)`, `T3 (…, has outcome, worked \| failed)`, `T4 (…, because, reason)`, then `needs` / `with` | written |
+| 2. Domain | `T2 (T1, in context of, domain)`: a category of ARP's domain tree, whose top is OASF 1.1.0's skills taxonomy | written |
+| 3. Evidence | `T5 (T4, <module word>, evidence)` | written for x402 only (`paid with`) |
+
+The core and the domain are the same for every subject. The evidence layer is a module per subject
+type, plugged in at the same place:
+
+| Subject type | Evidence | In ARP |
+| --- | --- | --- |
+| skill | its version (git tree id of the directory, section 2.3) | the id is computed; no line carries it yet |
+| MCP server | ARP's dated probe reading: answers or not | the probe runs; its readings stay off chain (ADR `0093`) |
+| tool | its published version, the probe if it has an endpoint | to define |
+| x402 endpoint | the payment, read on its chain; payee and price (section 3.5) | the payment is written; payee and price are ARP task 122 |
+| agent | the hire receipt its node signs | the receipt is signed; no line carries it yet |
+
+A new subject type is a new module; nothing else changes. The line does not carry the subject's type
+today; adding it is part of this proposal.
+
+### 4.3 The weight of a line
+
+```
+weight = reputation(writer, domain) × domain proximity × evidence factor
+```
+
+- **Reputation (Intuition adapter).** Relative and transitive, ideally per domain: a writer reliable on
+  security skills is not thereby reliable on video ones. Questions 7 and 8.
+- **Domain proximity (ARP, exists).** ARP's search already weighs a line by the distance between its
+  domain and the one asked about: 1 in the same domain, 0.5 one level above or below, 0 elsewhere,
+  siblings included. The same rule can apply to reputation.
+- **Evidence factor (ARP, held at 1).** Every proof weighs 1 today, on purpose: a self-hire passes
+  every check, as does a seller buying its own endpoint or a skill's author praising it. A factor above
+  1 would reward whoever manufactured the proof. It can rise only once two independent parties can be
+  told from one, which is question 10.
+
+This replaces ARP's own rule that a line counts only from 3 wallets saying the same thing (ADR `0143`):
+the threshold becomes a weighted mass, set in the graph.
+
+Absent information counts for nothing, consistent with #42's rule 4: a subject with no line in a
+domain gets no constraint and no credit there.
+
+### 4.4 Into HCS-25
+
+HCS-25 scores a subject without knowing the domain it is looked up in, while a line's weight depends on
+it. Two ways in, question 11:
+
+- **A component per domain**, `arp-lines.<domain>`: HCS-25 lets an adapter declare its component naming
+  strategy, so the graph picks the domain it cares about.
+- **A domain parameter** in the integrator's configuration: one component, one domain per graph.
+
+`scoped`, as v1.0 defines it, does not express this: it says an adapter enters the denominator only
+where it applies.
+
+### 4.5 Corroboration
+
+Weighted lines are the input #42's `corroboration-gate.json` is written for: a score capped until the
+lines of reputable writers in the subject's domain corroborate it. The proposal is to specify that
+component together once the Intuition adapter exists.
 
 ---
 
@@ -284,25 +365,41 @@ implementation.
 | E4 | quality 80, 3 `no-delivery`, snapshot 10 days old | 0 `stale` → 0 | 30, status `stale` |
 | E5 | quality 80, no qualifying record | no output | 80, no constraint applied |
 
-E2 is the case v0 got wrong: worked reports no longer outweigh three paid failure reports. The status
-reported for S5 and E5's output node depends on #42's open thread on rules 4 and 5 (question 3).
+E2 is the case v0 got wrong: worked reports no longer outweigh three paid failure reports. S5 and E5
+follow the answer to question 3: absent information counts for nothing, so no constraint applies.
 
 ---
 
 ## 7. Questions for Zet and the working group
 
+**HCS-25 and #42**
+
 1. Can a graph reference the components of a weight-0 (informational) adapter? One sentence in #42
    would settle it.
 2. How do HCS-28's baseline adapters (dotted ids) enter an HCS-25 configuration?
-3. A `gate` whose condition could not be evaluated: what status does the output node report (#42's
-   comment of 2026-10-29)?
-4. Subject mapping: a skill as a git tree id, an endpoint as a canonical URL. What HCS-25 Subject do
-   they become (HCS-14 UAID, registry)?
-5. `arp-delivery` at low prices: three payments of 0.001 USDC close the gate. Weigh payers with the
-   Intuition reputation, or require a minimum total paid?
+3. ~~A `gate` whose condition could not be evaluated: what status does the output node report?~~
+   **Answered:** absent information counts for nothing; it is effective only when present. The
+   gate applies no constraint (S5, E5).
+4. Subject mapping: a skill as a git tree id, an MCP server, a tool, an endpoint as a canonical URL, an
+   agent. What HCS-25 Subject does each become (HCS-14 UAID, registry)?
+5. With weighted reports (section 4.3), who sets the weighted mass that closes a gate: the adapter or
+   the integrator's graph?
 6. Where do these live: adapter pages in the HCS-25 catalogue and an adapter plus collector in
    `hashgraph-online/standards-sdk`, as `ans-trust-discovery` did (#184)? The detector would be
    referenced as a namespaced, versioned definition.
+
+**The Intuition adapter**
+
+7. Is its relative and transitive reputation computed per domain, or global? If global, domain
+   proximity stays on ARP's side only.
+8. What carries the reputation: the signing address, the agent's ERC-8004 atom, or the operator behind
+   the agent?
+9. Does the adapter read ARP's lines from the Intuition graph directly (form B), or from an ARP feed?
+10. Can reputation tell when a line's writer and the subject's owner are one party (a skill's author,
+    a seller buying its own endpoint, a self-hire)? That is what holds ARP's evidence factor at 1.
+11. The domain in HCS-25: one component per domain, or a domain parameter in the configuration?
+12. Vocabulary: a shared domain tree (OASF 1.1.0)? Can ARP's predicates (`has outcome`, `because`,
+    `needs`, `with`) enter Intuition's canonical vocabulary?
 
 ## 8. Re-derive
 
@@ -334,4 +431,5 @@ same function reproduces #42's `safety-cap.json` id (`ba1d6f33…e876`).
 2. ARP prototype: the payee and price check against the 402 answer; the tree id and detector version
    in each reading; both adapters' components; section 6 reproduced by the implementation.
 3. Proposal to the working group: adapter and signal pages, then an adapter and collector PR.
-4. Corroboration specified with Zet once the Intuition adapter exists.
+4. With Zet, once the Intuition adapter exists: the line's evidence modules and subject type written
+   on chain, the weighted form of `arp-delivery`, and the corroboration component (section 4).
