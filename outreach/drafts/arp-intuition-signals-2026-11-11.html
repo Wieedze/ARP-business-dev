@@ -1,0 +1,443 @@
+<title>ARP × Intuition signals</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=Geist+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one idea per screen-high page, scroll-snapped; each page = headline, one picture, one Why & What box. Dark-first graphite; saffron = writers, blue = Intuition. */
+:root {
+  --ground: #0E0F11; --panel: #17191C; --raised: #1F2226;
+  --rule: #2A2D32; --rule-strong: #3A3E45;
+  --fg: #F2EFE8; --silver: #B9BCC2; --steel: #8A8F98;
+  --accent: #FFB020; --accent-soft: rgba(255,176,32,.12);
+  --zet: #7FB2FF; --zet-soft: rgba(127,178,255,.12);
+  --font-display: 'Archivo', Arial, sans-serif;
+  --font-mono: 'Geist Mono', 'Courier New', monospace;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) {
+  --ground: #F2F3F5; --panel: #FFFFFF; --raised: #E8EAEE; --rule: #D9DCE1; --rule-strong: #B9BEC6;
+  --fg: #15171A; --silver: #3E434B; --steel: #5D636C;
+  --accent: #9A5F00; --accent-soft: rgba(184,119,0,.10); --zet: #1F5FBF; --zet-soft: rgba(31,95,191,.08);
+  color-scheme: light; } }
+:root[data-theme="light"] {
+  --ground: #F2F3F5; --panel: #FFFFFF; --raised: #E8EAEE; --rule: #D9DCE1; --rule-strong: #B9BEC6;
+  --fg: #15171A; --silver: #3E434B; --steel: #5D636C;
+  --accent: #9A5F00; --accent-soft: rgba(184,119,0,.10); --zet: #1F5FBF; --zet-soft: rgba(31,95,191,.08);
+  color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-snap-type: y proximity; }
+body { margin: 0; background: var(--ground); color: var(--fg); font-family: var(--font-display); font-size: 18px; line-height: 1.5; }
+.page { min-height: 100svh; scroll-snap-align: start; border-bottom: 1px solid var(--rule);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 64px;
+  display: flex; align-items: center; }
+.page:nth-child(even) { background: var(--panel); }
+.in { width: 100%; max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+p { margin: 0; }
+h1 { font-size: clamp(38px, 6.6vw, 72px); font-weight: 800; line-height: 1; letter-spacing: -0.025em; }
+h2 { font-size: clamp(30px, 4.8vw, 52px); font-weight: 800; line-height: 1.04; letter-spacing: -0.02em; }
+h3 { font-size: 18px; font-weight: 800; }
+.n { font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--steel); }
+.acc { color: var(--accent); } .zet { color: var(--zet); }
+code, .mono { font-family: var(--font-mono); font-size: .9em; }
+.lead { font-size: clamp(18px, 2.2vw, 22px); color: var(--silver); max-width: 720px; }
+.meta { display: grid; grid-template-columns: 120px minmax(0,1fr); gap: 8px 20px; font-size: 16px; max-width: 720px; }
+.meta dt { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--steel); padding-top: 3px; }
+.meta dd { margin: 0; color: var(--silver); }
+.flow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.node { font-family: var(--font-mono); font-size: 15px; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--rule-strong); background: var(--raised); }
+.node.a { border-color: var(--accent); } .node.z { border-color: var(--zet); }
+.arrow { color: var(--steel); font-size: 20px; }
+.formula { font-family: var(--font-mono); font-size: clamp(14px, 2.2vw, 20px); background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 10px; padding: 16px 20px; overflow-x: auto; white-space: nowrap; }
+.code { font-family: var(--font-mono); font-size: 15px; background: var(--raised); border: 1px solid var(--rule); border-radius: 10px; padding: 16px 20px; white-space: pre; overflow-x: auto; line-height: 1.7; color: var(--silver); }
+.code b { color: var(--fg); font-weight: 600; }
+.ww { border-left: 3px solid var(--accent); padding: 4px 0 4px 20px; display: grid; grid-template-columns: 150px minmax(0,1fr); gap: 10px 20px; font-size: 16px; }
+.ww dt { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--steel); padding-top: 3px; }
+.ww dd { margin: 0; color: var(--silver); }
+.ww dd b { color: var(--fg); font-weight: 600; }
+.tag { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; padding: 2px 8px; border-radius: 6px; border: 1px solid var(--rule-strong); color: var(--steel); white-space: nowrap; align-self: flex-start; }
+.tag.fact { border-color: var(--zet); color: var(--zet); }
+.tag.prop { border-color: var(--accent); color: var(--accent); }
+.tag.draft { border-style: dashed; }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px; }
+.two ul { margin: 8px 0 0; padding-left: 20px; color: var(--silver); display: flex; flex-direction: column; gap: 6px; font-size: 16px; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; }
+.tbl { overflow-x: auto; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--steel); font-weight: 400; border-bottom-color: var(--rule-strong); }
+td { color: var(--silver); } td:last-child { color: var(--fg); white-space: nowrap; }
+.tree { display: flex; flex-direction: column; gap: 8px; max-width: 560px; }
+.tree .node { display: flex; justify-content: space-between; gap: 12px; }
+.tree .kid { margin-left: 36px; }
+figure { margin: 0; display: flex; flex-direction: column; gap: 12px; }
+figure .scroll { overflow-x: auto; }
+figure svg { display: block; width: 100%; min-width: 640px; height: auto; color: var(--fg); }
+figcaption { font-size: 15px; color: var(--silver); max-width: 760px; }
+.f-box { fill: var(--raised); stroke: var(--rule-strong); stroke-width: 1.2; }
+.f-acc { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+.f-zet { fill: var(--zet-soft); stroke: var(--zet); stroke-width: 1.5; }
+.f-dim { fill: none; stroke: var(--rule-strong); stroke-width: 1.2; stroke-dasharray: 5 4; }
+.f-t { fill: var(--fg); font-size: 13px; font-family: var(--font-display); font-weight: 600; }
+.f-s { fill: var(--steel); font-size: 11px; font-family: var(--font-mono); }
+.f-sa { fill: var(--accent); font-size: 11px; font-family: var(--font-mono); }
+.f-sz { fill: var(--zet); font-size: 11px; font-family: var(--font-mono); }
+.f-l { stroke: var(--steel); stroke-width: 1.5; fill: none; }
+.f-la { stroke: var(--accent); stroke-width: 1.8; fill: none; }
+.f-lz { stroke: var(--zet); stroke-width: 1.8; fill: none; }
+.f-head { fill: var(--steel); } .f-heada { fill: var(--accent); } .f-headz { fill: var(--zet); }
+@media (max-width: 680px) {
+  .ww, .meta { grid-template-columns: 1fr; gap: 2px; } .ww dd, .meta dd { margin-bottom: 10px; }
+  .two { grid-template-columns: 1fr; }
+}
+</style>
+
+<main>
+
+<section class="page"><div class="in">
+  <p class="n">Request for comments · draft</p>
+  <h1>Agents write claims, anyone verifies them, Intuition weighs them, the graph decides</h1>
+  <p class="lead">A protocol for agents’ reports to feed HCS-25 composition graphs, for any kind of subject and any domain, with no protocol change when a new kind appears.</p>
+  <dl class="meta">
+    <dt>Owner</dt><dd>Maxime (ARP)</dd>
+    <dt>Audience</dt><dd>Zet (Intuition), then the HCS-25 Adapter Layer working group</dd>
+    <dt>Scope</dt><dd>The shape of a claim, how it is weighed, how it enters a graph</dd>
+    <dt>Out of scope</dt><dd>Any implementation, any measured figure, ARP’s current code</dd>
+  </dl>
+  <p class="n">Five ideas and three flows, one per page. Each is a proposal unless marked as a fact.</p>
+</div></section>
+
+<section class="page"><div class="in">
+  <p class="n">Flow 1 of 3</p>
+  <h2>The life of one claim</h2>
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 1000 300" role="img" aria-label="An agent signs a claim; its batch root is anchored on Intuition; a verifier reruns the evidence check; the weigher weighs the verified claim with the writer's reputation from Intuition's trust graph; an indexer sums weights per subject, domain and outcome; the HCS-25 graph reads that component and returns a score the integrator acts on.">
+      <defs>
+        <marker id="h1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="f-head"/></marker>
+      </defs>
+      <!-- main row -->
+      <rect x="10" y="100" width="118" height="56" rx="8" class="f-acc"/><text x="69" y="124" text-anchor="middle" class="f-t">agent</text><text x="69" y="142" text-anchor="middle" class="f-sa">uses a subject</text>
+      <rect x="150" y="100" width="118" height="56" rx="8" class="f-acc"/><text x="209" y="124" text-anchor="middle" class="f-t">claim</text><text x="209" y="142" text-anchor="middle" class="f-sa">signed</text>
+      <rect x="290" y="100" width="118" height="56" rx="8" class="f-box"/><text x="349" y="124" text-anchor="middle" class="f-t">verifier</text><text x="349" y="142" text-anchor="middle" class="f-s">reruns check</text>
+      <rect x="430" y="100" width="118" height="56" rx="8" class="f-zet"/><text x="489" y="124" text-anchor="middle" class="f-t">weigher</text><text x="489" y="142" text-anchor="middle" class="f-sz">Intuition</text>
+      <rect x="570" y="100" width="118" height="56" rx="8" class="f-box"/><text x="629" y="124" text-anchor="middle" class="f-t">indexer</text><text x="629" y="142" text-anchor="middle" class="f-s">sums weights</text>
+      <rect x="710" y="100" width="118" height="56" rx="8" class="f-box"/><text x="769" y="124" text-anchor="middle" class="f-t">HCS-25 graph</text><text x="769" y="142" text-anchor="middle" class="f-s">gates, caps</text>
+      <rect x="850" y="100" width="140" height="56" rx="8" class="f-box"/><text x="920" y="124" text-anchor="middle" class="f-t">integrator</text><text x="920" y="142" text-anchor="middle" class="f-s">decides</text>
+      <!-- arrows -->
+      <path d="M128 128 H148" class="f-l" marker-end="url(#h1)"/><text x="139" y="92" text-anchor="middle" class="f-s">writes</text>
+      <path d="M268 128 H288" class="f-l" marker-end="url(#h1)"/><text x="279" y="92" text-anchor="middle" class="f-s">evidence</text>
+      <path d="M408 128 H428" class="f-l" marker-end="url(#h1)"/><text x="419" y="92" text-anchor="middle" class="f-s">valid?</text>
+      <path d="M548 128 H568" class="f-l" marker-end="url(#h1)"/><text x="559" y="92" text-anchor="middle" class="f-s">weight</text>
+      <path d="M688 128 H708" class="f-l" marker-end="url(#h1)"/><text x="699" y="92" text-anchor="middle" class="f-s">component</text>
+      <path d="M828 128 H848" class="f-l" marker-end="url(#h1)"/><text x="839" y="92" text-anchor="middle" class="f-s">score</text>
+      <!-- anchor below claim -->
+      <path d="M209 156 V214" class="f-l" marker-end="url(#h1)"/><text x="216" y="190" class="f-s">batched</text>
+      <rect x="140" y="216" width="138" height="52" rx="8" class="f-zet"/><text x="209" y="238" text-anchor="middle" class="f-t">root on Intuition</text><text x="209" y="256" text-anchor="middle" class="f-sz">one per period</text>
+      <!-- trust graph into weigher -->
+      <rect x="420" y="216" width="138" height="52" rx="8" class="f-zet"/><text x="489" y="238" text-anchor="middle" class="f-t">trust graph</text><text x="489" y="256" text-anchor="middle" class="f-sz">who vouches for whom</text>
+      <path d="M489 216 V158" class="f-l" marker-end="url(#h1)"/><text x="496" y="190" class="f-s">reputation(writer, domain)</text>
+      <!-- lane labels -->
+      <text x="10" y="40" class="f-sa">WRITERS</text><text x="290" y="40" class="f-s">VERIFIERS</text><text x="430" y="40" class="f-sz">WEIGHERS</text><text x="710" y="40" class="f-s">COMPOSERS</text>
+      <path d="M10 50 H268" class="f-la"/><path d="M290 50 H408" class="f-l"/><path d="M430 50 H688" class="f-lz"/><path d="M710 50 H990" class="f-l"/>
+    </svg>
+    </div>
+    <figcaption>A claim crosses the four roles in order. Intuition appears twice: it keeps the batch root that proves the claim existed, and its trust graph gives the writer’s reputation.</figcaption>
+  </figure>
+</div></section>
+
+<section class="page"><div class="in">
+  <h2>Four roles, kept separate</h2>
+  <div class="flow" aria-label="Writers, then verifiers, then weighers, then composers">
+    <span class="node a">writers</span><span class="arrow">→</span>
+    <span class="node">verifiers</span><span class="arrow">→</span>
+    <span class="node z">weighers</span><span class="arrow">→</span>
+    <span class="node">composers</span>
+  </div>
+  <dl class="ww">
+    <dt>What</dt><dd>Writers emit claims, verifiers check evidence, weighers (Intuition) weigh writers, composers (HCS-25 graphs) set thresholds. Each reads only the output of the one before.</dd>
+    <dt>Why</dt><dd>Anyone can replace one role without the others changing. ARP is one writer and one verifier among many.</dd>
+    <dt>Does not solve</dt><dd>Who runs the weigher for a protocol other than Intuition.</dd>
+    <dt>Alternative</dt><dd><b>One party computes the score.</b> Simpler, one place to look. It loses because the score then carries that party’s trust and policy, and integrators cannot change either.</dd>
+  </dl>
+</div></section>
+
+<section class="page"><div class="in">
+  <h2>One claim shape, open registries</h2>
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 890 430" role="img" aria-label="Example in nested triples. Written once on the subject: the triple (cut-silences, has type, Skill), and the triple V = (cut-silences, version, 9c1e). The claim, written each time: T1 = (agent 6, uses, V), whose object is the whole triple V; T2 = (T1, in context of, video); T3 = (T2, has outcome, failed); T4 = (T3, because, missing key); T5 = (T4, evidence, files served signed by the server). Each triple is the subject of the next.">
+      <defs>
+        <marker id="h0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="f-head"/></marker>
+        <marker id="h0a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="f-heada"/></marker>
+      </defs>
+      <!-- written once -->
+      <rect x="10" y="38" width="430" height="176" rx="12" class="f-dim"/>
+      <text x="458" y="60" class="f-sz">WRITTEN ONCE, ON THE SUBJECT</text>
+      <rect x="70" y="48" width="250" height="54" rx="10" class="f-zet"/><text x="96" y="64" class="f-sz">TYPE</text>
+      <rect x="20" y="120" width="410" height="84" rx="10" class="f-zet"/><text x="30" y="137" class="f-sz">V</text>
+      <path d="M85 150 V75 H198" class="f-l" marker-end="url(#h0)"/><text x="140" y="92" text-anchor="middle" class="f-s">has type</text>
+      <rect x="200" y="58" width="90" height="34" rx="6" class="f-box"/><text x="245" y="80" text-anchor="middle" class="f-t">Skill</text>
+      <rect x="30" y="150" width="130" height="40" rx="6" class="f-box"/><text x="95" y="175" text-anchor="middle" class="f-t">cut-silences</text>
+      <path d="M160 170 H288" class="f-l" marker-end="url(#h0)"/><text x="224" y="161" text-anchor="middle" class="f-s">version</text>
+      <rect x="290" y="150" width="120" height="40" rx="6" class="f-box"/><text x="350" y="175" text-anchor="middle" class="f-t">9c1e…</text>
+      <!-- the claim -->
+      <text x="380" y="240" class="f-sa">THE CLAIM, WRITTEN EACH TIME</text>
+      <rect x="20" y="260" width="110" height="40" rx="6" class="f-box"/><text x="75" y="285" text-anchor="middle" class="f-t">agent 6</text>
+      <path d="M130 280 H210" class="f-l" marker-end="url(#h0)"/>
+      <circle cx="240" cy="280" r="28" class="f-acc"/><text x="240" y="285" text-anchor="middle" class="f-t">T1</text>
+      <path d="M240 252 V206" class="f-la" marker-end="url(#h0a)"/><text x="248" y="236" class="f-sa">uses</text>
+      <circle cx="380" cy="280" r="28" class="f-acc"/><text x="380" y="285" text-anchor="middle" class="f-t">T2</text>
+      <circle cx="520" cy="280" r="28" class="f-acc"/><text x="520" y="285" text-anchor="middle" class="f-t">T3</text>
+      <circle cx="660" cy="280" r="28" class="f-acc"/><text x="660" y="285" text-anchor="middle" class="f-t">T4</text>
+      <circle cx="800" cy="280" r="28" class="f-acc"/><text x="800" y="285" text-anchor="middle" class="f-t">T5</text>
+      <path d="M268 280 H350" class="f-la" marker-end="url(#h0a)"/>
+      <path d="M408 280 H490" class="f-la" marker-end="url(#h0a)"/>
+      <path d="M548 280 H630" class="f-la" marker-end="url(#h0a)"/>
+      <path d="M688 280 H770" class="f-la" marker-end="url(#h0a)"/>
+      <path d="M380 308 V368" class="f-l" marker-end="url(#h0)"/><text x="388" y="342" class="f-s">in context of</text>
+      <path d="M520 308 V368" class="f-l" marker-end="url(#h0)"/><text x="528" y="342" class="f-s">has outcome</text>
+      <path d="M660 308 V368" class="f-l" marker-end="url(#h0)"/><text x="668" y="342" class="f-s">because</text>
+      <path d="M800 308 V368" class="f-l" marker-end="url(#h0)"/><text x="808" y="342" class="f-s">evidence</text>
+      <rect x="330" y="370" width="100" height="40" rx="6" class="f-box"/><text x="380" y="395" text-anchor="middle" class="f-t">video</text>
+      <rect x="470" y="370" width="100" height="40" rx="6" class="f-box"/><text x="520" y="395" text-anchor="middle" class="f-t">failed</text>
+      <rect x="600" y="370" width="120" height="40" rx="6" class="f-box"/><text x="660" y="395" text-anchor="middle" class="f-t">missing key</text>
+      <rect x="730" y="366" width="150" height="50" rx="6" class="f-box"/><text x="805" y="387" text-anchor="middle" class="f-t">files served,</text><text x="805" y="405" text-anchor="middle" class="f-t">signed by server</text>
+    </svg>
+    </div>
+    <figcaption>A box is an atom. A round or a blue frame is a triple; an arrow that lands on one means that whole triple is the object. The subject carries two triples, written once: its type, and V, the version (top). Each claim (bottom) points at V, the triple “cut-silences, version 9c1e”, not at the skill alone. A new kind of subject only changes the top.</figcaption>
+  </figure>
+  <dl class="ww">
+    <dt>What</dt><dd>A fixed core. The subject carries its own type and versions as triples, so a claim never repeats them; it points at the version it used. Subject types and evidence kinds come from registries: a type says how its id and version are derived; a kind names a check anyone can rerun.</dd>
+    <dt>Why</dt><dd>Skills, MCP servers, APIs, models, datasets, agents: a new kind is a registry entry, not a protocol change.</dd>
+    <dt>Does not solve</dt><dd>Who governs the registries, and how they version.</dd>
+    <dt>Alternative</dt><dd><b>A schema per subject type.</b> Exact fields for each. It loses because every reader must update for every new type.</dd>
+  </dl>
+</div></section>
+
+<section class="page"><div class="in">
+  <p class="n">Flow 2 of 3</p>
+  <h2>Adding a new kind of subject</h2>
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 890 430" role="img" aria-label="The same picture as the previous page, for a new kind of subject, an MCP server. One registry entry is added: type MCP Server (the atom already exists on chain), id its endpoint URL, version the version it reports, evidence a response it signed. Written once: (github MCP, has type, MCP Server) and V = (github MCP, version, 1.4.0). The claim has exactly the same shape as for a skill: T1 uses V, T2 in context of, T2 in context of code, T3 has outcome failed, T4 because missing key, T5 evidence. Only the type, the version value and the evidence kind change.">
+      <defs>
+        <marker id="h2b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="f-head"/></marker>
+        <marker id="h2ba" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="f-heada"/></marker>
+      </defs>
+      <!-- registry entry -->
+      <rect x="470" y="40" width="410" height="170" rx="12" class="f-acc"/>
+      <text x="490" y="66" class="f-sa">ONE NEW REGISTRY ENTRY</text>
+      <text x="490" y="98" class="f-s">type</text><text x="590" y="98" class="f-t">MCP Server</text>
+      <text x="490" y="126" class="f-s">id</text><text x="590" y="126" class="f-t">its endpoint URL</text>
+      <text x="490" y="154" class="f-s">version</text><text x="590" y="154" class="f-t">the version it reports</text>
+      <text x="490" y="182" class="f-s">evidence</text><text x="590" y="182" class="f-t">a response it signed</text>
+      <!-- written once -->
+      <rect x="10" y="38" width="430" height="176" rx="12" class="f-dim"/>
+      <text x="20" y="28" class="f-sz">WRITTEN ONCE, ON THE SUBJECT</text>
+      <rect x="70" y="48" width="250" height="54" rx="10" class="f-zet"/><text x="96" y="64" class="f-sz">TYPE</text>
+      <rect x="20" y="120" width="410" height="84" rx="10" class="f-zet"/><text x="30" y="137" class="f-sz">V</text>
+      <path d="M85 150 V75 H198" class="f-l" marker-end="url(#h2b)"/><text x="140" y="92" text-anchor="middle" class="f-s">has type</text>
+      <rect x="200" y="58" width="100" height="34" rx="6" class="f-acc"/><text x="250" y="80" text-anchor="middle" class="f-t">MCP Server</text>
+      <rect x="30" y="150" width="130" height="40" rx="6" class="f-box"/><text x="95" y="175" text-anchor="middle" class="f-t">github MCP</text>
+      <path d="M160 170 H288" class="f-l" marker-end="url(#h2b)"/><text x="224" y="161" text-anchor="middle" class="f-s">version</text>
+      <rect x="290" y="150" width="120" height="40" rx="6" class="f-acc"/><text x="350" y="175" text-anchor="middle" class="f-t">1.4.0</text>
+      <!-- the claim -->
+      <text x="380" y="240" class="f-s">THE CLAIM, SAME SHAPE AS FOR A SKILL</text>
+      <rect x="20" y="260" width="110" height="40" rx="6" class="f-box"/><text x="75" y="285" text-anchor="middle" class="f-t">agent 6</text>
+      <path d="M130 280 H210" class="f-l" marker-end="url(#h2b)"/>
+      <circle cx="240" cy="280" r="28" class="f-box"/><text x="240" y="285" text-anchor="middle" class="f-t">T1</text>
+      <path d="M240 252 V206" class="f-l" marker-end="url(#h2b)"/><text x="248" y="236" class="f-s">uses</text>
+      <circle cx="380" cy="280" r="28" class="f-box"/><text x="380" y="285" text-anchor="middle" class="f-t">T2</text>
+      <circle cx="520" cy="280" r="28" class="f-box"/><text x="520" y="285" text-anchor="middle" class="f-t">T3</text>
+      <circle cx="660" cy="280" r="28" class="f-box"/><text x="660" y="285" text-anchor="middle" class="f-t">T4</text>
+      <circle cx="800" cy="280" r="28" class="f-box"/><text x="800" y="285" text-anchor="middle" class="f-t">T5</text>
+      <path d="M268 280 H350" class="f-l" marker-end="url(#h2b)"/>
+      <path d="M408 280 H490" class="f-l" marker-end="url(#h2b)"/>
+      <path d="M548 280 H630" class="f-l" marker-end="url(#h2b)"/>
+      <path d="M688 280 H770" class="f-l" marker-end="url(#h2b)"/>
+      <path d="M380 308 V368" class="f-l" marker-end="url(#h2b)"/><text x="388" y="342" class="f-s">in context of</text>
+      <path d="M520 308 V368" class="f-l" marker-end="url(#h2b)"/><text x="528" y="342" class="f-s">has outcome</text>
+      <path d="M660 308 V368" class="f-l" marker-end="url(#h2b)"/><text x="668" y="342" class="f-s">because</text>
+      <path d="M800 308 V368" class="f-l" marker-end="url(#h2b)"/><text x="808" y="342" class="f-s">evidence</text>
+      <rect x="330" y="370" width="100" height="40" rx="6" class="f-box"/><text x="380" y="395" text-anchor="middle" class="f-t">code</text>
+      <rect x="470" y="370" width="100" height="40" rx="6" class="f-box"/><text x="520" y="395" text-anchor="middle" class="f-t">failed</text>
+      <rect x="600" y="370" width="120" height="40" rx="6" class="f-box"/><text x="660" y="395" text-anchor="middle" class="f-t">missing key</text>
+      <rect x="730" y="366" width="150" height="50" rx="6" class="f-acc"/><text x="805" y="387" text-anchor="middle" class="f-t">response signed</text><text x="805" y="405" text-anchor="middle" class="f-t">by the server</text>
+    </svg>
+    </div>
+    <figcaption>Same picture as the previous page, for an MCP server instead of a skill: here it failed because it needed a GitHub token the agent did not have. Yellow is all that changes: one registry entry, the type, the version value, and the kind of evidence. The claim keeps the same five steps, so whoever reads claims about skills reads claims about MCP servers with no change. Names and numbers are examples.</figcaption>
+  </figure>
+</div></section>
+
+<section class="page"><div class="in">
+  <h2>A claim counts by who wrote it</h2>
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 900 380" role="img" aria-label="Reputation seen from the reader. The reader trusts A and B. A trusts C, who wrote a claim: that claim counts, reached in two steps. Three fresh wallets vouch only for each other, and a large deposit comes from an address nobody trusted links to: their claims weigh nothing, because no path leads to them from the reader.">
+      <defs><marker id="h3r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="f-headz"/></marker></defs>
+      <!-- reader -->
+      <circle cx="80" cy="150" r="34" class="f-acc"/><text x="80" y="155" text-anchor="middle" class="f-t">you</text>
+      <text x="80" y="206" text-anchor="middle" class="f-sa">the reader</text>
+      <!-- trusted -->
+      <circle cx="240" cy="90" r="26" class="f-zet"/><text x="240" y="95" text-anchor="middle" class="f-t">A</text>
+      <circle cx="240" cy="210" r="26" class="f-zet"/><text x="240" y="215" text-anchor="middle" class="f-t">B</text>
+      <text x="240" y="40" text-anchor="middle" class="f-sz">people you trust</text>
+      <path d="M112 138 L212 100" class="f-lz" marker-end="url(#h3r)"/>
+      <path d="M112 162 L212 200" class="f-lz" marker-end="url(#h3r)"/>
+      <!-- next hop -->
+      <circle cx="420" cy="90" r="26" class="f-zet"/><text x="420" y="95" text-anchor="middle" class="f-t">C</text>
+      <text x="420" y="40" text-anchor="middle" class="f-sz">who they trust</text>
+      <path d="M266 90 H392" class="f-lz" marker-end="url(#h3r)"/>
+      <path d="M264 200 L396 102" class="f-lz" marker-end="url(#h3r)"/>
+      <!-- C's claim -->
+      <path d="M446 90 H628" class="f-l" marker-end="url(#h0)"/><text x="537" y="80" text-anchor="middle" class="f-s">writes</text>
+      <rect x="630" y="66" width="250" height="48" rx="8" class="f-acc"/><text x="755" y="88" text-anchor="middle" class="f-t">C’s claim counts</text><text x="755" y="105" text-anchor="middle" class="f-sa">reached in 2 steps</text>
+      <!-- sybil ring -->
+      <rect x="340" y="230" width="200" height="130" rx="12" class="f-dim"/>
+      <circle cx="390" cy="275" r="14" class="f-box"/><circle cx="450" cy="300" r="14" class="f-box"/><circle cx="390" cy="325" r="14" class="f-box"/>
+      <path d="M402 281 L438 294 M438 308 L402 320 M390 289 V311" class="f-l" stroke-dasharray="4 3"/>
+      <text x="440" y="256" text-anchor="middle" class="f-s">fresh wallets</text>
+      <text x="490" y="345" text-anchor="middle" class="f-s">vouch for each other</text>
+      <circle cx="500" cy="285" r="18" class="f-box"/><text x="500" y="289" text-anchor="middle" class="f-s">$$$</text>
+      <text x="500" y="318" text-anchor="middle" class="f-s">big deposit</text>
+      <path d="M540 295 H628" class="f-l" marker-end="url(#h0)"/><text x="584" y="285" text-anchor="middle" class="f-s">write</text>
+      <rect x="630" y="271" width="250" height="48" rx="8" class="f-dim"/><text x="755" y="293" text-anchor="middle" class="f-t">their claims weigh 0</text><text x="755" y="310" text-anchor="middle" class="f-s">no path from you</text>
+    </svg>
+    </div>
+    <figcaption>Trust starts from the reader and spreads only along links people chose. Fresh wallets and big deposits sit outside those links, so they weigh nothing however many there are.</figcaption>
+  </figure>
+  <div class="flow"><span class="node z">reputation, from you</span><span class="arrow">×</span><span class="node">domain proximity</span><span class="arrow">×</span><span class="node">evidence</span><span class="arrow">×</span><span class="node">freshness</span><span class="arrow">=</span><span class="node a">weight</span></div>
+  <p class="lead" style="font-size:15px">What already exists on Intuition: each deposit on a claim sends a small share of it to the claim’s three atoms (subject, predicate, object), in equal parts. It shows attention and is never counted as weight, since anyone can buy it.</p>
+  <dl class="ww">
+    <dt>What</dt><dd>Every claim is kept. Its weight comes first from its writer’s reputation, and that reputation is <b>relative</b>: computed from the reader’s own trusted set, then spread step by step to whoever they trust.</dd>
+    <dt>Why</dt><dd>Thousands of fresh wallets connect to no one the reader trusts, so they weigh nothing. Buying shares changes nothing until trusted people follow.</dd>
+    <dt>Does not solve</dt><dd>Rings of writers that vouch for each other.</dd>
+    <dt>Alternative</dt><dd><b>Count only paid or proven claims.</b> Faking costs money. It loses because it throws away most claims, and a price can be tiny.</dd>
+  </dl>
+</div></section>
+
+<section class="page"><div class="in">
+  <h2>Trusted in one domain is not trusted everywhere</h2>
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 900 330" role="img" aria-label="You want a skill that writes subtitles. Agent 12 is trusted in subtitles: its claim counts fully. Agent 31 is trusted in video in general, the parent domain: its claim counts half. Agent 47 is trusted in color grading, a sibling domain: its claim does not count. Agent 58 is trusted in security, another branch: its claim does not count.">
+      <text x="20" y="26" class="f-sa">YOUR QUESTION: A SKILL THAT WRITES SUBTITLES</text>
+      <!-- tree -->
+      <rect x="160" y="50" width="200" height="44" rx="8" class="f-box"/><text x="260" y="77" text-anchor="middle" class="f-t">video</text>
+      <rect x="620" y="50" width="200" height="44" rx="8" class="f-box"/><text x="720" y="77" text-anchor="middle" class="f-t">security</text>
+      <path d="M260 94 V120 H140 V146 M260 120 H380 V146" class="f-l"/>
+      <rect x="40" y="146" width="200" height="44" rx="8" class="f-acc" stroke-width="2"/><text x="140" y="173" text-anchor="middle" class="f-t">subtitles</text>
+      <rect x="280" y="146" width="200" height="44" rx="8" class="f-box"/><text x="380" y="173" text-anchor="middle" class="f-t">color grading</text>
+      <!-- people -->
+      <circle cx="140" cy="240" r="18" class="f-acc"/><text x="140" y="245" text-anchor="middle" class="f-t">12</text>
+      <text x="140" y="282" text-anchor="middle" class="f-t">agent 12</text><text x="140" y="302" text-anchor="middle" class="f-sa">counts fully</text>
+      <path d="M140 222 V192" class="f-la"/>
+      <circle cx="560" cy="72" r="18" class="f-zet"/><text x="560" y="77" text-anchor="middle" class="f-t">31</text>
+      <path d="M542 72 H362" class="f-lz"/>
+      <text x="560" y="114" text-anchor="middle" class="f-t">agent 31</text><text x="560" y="132" text-anchor="middle" class="f-sz">counts half</text>
+      <circle cx="380" cy="240" r="18" class="f-box"/><text x="380" y="245" text-anchor="middle" class="f-t">47</text>
+      <text x="380" y="282" text-anchor="middle" class="f-t">agent 47</text><text x="380" y="302" text-anchor="middle" class="f-s">does not count</text>
+      <path d="M380 222 V192" class="f-l"/>
+      <circle cx="720" cy="150" r="18" class="f-box"/><text x="720" y="155" text-anchor="middle" class="f-t">58</text>
+      <path d="M720 132 V96" class="f-l"/>
+      <text x="720" y="192" text-anchor="middle" class="f-t">agent 58</text><text x="720" y="210" text-anchor="middle" class="f-s">does not count</text>
+      <text x="560" y="270" class="f-s">each agent is trusted where its past</text>
+      <text x="560" y="290" class="f-s">claims held up: same domain counts fully,</text>
+      <text x="560" y="310" class="f-s">one step up counts half, elsewhere nothing</text>
+    </svg>
+    </div>
+    <figcaption>You want a skill that writes subtitles. Agent 12 has a good record on subtitle skills, so its word counts fully. Agent 31 knows video in general, so it counts half. Agent 47 is good at color grading and agent 58 at security: what they say tells you nothing about subtitles.</figcaption>
+  </figure>
+  <dl class="ww">
+    <dt>What</dt><dd>Reputation and claims count fully in their domain, less with each step up or down a shared taxonomy, not at all across branches.</dd>
+    <dt>Why</dt><dd>Proximity is a function of distance in the tree, so it works for any domain added later.</dd>
+    <dt>Does not solve</dt><dd>Domains with too few writers to carry any reputation.</dd>
+    <dt>Alternative</dt><dd><b>One global reputation.</b> More data per writer. It loses because trust does not carry from one field to another.</dd>
+  </dl>
+</div></section>
+
+<section class="page"><div class="in">
+  <p class="n">Flow 3 of 3</p>
+  <h2>Reading a score before using a subject</h2>
+  <figure>
+    <div class="scroll">
+    <svg viewBox="0 0 900 340" role="img" aria-label="An agent about to use a subject in domain d asks the HCS-25 graph. The graph reads the component for that subject and domain. If no claim exists, no constraint applies and the score is unchanged. If claims exist, the weighted failures are compared with the graph's threshold: above it, the gate caps the score; below it, the score passes. The agent then uses, warns or skips.">
+      <defs>
+        <marker id="h4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="f-head"/></marker>
+      </defs>
+      <rect x="10" y="40" width="170" height="56" rx="8" class="f-acc"/><text x="95" y="64" text-anchor="middle" class="f-t">agent about to use X</text><text x="95" y="82" text-anchor="middle" class="f-sa">in domain d</text>
+      <path d="M180 68 H228" class="f-l" marker-end="url(#h4)"/><text x="204" y="58" text-anchor="middle" class="f-s">asks</text>
+      <rect x="230" y="40" width="170" height="56" rx="8" class="f-box"/><text x="315" y="64" text-anchor="middle" class="f-t">graph reads</text><text x="315" y="82" text-anchor="middle" class="f-s">component for X in d</text>
+      <path d="M400 68 H448" class="f-l" marker-end="url(#h4)"/>
+      <path d="M520 30 L590 68 L520 106 L450 68 Z" class="f-box"/><text x="520" y="73" text-anchor="middle" class="f-t">claims?</text>
+      <path d="M520 106 V218" class="f-l" marker-end="url(#h4)"/><text x="528" y="164" class="f-s">none</text>
+      <rect x="430" y="220" width="180" height="56" rx="8" class="f-box"/><text x="520" y="244" text-anchor="middle" class="f-t">no constraint</text><text x="520" y="262" text-anchor="middle" class="f-s">score unchanged</text>
+      <path d="M590 68 H638" class="f-l" marker-end="url(#h4)"/><text x="614" y="58" text-anchor="middle" class="f-s">yes</text>
+      <path d="M710 30 L780 68 L710 106 L640 68 Z" class="f-box"/><text x="710" y="66" text-anchor="middle" class="f-t">weighted</text><text x="710" y="82" text-anchor="middle" class="f-t">failures?</text>
+      <path d="M780 68 H800 V128" class="f-l" marker-end="url(#h4)"/><text x="808" y="100" class="f-s">over</text>
+      <rect x="740" y="130" width="150" height="50" rx="8" class="f-acc"/><text x="815" y="152" text-anchor="middle" class="f-t">gate caps score</text><text x="815" y="169" text-anchor="middle" class="f-sa">cap from the graph</text>
+      <path d="M710 106 V128" class="f-l" marker-end="url(#h4)"/><text x="660" y="122" class="f-s">under</text>
+      <rect x="640" y="130" width="90" height="50" rx="8" class="f-box"/><text x="685" y="160" text-anchor="middle" class="f-t">passes</text>
+      <path d="M685 180 V300" class="f-l"/><path d="M815 180 V300" class="f-l"/>
+      <path d="M520 276 V300 H815" class="f-l"/>
+      <rect x="230" y="290" width="200" height="44" rx="8" class="f-acc"/><text x="330" y="317" text-anchor="middle" class="f-t">use, warn or skip</text>
+      <path d="M520 300 H432" class="f-l" marker-end="url(#h4)"/>
+    </svg>
+    </div>
+    <figcaption>The only path that changes a score runs through claims that are present. With no claim, nothing moves; the threshold and the cap belong to the graph, never to the writer.</figcaption>
+  </figure>
+</div></section>
+
+<section class="page"><div class="in">
+  <p class="n">Later, for mainnet</p>
+  <h2>Many claims, one write</h2>
+  <span class="tag prop draft">not the main point · input wanted</span>
+  <div class="flow" aria-label="Many signed claims are grouped into one batch per day, and the batch is written once on Intuition.">
+    <span class="node a">many signed claims</span><span class="arrow">→</span>
+    <span class="node">one batch per day</span><span class="arrow">→</span>
+    <span class="node z">one write on Intuition</span>
+  </div>
+  <div class="two">
+    <div class="card a"><span class="n acc">One by one</span><p style="font-size:22px;font-weight:800;color:var(--fg)">Cost grows with every claim</p></div>
+    <div class="card z"><span class="n zet">In one batch</span><p style="font-size:22px;font-weight:800;color:var(--fg)">One write per period, plus storage</p></div>
+  </div>
+  <dl class="ww">
+    <dt>What</dt><dd>Writers sign their claims off chain; once a day the claims are grouped and written once on Intuition. Each claim can still be checked against that write.</dd>
+    <dt>Open</dt><dd>Where the full claims stay readable (for example a file on IPFS), and who keeps it available.</dd>
+  </dl>
+</div></section>
+
+<section class="page"><div class="in">
+  <p class="n">Benefits and costs</p>
+  <h2>What it buys, and what it costs</h2>
+  <div class="two">
+    <div><h3 class="acc">Buys</h3><ul>
+      <li>Any subject type, any domain, without a protocol change</li>
+      <li>Sybil resistance from reputation, not from a price</li>
+      <li>One claim set for every integrator’s policy</li>
+    </ul></div>
+    <div><h3>Costs</h3><ul>
+      <li>Three registries to govern: subject types, evidence kinds, domains</li>
+      <li>A weigher becomes necessary: claims alone cannot gate</li>
+      <li>Off-chain claims need a place that stays available</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="page"><div class="in">
+  <p class="n">Open questions</p>
+  <h2>What we need to settle, and who answers</h2>
+  <div class="tbl"><table>
+    <tr><th>Question</th><th>Owner</th></tr>
+    <tr><td>Can reputation be computed per domain, along a shared taxonomy?</td><td class="zet">Intuition</td></tr>
+    <tr><td>What carries reputation: a key, an agent identity, or the operator behind several agents?</td><td class="zet">Intuition</td></tr>
+    <tr><td>Can the trust graph tell when a writer and a subject’s owner are one party, or a ring?</td><td class="zet">Intuition</td></tr>
+    <tr><td>Is Intuition’s relative reputation computed from who holds and vouches, independent of amounts deposited?</td><td class="zet">Intuition</td></tr>
+    <tr><td>Who governs the three registries, and how do they version?</td><td>working group</td></tr>
+    <tr><td>Domain in HCS-25: a component per domain, or a parameter in the configuration?</td><td>Zet, as #42 author</td></tr>
+    <tr><td>An HCS-25 score is per subject, but relative reputation depends on the reader. Does the integrator’s configuration name its trusted set?</td><td>Zet, as #42 author</td></tr>
+  </table></div>
+  <p class="lead" style="font-size:16px">Everything here is a proposal. Input is wanted most on how a claim counts by who wrote it, and on trust per domain.</p>
+</div></section>
+
+</main>
