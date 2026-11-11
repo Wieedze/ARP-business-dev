@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-11-11 (dev.to and communities)
+
+Manual update, not a weekly run. The dev.to article was published on 2026-11-11 with no comments yet. Maxime asked to go further than email: `plan/communautes.md` sets the plan (public replies where the authors already write, a post series on return, communities to join), and `drafts/devto-comments-2026-11-11.md` holds four comments for `usr-06` (optional), `usr-07`, `usr-09`, `usr-13` and an X thread. Maxime posts them himself. Nothing sent.
+
 ## 2026-11-10 (sent)
 
 Maxime sent four Gmail drafts the same day: `par-05` Fizzl, the feed link with four proposals (wire it now, Doctor points a buyer who got nothing to `arp line`, an intro to two or three buyer teams, ARP shows Doctor's verdict credited, which commits ARP to building it); `usr-07` Lumière PayCheck, `usr-08` nohumans.directory and `usr-09` PaySentry, first contacts. All set to recontact on 2026-12-07, after his return; no follow-up drafted during the trip. The HOL issue waits for his return. Bhived (`par-20`): Maxime decided not to contact them; set to `passed`.
