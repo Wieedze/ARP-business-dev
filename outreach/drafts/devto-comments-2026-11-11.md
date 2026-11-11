@@ -66,5 +66,5 @@ Mention the authors only by their public handles, and only if Maxime has checked
 ## 6. Replying to comments from Japan
 
 1. Answer each comment within a day, even briefly. Thank the person, answer their point, ask one question back.
-2. When someone shares their own setup, add them to `pipeline.csv` with the comment link as `channel` and status `replied`.
+2. Automated by the scheduled task « ARP : commentaires dev.to » (Tuesday and Friday): when a commenter describes their own agent or tool, it adds or updates their row in `pipeline.csv` (circle `5-devto`, channel `dev_comment`, the comment link in `public_contact`, status `replied`) and logs it.
 3. Do not promise dates while away. "I'm back in early December and will share the first real lines then" is enough.
