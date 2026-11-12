@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-11-12 (Payload replied on dev.to)
+
+Manual update. Payload (`usr-13`, callx402) answered Maxime's dev.to comment: a per-endpoint record of paid and blocked calls would help callx402, buyer-side failures must never count against the seller, and they will look at the format once public. Set to `replied`. Reply text in `drafts/devto-comments-2026-11-11.md` §7, pointing to `docs/28_THE_SIGNAL.md`. Maxime posts it himself.
+
 ## 2026-11-11 (dev.to and communities)
 
 Manual update, not a weekly run. The dev.to article was published on 2026-11-11 with no comments yet. Maxime asked to go further than email: `plan/communautes.md` sets the plan (public replies where the authors already write, a post series on return, communities to join), and `drafts/devto-comments-2026-11-11.md` holds four comments for `usr-06` (optional), `usr-07`, `usr-09`, `usr-13` and an X thread. Maxime posts them himself. Nothing sent.
