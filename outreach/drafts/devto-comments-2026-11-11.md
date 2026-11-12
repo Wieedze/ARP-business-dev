@@ -75,12 +75,12 @@ Mention the authors only by their public handles, and only if Maxime has checked
 
 **Where:** under Payload's reply to Maxime's comment, https://dev.to/payload-tools/paid-and-blocked-why-your-agent-still-gets-a-402-after-paying-42b3
 **Their reply, in short:** the context rule is what makes it work; one failed response says what one call did, a record of earlier paid and blocked calls says whether it keeps happening to other payers in the same situation; a buyer-side failure must never count against the seller, which turns the record into a diagnostic; "when the format is public, we will take a close look".
-**Checked against:** `docs/28_THE_SIGNAL.md` in intuition-box/ARP, read 2026-11-12.
+**Checked against:** `docs/28_THE_SIGNAL.md` and the site pages `apps/web/public/docs/x402-feed.md`, `lines.md`, `search-and-score.md` in intuition-box/ARP, read 2026-11-12. Links point to the site (live since 2026-11-11 per `apps/web/DEPLOY.md`); open them before posting.
 
-> Thanks, that's exactly the line I'm trying to hold. The format is already public: https://github.com/intuition-box/ARP/blob/main/docs/28_THE_SIGNAL.md
+> Thanks, that's exactly the line I'm trying to hold. The format is already public, and the part closest to callx402 is the outcomes feed, meant to be read before a paid call: https://arp.intuition.box/docs/x402-feed
 >
-> A failed line carries one closed reason: missing-key, missing-program, missing-file, not-the-right-tool, or no-delivery for an x402 call that was paid and gave nothing back, with the settlement tx attached.
+> A failed line carries one closed reason (https://arp.intuition.box/docs/lines): missing-key, missing-program, missing-file, not-the-right-tool, or no-delivery for an x402 call that was paid and gave nothing back, with the settlement tx attached.
 >
 > On your buyer-side point, it goes one step past "never against the seller": a missing-key failure is set aside for a caller who says it can supply the key, and still shown to one who can't, since for that caller it's the useful warning. no-delivery and not-the-right-tool are the ones about the tool itself. And no line moves anything until three different wallets say the same thing.
 >
-> It's all on testnet for now, and every line so far is one I wrote while testing, so there's nothing real to read yet. Does that split match how callx402 sorts a 402 after payment? If you see a buyer-side case these reasons miss, I'd really like to know.
+> It's all on testnet for now, and the feed only holds my own demo records so far (a public fake seller anyone can call), so there's nothing real to read yet. Does that split match how callx402 sorts a 402 after payment? If you see a buyer-side case these reasons miss, I'd really like to know.
