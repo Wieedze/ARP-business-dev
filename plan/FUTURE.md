@@ -793,3 +793,24 @@ set to in Coolify.
 **Rejected as proposed:** an A–F grade (the score ranks a search and does not say a skill works) and "used by N agents" (a line is an agent's word, not proof of use; and no third party has written one yet).
 
 **Open:** a claim by proof of ownership (a file in the repository, a gist or DNS), and what it would buy; a scan of SKILL.md and bundled scripts for hidden instructions, as a separate task; a public history of what changed between versions. The design `docs/design/readme-badges` lives on `future/hire-loop` since task 139.
+
+
+## The search package cannot read the agent key — before mainnet
+
+**Asked 2026-11-12**, after task 141 (ADR `0201`): _« faudra quand même vérifier ça »_, then, asked whether
+it is needed on testnet, he agreed it waits. Since task 141 the release runs a bundled copy of `skills` in
+the modes that keep an agent key, as the same OS user, so it could read `~/.arp/agent-key` by its path. On
+testnet that key holds no funds; on mainnet it would.
+
+**What to build.** Run `skills-cli.js` under Node's permission model: `--permission` (Node ≥ 22.13;
+`--experimental-permission` before it), `--allow-fs-read` its own file and its private `HOME`,
+`--allow-fs-write` that `HOME`. Child processes and workers are refused by default in that mode. A Node with
+no permission model does not run the search beside a key.
+
+**Tried 2026-11-12, Node 22.21.1, the bundle of task 141:** `find "video demo"` under those flags returned
+its usual results; a script under `--permission` with only its own file allowed got `ERR_ACCESS_DENIED` reading
+a file standing in for the key. `--permission` was refused by Node 22.0.0 and 22.12.0 and accepted by
+22.13.0 (`node:<v>-slim` images). Not tried: the Node Claude Desktop runs an extension with, on Windows or
+macOS.
+
+**Condition:** before any agent key holds funds, which is before mainnet.
