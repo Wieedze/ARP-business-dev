@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-03 (dev.to watch)
+
+dev.to watch, run again by hand after the 2026-12-01 run could not read dev.to. One unanswered comment: Payload (`usr-13`) replied on 2026-11-12 at https://dev.to/payload-tools/comment/3l1a8 to Maxime's question on timeouts (sellers usually finish the work; losses are when the result only lived in the timed-out response). Reply drafted in Gmail (« [ARP] dev.to : Payload »). Updated `usr-13` notes. No reply under Maxime's comments on the teppixyz, book0feli and mkmkkkkk articles, and no comment on his own article. Nothing posted.
+
 ## 2026-11-12 (Payload replied on dev.to)
 
 Manual update. Payload (`usr-13`, callx402) answered Maxime's dev.to comment: a per-endpoint record of paid and blocked calls would help callx402, buyer-side failures must never count against the seller, and they will look at the format once public. Set to `replied`. Reply text in `drafts/devto-comments-2026-11-11.md` §7, pointing to the site docs (`/docs/x402-feed`, `/docs/lines`). Maxime posted it the same morning.
