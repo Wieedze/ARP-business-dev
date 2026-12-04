@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-04 (asagiman, ZeroKool1986)
+
+Posted from Maxime's dev.to account, with the texts the dev.to watch drafted (Maxime relayed them): reply 3nkll to asagiman (`usr-17`, 3nkgf), accepting a shared test case. Not posted to ZeroKool1986 (`usr-18`): the article counts one comment, but dev.to does not show it on the page, so a reply would sit under a hidden comment.
+
 ## 2026-12-04 (SWARM)
 
 Posted from Maxime's dev.to account at his request: reply 3nklg to SWARM operator's comment of 2026-10-16 under Payload's article (seller side, failed paid attempts, settlement after the work). Added `usr-19` SWARM as `contacted` and `par-23` ScriptMasterLabs as `watch` (Coherence Spend Gate reads delivered or failed settlement records before payment: a direct neighbour, not contacted).
