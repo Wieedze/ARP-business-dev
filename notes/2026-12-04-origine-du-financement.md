@@ -37,3 +37,7 @@ Regarder d'où vient l'argent du payeur fait passer de « combien de wallets » 
 
 1. Répondre à Felix en reprenant son point et en lui demandant comment il trace : combien de sauts, comment il écarte les exchanges. Il refait ce travail à la main et le vend ; il peut devenir une source (son verdict comme signal dans ARP) ou un utilisateur (ARP lui fournit le calcul).
 2. Si l'idée tient, ouvrir une tâche dans le dépôt ARP : données nécessaires, liste d'exclusion, affichage sans score.
+
+## 6. Retour d'Alice Chen sur le post (4 décembre)
+
+Dejun (Alice) Chen (`usr-20`) propose de l'exprimer en part du volume payé venant de wallets financés par le vendeur, plutôt qu'en nombre de wallets : c'est le chiffre qui change sa décision au moment de payer, et il se dilue mal (ajouter quelques petits payeurs extérieurs change beaucoup le nombre de wallets, presque pas la part du volume). Réponse de Maxime (3nmb2) : afficher les deux ; le volume des paiements est lu dans les transactions, ce n'est pas le montant déposé sur une ligne, qui ne compte jamais. Question ouverte : un wallet financé une fois par le vendeur puis rechargé ailleurs.

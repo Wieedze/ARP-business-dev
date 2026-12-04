@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-04 (Alice Chen, asagiman's scenario)
+
+Posted from Maxime's dev.to account: 3nmb2 to Dejun (Alice) Chen (`usr-20`, new) under post 1, on volume share; 3nmb4 to asagiman (`usr-17`), a source-level review of his JSON scenario (Hourglass passes C1, C4, C5; fails C2, C3, C6; an invoice enforcer stacked on the period one would pass all ten on paper, if the vendor key is pinned in the delegator's terms). Read from MetaMask's ERC20PeriodTransferEnforcer source.
+
 ## 2026-12-04 (post 1 published)
 
 Published on dev.to from Maxime's account, at his request: "Twenty-one payers, and fourteen of them were the seller" (https://dev.to/wieedze/twenty-one-payers-and-fourteen-of-them-were-the-seller-83e), post 1 of 3, marked AI-assisted. Opens on Felix's public comment 3nkne, linked. The dev.to watch reads all of Maxime's articles, so its comments are covered.
