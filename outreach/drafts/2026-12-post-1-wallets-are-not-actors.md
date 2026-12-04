@@ -1,6 +1,6 @@
 # Post 1 of 3: distinct wallets aren't distinct actors
 
-**Status:** draft, not posted. Maxime posts it himself on dev.to.
+**Status:** published 2026-12-04 15:19 UTC from Maxime's account, at his request: https://dev.to/wieedze/twenty-one-payers-and-fourteen-of-them-were-the-seller-83e (tags agents, web3, security, x402; AI disclosure: AI-assisted).
 **Series:** 1. this one; 2. authorizing is not paying once (follow-up to the Hourglass article); 3. checking a skill before it installs.
 **Source of the example:** Felix's public comment 3nkne under "Your agent can't approve its own raise" (https://dev.to/felix-ilands/comment/3nkne), 2026-12-04. His figures, not checked by ARP. Ask him in the thread or tag him if he's fine being named; the post links his comment either way.
 **Checked against (intuition-box/ARP, 2026-12-04):** `apps/web/public/docs/search-and-score.md` (3 wallets, wallets not lines, amount never counts), `docs/28_THE_SIGNAL.md` ("Rank is not for sale"), `apps/web/public/docs/x402-feed.md` (distinct payers per endpoint, payer and recipient read from the transaction, `timed-out` and `proof-only`), `apps/web/public/docs/lines.md` (the sponsoring service sends the gas).

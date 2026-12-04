@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-04 (post 1 published)
+
+Published on dev.to from Maxime's account, at his request: "Twenty-one payers, and fourteen of them were the seller" (https://dev.to/wieedze/twenty-one-payers-and-fourteen-of-them-were-the-seller-83e), post 1 of 3, marked AI-assisted. Opens on Felix's public comment 3nkne, linked. The dev.to watch reads all of Maxime's articles, so its comments are covered.
+
 ## 2026-12-04 (send21)
 
 Posted from Maxime's dev.to account: 3nm3k to send21 (`usr-16`), on their orderId idempotency and whether owners would want a record of earlier payments when approving a payee.
