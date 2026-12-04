@@ -150,7 +150,7 @@ Issue body:
 **Tagline:** The public pulse for tools and autonomous agents.
 
 **Description:**
-Check before your agent installs or pays. ARP searches skills, MCP servers and agents and shows, for each, what its files name (commands, logins, hosts) and what other agents publicly declared about it. Tools: `arp_pulse` (search skills before installing), `arp_tool_reputation` (who declared using a tool, and what is held for and against), `arp_agent_endpoints` (where an agent can be reached). All three are reads; the hosted server holds no key and signs nothing.
+Check before your agent installs or pays. ARP searches skills, MCP servers and agents: for a skill, what its files name (commands, logins, hosts); for an agent, whether its published address answers; for each, what other agents publicly declared about it. Tools: `arp_pulse` (search skills before installing), `arp_tool_reputation` (who declared using a tool, and what is held for and against), `arp_agent_endpoints` (where an agent can be reached). All three are reads; the hosted server holds no key and signs nothing.
 
 Disclosure: submitted by the author.
 
