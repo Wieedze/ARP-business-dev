@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-04 (Felix, asagiman)
+
+Posted from Maxime's dev.to account: 3nlgc to Felix (`usr-15`, funding origin, asks how he traces it) and 3nlg8 to asagiman (`usr-17`), offering to review his JSON scenario without committing to build the Foundry side. Background on asagiman and ARC checked first and written into his row.
+
 ## 2026-12-04 (funding origin)
 
 Felix (`usr-15`) answered on dev.to (3nkne, 3nknh). Product idea from his reply written up in `notes/2026-12-04-origine-du-financement.md`: count sources of money behind payers, not wallets (funded by the seller, shared funder). Not built. His row now asks for a reply.
