@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-04 (back from Japan)
+
+Manual update. `usr-08` nohumans.directory set to `passed`: they declined by email on 2026-11-10. Maxime's own dev.to article "Your agent can't approve its own raise" has seven comment threads that the dev.to watch did not cover; replies drafted in `drafts/devto-raise-replies-2026-12-04.md`. Added `usr-15` Felix and `usr-16` send21 (circle `5-devto`); `usr-07` Elijah set to `replied` (he commented there on 2026-11-12). Added `par-21` Wellknown (Sanem Avcil), who wrote first on 2026-11-24; Maxime replied on 2026-12-03. The Atlas thread on the ontology was answered by Maxime on 2026-12-03. The dev.to watch now covers this article too. Nothing posted.
+
 ## 2026-12-03 (dev.to watch)
 
 dev.to watch, run again by hand after the 2026-12-01 run could not read dev.to. One unanswered comment: Payload (`usr-13`) replied on 2026-11-12 at https://dev.to/payload-tools/comment/3l1a8 to Maxime's question on timeouts (sellers usually finish the work; losses are when the result only lived in the timed-out response). Reply drafted in Gmail (« [ARP] dev.to : Payload »). Updated `usr-13` notes. No reply under Maxime's comments on the teppixyz, book0feli and mkmkkkkk articles, and no comment on his own article. Nothing posted.
