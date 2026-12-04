@@ -612,6 +612,32 @@ never asks them to write to Intuition. Targets and the problem each has are in t
 repository's `outreach/drafts/agent-marketplaces-2026-11-09.md`; contacts stay drafts until the
 user is back (2026-11-10).
 
+## x402 on the site: decide the need first, then the front
+
+**Asked 2026-12-04** by the user, after the main feed's first record (a real 0.001 USDC payment on Base
+mainnet to OneSource, ARP's test agent 12, settlement `0xba0eea99…ff82`): the whole x402 part is not on
+the site yet, and it needs « une réflexion plus profonde sur quel est le besoin que l'on souhaite
+remplir, et donc faire le front en fonction ». Not a decision to build a page.
+
+What exists today is JSON only: `/feeds/x402-outcomes.json` (schema `arp.x402-outcomes/5`), its test
+twin, the lines themselves and the sponsor's `GET /line-request`. No tool or agent page shows an x402
+record.
+
+The need comes first. Questions to answer before any screen:
+
+- **Who reads it, and to decide what.** A buyer before paying an endpoint, a seller watching what is
+  said about them, a registry or a preflight service (Doctor) reading the feed, or ARP's own pitch.
+  Each wants a different screen, or none.
+- **What it adds that others do not show.** Payments and volumes are already public elsewhere; ARP's
+  part is the payer's signed word on what came back, tied to the payment. The front should show that
+  and not re-publish someone else's figures.
+- **Where it lives.** A page of its own, a section on a tool's page next to its lines, or both.
+- **What it shows.** Raw records, or outcomes per endpoint (worked, failed, no delivery, buyer side,
+  unchecked) with each proof one click away.
+- **Where the data comes from.** The static feed read by the site, or `apps/api` caching and dating it.
+
+Then design the front from the answer. On `docs/32`'s ladder: the hire column, observed tier.
+
 ## What was missing, beyond the sponsored path (task 97, ADR `0166`)
 
 Task 97 put `needs` and `with` on a sponsored line. Three things it left, each a decision for the user:
