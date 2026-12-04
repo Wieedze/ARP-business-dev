@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-04 (evening replies)
+
+Posted from Maxime's dev.to account: 3nmk8 to send21 (`usr-16`), integration lead on the payer's side, asking render-time or batch; 3nmk9 to Alice Chen (`usr-20`), adopting proportional attribution at payment time. Both written into `notes/2026-12-04-origine-du-financement.md`.
+
 ## 2026-12-04 (Alice Chen, asagiman's scenario)
 
 Posted from Maxime's dev.to account: 3nmb2 to Dejun (Alice) Chen (`usr-20`, new) under post 1, on volume share; 3nmb4 to asagiman (`usr-17`), a source-level review of his JSON scenario (Hourglass passes C1, C4, C5; fails C2, C3, C6; an invoice enforcer stacked on the period one would pass all ten on paper, if the vendor key is pinned in the delegator's terms). Read from MetaMask's ERC20PeriodTransferEnforcer source.

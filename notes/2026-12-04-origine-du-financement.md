@@ -41,3 +41,9 @@ Regarder d'où vient l'argent du payeur fait passer de « combien de wallets » 
 ## 6. Retour d'Alice Chen sur le post (4 décembre)
 
 Dejun (Alice) Chen (`usr-20`) propose de l'exprimer en part du volume payé venant de wallets financés par le vendeur, plutôt qu'en nombre de wallets : c'est le chiffre qui change sa décision au moment de payer, et il se dilue mal (ajouter quelques petits payeurs extérieurs change beaucoup le nombre de wallets, presque pas la part du volume). Réponse de Maxime (3nmb2) : afficher les deux ; le volume des paiements est lu dans les transactions, ce n'est pas le montant déposé sur une ligne, qui ne compte jamais. Question ouverte : un wallet financé une fois par le vendeur puis rechargé ailleurs.
+
+Suite (3nmbi) : un wallet financé par le vendeur puis rechargé ailleurs ne compte que pour la part financée par le vendeur. Chaque paiement est attribué au moment où il a lieu, au prorata de la part du vendeur dans tout ce que le wallet a reçu jusque-là ; sinon une recharge ultérieure réécrirait les paiements passés et un vendeur pourrait nettoyer son historique après coup. Nombre de wallets : chaque wallet compté pour son financeur majoritaire. Part du volume : répartition proportionnelle. Maxime retient la règle (3nmk9) et demande s'il faut l'afficher par endpoint ou par adresse du vendeur.
+
+## 7. Piste d'intégration : send21
+
+send21 (`usr-16`, 3nmeh) : leur page de paiement signale déjà, côté payeur avant signature, ce qui s'écarte de l'historique du vendeur (nouvelle adresse, nouvel actif, montant inhabituel). Un relevé extérieur des paiements précédents vers cette adresse serait « l'autre moitié ». Il faudrait une vue par adresse de destination, le flux x402 d'ARP étant aujourd'hui indexé par endpoint.
