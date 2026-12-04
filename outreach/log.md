@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-04 (funding origin)
+
+Felix (`usr-15`) answered on dev.to (3nkne, 3nknh). Product idea from his reply written up in `notes/2026-12-04-origine-du-financement.md`: count sources of money behind payers, not wallets (funded by the seller, shared funder). Not built. His row now asks for a reply.
+
 ## 2026-12-04 (asagiman, ZeroKool1986)
 
 Posted from Maxime's dev.to account, with the texts the dev.to watch drafted (Maxime relayed them): reply 3nkll to asagiman (`usr-17`, 3nkgf), accepting a shared test case. Not posted to ZeroKool1986 (`usr-18`): the article counts one comment, but dev.to does not show it on the page, so a reply would sit under a hidden comment.
