@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-04 (SWARM)
+
+Posted from Maxime's dev.to account at his request: reply 3nklg to SWARM operator's comment of 2026-10-16 under Payload's article (seller side, failed paid attempts, settlement after the work). Added `usr-19` SWARM as `contacted` and `par-23` ScriptMasterLabs as `watch` (Coherence Spend Gate reads delivered or failed settlement records before payment: a direct neighbour, not contacted).
+
 ## 2026-12-04 (dev.to watch)
 
 Scheduled dev.to watch. Two new comments, read through the dev.to API (`/api/comments?a_id=`), replies drafted in Gmail, nothing posted.
