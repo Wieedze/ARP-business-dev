@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-04 (dev.to replies posted)
+
+Posted from Maxime's dev.to account at his request, after reading the threads: two replies to Felix (`usr-15`) under "Your agent can't approve its own raise" (3nk9f, 3nk9h) and the reply to Payload (`usr-13`) on timeouts (3nk9i, text from the Gmail draft). Maxime had already answered asagiman, send21, Elijah and Felix's other points himself in 3nk98 and 3nk9e, so the other drafts were not posted.
+
 ## 2026-12-04 (back from Japan)
 
 Manual update. `usr-08` nohumans.directory set to `passed`: they declined by email on 2026-11-10. Maxime's own dev.to article "Your agent can't approve its own raise" has seven comment threads that the dev.to watch did not cover; replies drafted in `drafts/devto-raise-replies-2026-12-04.md`. Added `usr-15` Felix and `usr-16` send21 (circle `5-devto`); `usr-07` Elijah set to `replied` (he commented there on 2026-11-12). Added `par-21` Wellknown (Sanem Avcil), who wrote first on 2026-11-24; Maxime replied on 2026-12-03. The Atlas thread on the ontology was answered by Maxime on 2026-12-03. The dev.to watch now covers this article too. Nothing posted.

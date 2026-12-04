@@ -2,7 +2,8 @@
 
 **Article:** https://dev.to/wieedze/your-agent-cant-approve-its-own-raise-4nnf (Hourglass, ERC-7710 delegations)
 **Read:** 2026-12-04, through a summary of the page (the reader could not copy comments word for word). Open each thread before posting and check the reply still fits what was written.
-**Already answered by Maxime:** Felix's first comment (2026-11-12). Nothing else from Maxime is visible on the page.
+**Outcome (2026-12-04):** Maxime had already answered asagiman (3nk98) and the whole thread (3nk9e) that morning, which covers §3, §4 and §5; those were not posted. §1 and §2 were posted, adapted to the exact comments, as 3nk9f (under 3l1mf) and 3nk9h (under 3l1mg).
+**Already answered by Maxime before this file:** Felix's first comment (2026-11-12). Nothing else from Maxime is visible on the page.
 **Checked against:** Hourglass `spec/hourglass-enforcer-suite.md` and `spec/ourglass-enforcer-instances.md` (intuition-box/Hourglass), ARP site docs `/docs/x402-feed` and `/docs/lines`.
 **Pipeline:** `usr-15` Felix, `usr-16` send21, `usr-07` Elijah (already a contact).
 
