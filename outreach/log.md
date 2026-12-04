@@ -2,6 +2,50 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-04 (brief §1, 3, 4, 5.1, 5.3, 7)
+
+Manual update, not a weekly run, after the back-from-Japan update below. **The Gmail connector was not available
+in this session**: each "Gmail draft" is a text file in `outreach/drafts/`, and Maxime (or Claude Desktop) creates
+the Gmail draft from it, in the thread the file names. Nothing sent, posted, claimed or paid.
+
+- `par-05` Fizzl: the mail sent 2026-12-03 said query values would be hashed and a test feed created; both are
+  wrong since 2026-11-11 (values removed before signing, ADR 0186; test feed live). Checked 2026-12-04 05:22 UTC:
+  `/feeds/x402-outcomes-test.json` answers, schema `arp.x402-outcomes/4`, one record (hosted demo seller,
+  `payee_check: "live"`, `signed_by_payer: true`); `/docs/x402-feed` answers. Correction in
+  `drafts/2026-12-04-frits.md`, for the thread, in place of the unsent 2026-11-11 draft `r337929209725813683`.
+- Lines from outside (ARP task 152, `scripts/measure/outside-lines.ts`): on testnet 13579 since 2026-11-11, 9 lines
+  and 19 deposits on lines, **none** from a wallet that is neither ARP's nor Maxime's. The main x402 feed (Base) is empty.
+- First payer test on Base mainnet: step by step in `notes/2026-12-04-premier-payeur.md` (OneSource block-number,
+  0.001 USDC, from Coinbase's x402 discovery list; who may pay; the `arp line` command; rebuilding the main feed;
+  what `scripts/demo/x402-e2e.ts` would need, as a proposal only). Maxime decides and signs.
+- Testers: message in French and English, `notes/2026-12-04-testeurs.md`.
+- Follow-ups for 2026-12-07: `usr-09` PaySentry, T4 in `drafts/2026-12-04-paysentry.md`. `usr-07` Lumière is
+  `replied` (dev.to comment), so no T4: `drafts/2026-12-04-lumiere.md` is an optional email to send after the dev.to
+  answer. `usr-08` nohumans stays `passed` (declined 2026-11-10): the brief asked for a reply that takes their mail
+  into account, so `drafts/2026-12-04-nohumans.md` is a thanks with no ask, says the payer signature is EIP-712 and not
+  EIP-191, and is Maxime's call to send.
+- New row `par-22` x402station (`hello@x402station.io`), `replied` 2026-12-04, interested, recontact once a real line
+  is in the main feed. Wellknown was already added as `par-21` by the update below (`contacted`, call proposed
+  2026-12-03); nothing changed there.
+- Directories: the mcp.so issue text and the two claims Maxime makes with GitHub (Glama, Wellknown) in
+  `drafts/2026-12-04-annuaires.md`, from task 148's `listings-2026-12.md`.
+
+Gmail drafts to create from the text files: `drafts/2026-12-04-frits.md` (frits@fizzl.eu, thread
+1a1acf9c1a391662, today); `drafts/2026-12-04-paysentry.md` (thread 1a1c1dae798785ab, 2026-12-07); optional:
+`drafts/2026-12-04-lumiere.md` (thread 1a1c1daec3a0af4a), `drafts/2026-12-04-nohumans.md` (thread 1a1c1dae87e6b06d).
+
+### Maxime's open items, not code (checklist, 2026-12-04)
+
+- [ ] Boardy: the call with Mayowa proposed on 2026-11-18 got no answer. Reply or decline.
+- [ ] Alexander Zvezdin (ERC-8378) and Daniel (AZZLE): no mail since 2026-11-12. Say where each stands so the
+      pipeline can carry them (neither has a row; prep sheet in `outreach/rdv`).
+- [ ] Mission 11: the 2026-11-11 call aimed at a votable POC in the second week of December and the Atlas Box quest
+      in the first. Say where both stand.
+- [ ] Hourglass: the two PRs (hackathon cleanup, multichain) wait for a review, in their own repository.
+- [ ] Launch posts (X, Discord, intuition.box, Atlas): say which went out, so replies can be followed.
+- [ ] Directories: claim Glama and Wellknown with GitHub Wieedze; post the mcp.so issue or use its form (one, not both).
+- [ ] First payer test on Base: decide whether to run it (`notes/2026-12-04-premier-payeur.md`).
+
 ## 2026-12-04 (dev.to replies posted)
 
 Posted from Maxime's dev.to account at his request, after reading the threads: two replies to Felix (`usr-15`) under "Your agent can't approve its own raise" (3nk9f, 3nk9h) and the reply to Payload (`usr-13`) on timeouts (3nk9i, text from the Gmail draft). Maxime had already answered asagiman, send21, Elijah and Felix's other points himself in 3nk98 and 3nk9e, so the other drafts were not posted.
