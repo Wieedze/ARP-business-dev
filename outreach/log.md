@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-04 (send21)
+
+Posted from Maxime's dev.to account: 3nm3k to send21 (`usr-16`), on their orderId idempotency and whether owners would want a record of earlier payments when approving a payee.
+
 ## 2026-12-04 (Felix, asagiman)
 
 Posted from Maxime's dev.to account: 3nlgc to Felix (`usr-15`, funding origin, asks how he traces it) and 3nlg8 to asagiman (`usr-17`), offering to review his JSON scenario without committing to build the Foundry side. Background on asagiman and ARC checked first and written into his row.
