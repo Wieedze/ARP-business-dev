@@ -27,7 +27,7 @@ third party names the page it was read from, read on 2026-12-04 (UTC).
 - **Source:** https://github.com/intuition-box/ARP
 - **Website / docs:** https://arp.intuition.box — agent-readable index at https://arp.intuition.box/llms.txt
 - **Network:** Intuition testnet (chain 13579). Not on mainnet.
-- **Licence:** MIT (`LICENSE`; GitHub shows it as "Other" because the file has a paragraph about third-party material appended — see "Two things on our side" below).
+- **Licence:** MIT (`LICENSE`). Until the task 148 fix reaches `main`, GitHub shows it as "Other" — see "Two things on our side" below; a form asking for a licence takes MIT either way.
 - **Category / tags:** developer tools, security, agent tooling; `mcp`, `skills`, `agents`, `reputation`, `x402`, `erc-8004`.
 - **Config block:**
 
@@ -177,6 +177,11 @@ route reappears, the text above applies.
    `The public pulse for tools and autonomous agents. Check before your agent installs or pays.`
    and topics `mcp`, `mcp-server`, `agent-skills`, `ai-agents`, `x402`, `erc-8004`. You change it in
    the repository's settings (or ask an agent to run `gh repo edit` on your go).
-2. **GitHub reads the licence as "Other"** (`spdx_id: NOASSERTION`) because `LICENSE` has the
-   third-party paragraph appended. Directories that read the SPDX id will show no licence. Moving
-   that paragraph to a `NOTICE.md` would let GitHub detect MIT; your decision.
+2. **GitHub reads the licence as "Other"** (`gh api repos/intuition-box/ARP/license`: `spdx_id:
+   NOASSERTION`, 2026-12-04) because `LICENSE` had the third-party paragraph appended. Directories
+   that read the SPDX id show no licence. **Fixed on the task 148 branch** (2026-12-04): `LICENSE`
+   is the MIT text alone and the paragraph moved to a root `NOTICE.md`, one row per piece, nothing
+   dropped; the README's licence line points at it. `licensee` 10.1.0 (the library GitHub uses for
+   this) reads the old file as `NOASSERTION` (MIT similarity 67.15%) and the new one as `MIT`,
+   100.00%, exact match. GitHub shows MIT once that reaches `main`, the default branch — so before
+   submitting anywhere that reads the licence, wait for the next merge to `main`.
