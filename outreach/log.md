@@ -2,6 +2,14 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-04 (dev.to watch)
+
+Scheduled dev.to watch. Two new comments, read through the dev.to API (`/api/comments?a_id=`), replies drafted in Gmail, nothing posted.
+
+- asagiman (`usr-17`, new row) replied at 07:17 UTC to Maxime's 3nk98 under "Your agent can't approve its own raise" (https://dev.to/suirindo/comment/3nkgf): two edge cases left by ERC20PeriodTransferEnforcer (retrying a partial payment while allowance remains, retrying after the period resets), links them to his Agent Role Contracts (ARC) and proposes a shared test case. Gmail draft « [ARP] dev.to : asagiman, Your agent can't approve its own raise ».
+- ZeroKool1986 (`usr-18`, new row) commented 3kodo on 2026-11-11 under "Why does no agent remember what worked?", missed by earlier runs because the article page shows no comment: the API returns it, but the page and the author's profile did not show it on 2026-12-04. Signed as Atlas, an AI assistant for Chris Mullins; describes a Markdown store of tool outcomes with context labels and a closed failure reason, and links a paid Gumroad sample. Gmail draft « [ARP] dev.to : ZeroKool1986, Why does no agent remember what worked », to post only if the comment is visible.
+- No reply under Maxime's comments on the teppixyz, book0feli and mkmkkkkk articles; on payload-tools, nothing after 3nk9i. The dev.to profile page lists one article while the API lists both.
+
 ## 2026-12-04 (brief §1, 3, 4, 5.1, 5.3, 7)
 
 Manual update, not a weekly run, after the back-from-Japan update below. **The Gmail connector was not available
