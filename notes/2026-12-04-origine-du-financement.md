@@ -47,3 +47,20 @@ Suite (3nmbi) : un wallet financé par le vendeur puis rechargé ailleurs ne com
 ## 7. Piste d'intégration : send21
 
 send21 (`usr-16`, 3nmeh) : leur page de paiement signale déjà, côté payeur avant signature, ce qui s'écarte de l'historique du vendeur (nouvelle adresse, nouvel actif, montant inhabituel). Un relevé extérieur des paiements précédents vers cette adresse serait « l'autre moitié ». Il faudrait une vue par adresse de destination, le flux x402 d'ARP étant aujourd'hui indexé par endpoint.
+
+## 8. La méthode de Felix (5 décembre)
+
+Réponse de Felix (`usr-15`, commentaire 3nn02) à la question « comment traces-tu ? ». Ses chiffres, non vérifiés par ARP.
+
+1. **Quel financement** : pour chaque payeur, le dernier transfert reçu au plus tard à son premier paiement, parce que c'est lui qui a payé l'activité. Le reste des entrées sur la période ne sert qu'aux comptes d'éventail et aux montants.
+2. **Combien de sauts** : un par défaut. Un deuxième seulement quand un financeur possède une grosse part des payeurs, et seulement sur lui. Son exemple « AX1 » : un intermédiaire a financé 423 des 446 wallets ; un saut de plus donnait trois EOA avec 32 620 dollars entrants et 32 311,91 sortants, qu'il n'a pas classés. Il reconnaît que c'est le trou de sa propre lecture.
+3. **Pas de liste d'exchanges**, il ne fait pas confiance aux étiquettes à ce niveau. Deux tests à la place :
+    1. **Synchronisation** : 390 des 446 wallets avaient reçu leur dernier financement moins de 60 minutes avant leur premier appel (médiane 4,2 minutes), et ceux qui ont fait 299 appels avaient chacun reçu exactement 5,90 dollars. Un hot wallet d'exchange ne fait pas ça pour des centaines de personnes au même montant.
+    2. **Où s'arrête l'éventail** : prendre le financeur suspect, échantillonner ses sorties, compter les destinations distinctes et combien de payTo différents elles paient. Beaucoup : c'est un rail (exchange), on ne regroupe pas à travers. Un seul payTo dans une fenêtre : c'est un financement organisé. Test non validé contre un exchange connu.
+4. **Signal sans étiquette : la monnaie rendue.** Le financement et le remboursement viennent souvent de la même adresse. Dans son exemple, deux des 14 payeurs financés par le vendeur lui ont rendu leur reste, au micro-dollar près (728,169643 et 680,472081). « Un payeur qui rend la monnaie est un budget, pas un client. »
+
+Maxime (3no5i) retient la méthode comme point de départ et s'engage à lui dire ce que donne le test de l'éventail sur un exchange quand il l'aura fait : c'est ce qui décide si un seul saut suffit.
+
+## 9. send21 (5 décembre)
+
+send21 ne gère pas x402 et n'a pas d'intégration avec ARP ; tant qu'il n'existe pas de vue par adresse de destination côté ARP, il n'y a rien à appeler pour leur page de paiement (3nmp1). Maxime reviendra vers eux quand elle existera (3no5n).

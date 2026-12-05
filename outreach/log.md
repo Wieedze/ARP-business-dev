@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-05
+
+Posted from Maxime's dev.to account: 3no5i to Felix (`usr-15`), whose tracing method is now in `notes/2026-12-04-origine-du-financement.md` section 8; 3no5l to asagiman (`usr-17`), declining the shared test suite for now since ARP comes first; 3no5n to send21 (`usr-16`, now `cold` until an address view exists).
+
 ## 2026-12-04 (evening replies)
 
 Posted from Maxime's dev.to account: 3nmk8 to send21 (`usr-16`), integration lead on the payer's side, asking render-time or batch; 3nmk9 to Alice Chen (`usr-20`), adopting proportional attribution at payment time. Both written into `notes/2026-12-04-origine-du-financement.md`.
