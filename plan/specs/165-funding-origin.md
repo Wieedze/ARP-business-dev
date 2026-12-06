@@ -1,6 +1,6 @@
-# Task 164 — Where the payers' money came from, shown beside an endpoint's records
+# Task 165 — Where the payers' money came from, shown beside an endpoint's records
 
-**Status:** proposed 2026-12-06. Brief from Maxime, from public exchanges on dev.to (2026-12-04 to 06) with Felix (`usr-15`) and Dejun (Alice) Chen (`usr-20`). Their words, figures and method are in ARP-business-dev, `notes/2026-12-04-origine-du-financement.md`; read it first. Not started. Copy into `docs/tasks/` in intuition-box/ARP and renumber if 164 is taken; it should come after task 163 (PayCheck at pay time) or independently.
+**Status:** proposed 2026-12-06. Brief from Maxime, from public exchanges on dev.to (2026-12-04 to 06) with Felix (`usr-15`) and Dejun (Alice) Chen (`usr-20`). Their words, figures and method are in ARP-business-dev, `notes/2026-12-04-origine-du-financement.md`; read it first. Not started. Copy into `docs/tasks/` in intuition-box/ARP and renumber if 165 is taken on `dev`; independent of task 164 (PayCheck at pay time).
 **ADR:** a new one: a display-only signal read from Base, its rules, and why it does not touch the score.
 **Rules:** `code.md`, `claims.md` (never a verdict about a seller), `security.md` (third-party addresses shown publicly), `portability.md`, `ui.md`, `workflow.md`. Gates: `packages/protocol`, `apps/web` (`tsc -b`, lint, test, `check:tokens`), `scripts` (`test:scripts`), root `bun run check`, root `bun run test` (90 %).
 **Required skills:** `arp-contributing`.

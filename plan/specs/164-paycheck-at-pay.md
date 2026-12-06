@@ -1,6 +1,6 @@
-# Task 163 — PayCheck's grade at pay time, as a named source beside ARP's counts
+# Task 164 — PayCheck's grade at pay time, as a named source beside ARP's counts
 
-**Status:** proposed 2026-12-06. Brief from Maxime after an email exchange with Elijah, founder of Lumière PayCheck (pipeline row `usr-07`, thread "Paid x402 calls that return nothing", 2026-12-05 and 06). Not started. Copy into `docs/tasks/163-paycheck-at-pay.md` in intuition-box/ARP (renumber if 163 is taken).
+**Status:** proposed 2026-12-06. Brief from Maxime after an email exchange with Elijah, founder of Lumière PayCheck (pipeline row `usr-07`, thread "Paid x402 calls that return nothing", 2026-12-05 and 06). Not started. Copy into `docs/tasks/164-paycheck-at-pay.md` on `dev` in intuition-box/ARP (163 is the x402 buyer's line without installing ARP, ADR 0214; 164 and ADR 0215 checked free on `origin/dev` on 2026-12-06).
 **ADR:** a new one, amending `0209` (the x402 feed at pay time): a second read at pay time, from a third party, and what leaves the machine.
 **Rules:** `code.md`, `security.md` (a network call at pay time, third-party data shown to the agent), `claims.md` (what ARP says PayCheck is and does), `portability.md`, `workflow.md`. Gates as task 157: `packages/protocol`, `apps/hook` (per-file coverage threshold), root `bun run check`, `test:scripts`, root `bun run test`.
 **Required skills:** `arp-contributing`.
