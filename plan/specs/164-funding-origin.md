@@ -1,0 +1,60 @@
+# Task 164 — Where the payers' money came from, shown beside an endpoint's records
+
+**Status:** proposed 2026-12-06. Brief from Maxime, from public exchanges on dev.to (2026-12-04 to 06) with Felix (`usr-15`) and Dejun (Alice) Chen (`usr-20`). Their words, figures and method are in ARP-business-dev, `notes/2026-12-04-origine-du-financement.md`; read it first. Not started. Copy into `docs/tasks/` in intuition-box/ARP and renumber if 164 is taken; it should come after task 163 (PayCheck at pay time) or independently.
+**ADR:** a new one: a display-only signal read from Base, its rules, and why it does not touch the score.
+**Rules:** `code.md`, `claims.md` (never a verdict about a seller), `security.md` (third-party addresses shown publicly), `portability.md`, `ui.md`, `workflow.md`. Gates: `packages/protocol`, `apps/web` (`tsc -b`, lint, test, `check:tokens`), `scripts` (`test:scripts`), root `bun run check`, root `bun run test` (90 %).
+**Required skills:** `arp-contributing`.
+
+## Why
+
+1. ARP counts an outcome from 3 distinct wallets, never the amount deposited (`docs/28`, "Rank is not for sale"). Distinct wallets are not distinct actors: one holder can fund many.
+2. Felix's case (his figures, not checked by ARP): three days of one x402 gateway, 89,935 payments from 21 addresses; 14 of the 21 were funded by the gateway's own collection address and carried almost all the volume. Every record would have been true and would have cleared ARP's threshold; the picture would have been wrong.
+3. Post 1 on dev.to ("Twenty-one payers, and fourteen of them were the seller", 2026-12-04) said ARP would **show this before scoring it**. This task builds that display.
+
+## The rules (from Felix and Alice, kept as given)
+
+1. **Which funding.** For each payer, the **last transfer in at or before its first payment** to the endpoint: the transfer that paid for the run. Other inflows in the window are kept only for counts and amounts.
+2. **One hop by default.** A second hop only when one funder owns a large share of an endpoint's payers, and only on that funder. Start with one hop; the second is out of scope here unless trivial.
+3. **Attribution at payment time (Alice).** Each payment counts as payee-funded **in proportion to the payee's share of the payer's inflows up to that payment**, never recomputed from later inflows, so a seller cannot clean its history after the fact.
+4. **Two numbers, both shown:**
+    1. wallets: each payer labelled by its **majority funder** at its first payment; count payers funded by the payee, and distinct funders;
+    2. volume: the **share of paid volume** that came from payee-funded money, by the proportional rule. Alice: harder to dilute than a wallet count.
+5. **Payee-funded** means funded by the endpoint's `pay_to` or by an address the endpoint's own `402` named as its payee, on the record's network.
+6. **The refund signal (Felix), no label needed:** a payer that sends its leftover back to the address that funded it, or to the payee. Show the count.
+7. **Exchanges and other rails.** No exchange list. A funder is treated as a **rail** (not clustered through) when its outbound reaches many distinct destinations that pay many different `payTo`s; it is a **seeding wallet** when its downstream mostly pays one `payTo` in one window. Felix has not validated this test against a known exchange; build it as a measured heuristic, report what it returns on a known exchange hot wallet, and keep the threshold in one constant. Maxime promised Felix the result.
+8. **Synchrony, shown as a fact:** how many payers were funded within 60 minutes before their first payment, and whether funding amounts repeat exactly.
+
+## Where the data comes from
+
+1. x402 payers pay in USDC through EIP-3009; the facilitator sends the transaction, so a payer needs no ETH. **Funding is USDC `Transfer` logs into the payer** on the record's network (Base today), readable with `eth_getLogs` filtered by the token and the `to` topic, on the RPC the feed already uses (`ARP_X402_RPC_8453`, default `https://mainnet.base.org`). Check the RPC's block-range limits and page by ranges.
+2. Bound the look-back (e.g. 30 days before the first payment) and say so in the output.
+3. Native ETH funding is out of scope: no logs, needs an indexer. Say so in the docs.
+
+## What to build
+
+1. **A pure module** in `packages/protocol/src/` that takes the records of one endpoint and the transfers read for its payers, and returns the summary: payers, distinct funders, payee-funded payers, payee-funded volume share, refunds, synchrony, rails skipped, look-back and network. Unit tests from recorded logs, including Felix's shape (many payers, one seeding funder) and Alice's top-up case (funded by the payee, topped up elsewhere later: later inflows do not change earlier payments).
+2. **The feed build** (`scripts/build/build-x402-feed.ts`, and the sponsor path that appends records): add a `funding` object per endpoint in `by_endpoint` (and `by_payee`), schema bump with its ADR, only adding fields. If reading Base for funding fails, write `funding: null` with the reason; never drop the record.
+3. **The endpoint and payee pages** (`/x402?u=` and `/x402?payee=`): a "Where the payers' money came from" block, facts only, e.g. "14 of 21 payers funded by this endpoint's payee, 99 % of paid volume", with each figure's definition one click away and the look-back stated.
+4. **Not in the hook at pay time** in this task.
+
+## Do not do in this task
+
+1. Change the score, `SCORE_VERSION`, or the 3-wallet rule. Display only.
+2. Write any verdict ("fraud", "wash", "fake"): figures and definitions only. A seller funding its own test wallets is not a fraud.
+3. Cluster through an address the rail test marks as a rail.
+4. Read funding on Intuition: ARP's sponsor pays the writers' gas there, so every writer shares a funder by design (`lines.md`).
+5. Use a paid indexer or an API key.
+
+## Acceptance
+
+1. Unit tests for every rule above, from recorded logs.
+2. The feed rebuilt with `funding` on the one real record (Maxime's OneSource payment): its figures are correct and checkable by hand on a block explorer.
+3. A synthetic test feed (Base Sepolia, the test feed) with seeded payers reproduces Felix's shape and shows it on the endpoint page.
+4. The rail test run once against a known exchange hot wallet on Base; its output written in the task and sent to Maxime for Felix.
+5. Docs: `x402-feed.md` (the new fields, the rules, the limits), the endpoint page's help text, changelog.
+
+## Decisions for Maxime before starting
+
+1. Look-back window (30 days suggested).
+2. The share of payers that triggers a second hop, if any.
+3. Whether the block shows on endpoints with fewer than 3 payers (suggested: yes, the facts are still true; the score threshold is separate).
