@@ -14,7 +14,7 @@
     1. PayCheck shows as a **named source on its own line**, never merged into ARP's counts.
     2. **On by default**, with a one-line notice at install, an easy switch to turn it off, and docs that say exactly what leaves the machine.
     3. A **1 to 2 second timeout**, nothing shown on failure.
-    4. Elijah asked to review the docs wording on what leaves the machine before it ships.
+    4. Elijah asked to review the docs wording on what leaves the machine before it ships, and offered to share the hook on PayCheck's side once it ships.
 5. PayCheck will not write lines into ARP (its tests rely on private wallets). Linking ARP's records from PayCheck's pages is "to revisit once the feed has records from several payers per endpoint". This task gives PayCheck a channel; it is a deliberate choice for the agent's benefit while ARP's feed is nearly empty.
 
 ## The call, as Elijah described it (2026-12-06)
@@ -56,7 +56,7 @@ In `apps/hook/src/x402-at-pay.ts`, beside the feed read:
 
 1. ARP's sentence stays as it is. PayCheck gets **its own line**, starting with its name and what it is, never merged into ARP's counts:
     1. normal case: `PayCheck (independent paid tests): grade C, caution, delivery unverified, payee matches. https://lumierepaycheck.org/e?url=…`
-    2. a rule fired: state the fact, attributed, e.g. `PayCheck: the payee asked for is not among the wallets PayCheck has seen for this endpoint.` Do not write "possible hijack": ARP states facts, never a verdict (ADR `0209`).
+    2. a rule fired: state the fact, attributed, e.g. `PayCheck: the payee asked for is not among the wallets PayCheck has seen or the seller has declared for this endpoint.` (wording confirmed by Elijah on 2026-12-06: the rule also accepts `declaredPayTo`) Do not write "possible hijack": ARP states facts, never a verdict (ADR `0209`).
 2. Show **nothing** when the endpoint is not in the range, or the verdict is `insufficient_data` or `free`.
 3. With `caution`, always show the `delivery` value beside it, so it does not read as a warning.
 4. Never a `permissionDecision`; nothing blocks or asks, as today.
