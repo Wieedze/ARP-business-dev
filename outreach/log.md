@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-06
+
+Posted from Maxime's dev.to account: 3o0ee to Felix (`usr-15`), on refusals as testimony and the 402 cross-check (now in `notes/2026-12-04-origine-du-financement.md` section 10). Elijah (`usr-07`) answered the email of 2026-12-05: PayCheck keeps publishing on its own site (private test wallets), and proposes that ARP's hook calls PayCheck's private check before a payment and mentions it in the docs. Not answered yet.
+
 ## 2026-12-05
 
 Posted from Maxime's dev.to account: 3no5i to Felix (`usr-15`), whose tracing method is now in `notes/2026-12-04-origine-du-financement.md` section 8; 3no5l to asagiman (`usr-17`), declining the shared test suite for now since ARP comes first; 3no5n to send21 (`usr-16`, now `cold` until an address view exists).

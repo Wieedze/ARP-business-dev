@@ -64,3 +64,9 @@ Maxime (3no5i) retient la méthode comme point de départ et s'engage à lui dir
 ## 9. send21 (5 décembre)
 
 send21 ne gère pas x402 et n'a pas d'intégration avec ARP ; tant qu'il n'existe pas de vue par adresse de destination côté ARP, il n'y a rien à appeler pour leur page de paiement (3nmp1). Maxime reviendra vers eux quand elle existera (3no5n).
+
+## 10. Refus et vérification croisée des 402 (Felix, 6 décembre)
+
+Felix (3o021) : seuls les échecs payés peuvent changer un verdict seuls ; un refus ne coûte rien à inventer, c'est un témoignage. Ce qui le rend vérifiable : la ligne garde le `402` reçu (payee, actif, prix, date), copie de l'en-tête de l'endpoint, que l'on peut comparer au `402` en direct et à ceux reçus par les autres payeurs. Un `402` identique chez plusieurs payeurs, ce sont les conditions de l'endpoint ; un refus vu une fois, une rumeur. Un refus peut dire si l'endpoint est en ligne et au prix annoncé, jamais s'il a livré. La ligne qu'il lit comme une preuve : `no-delivery` avec son hash.
+
+ARP depuis le 5 décembre (tâches 158 et 159) : refus non scoré, compté à part, conditions du `402` gardées quand l'agent les a vues. Piste non construite : la vérification croisée, grouper les refus d'un endpoint selon que leur `402` concorde ou non avec ceux des autres payeurs. Maxime a répondu (3o0ee) que c'est une bonne prochaine colonne.
