@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-06 (late morning)
+
+Elijah (`usr-07`) confirmed the attributed wording, with one correction now in `plan/specs/163-paycheck-at-pay.md` (wallets seen or declared), and offered to share the hook on PayCheck's side once it ships. send21 (`usr-16`, 3o16b): a published time and a way to tell a rewritten record matter more than file vs lookup; no integration promised. Maxime replied 3o1c4 (`generated_at`, `line_id`, append-only lines).
+
 ## 2026-12-06 (morning)
 
 Emails sent: to Elijah (`usr-07`) confirming the PayCheck adapter, spec in `plan/specs/163-paycheck-at-pay.md`; to Frank Fiegel (Glama, founder), answering his welcome email: ARP uses the directory, and a question on whether Glama keeps usage outcomes beyond health checks (not in the pipeline yet). Written for Maxime's Claude Code agent: `plan/specs/164-funding-origin.md`. Drafted, not posted: `drafts/2026-12-post-2-first-line-i-didnt-write.md`, to publish after Maxime runs task 154's clean-machine path himself. On dev.to, Felix (3o0k5) added that the 402 cross-check must compare decoded terms, and asagiman (3o120) will prepare the ten traces on ARC's side; no reply needed.
