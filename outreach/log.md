@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-08 (briefing positionnement)
+
+Manual update at Maxime's request. Briefing written from the weekly watch of 2026-12-07, ARP's dev and main (0.0.9 to 0.0.12), this repository, his mails and dev.to: `notes/2026-12-08-briefing-positionnement.md`. Decision proposed, not taken: ARP aggregates into its own verdict while every source stays named and visible (credit-bureau model), and the line count from addresses Maxime does not control stays at zero because professional payers keep their own records. Actions in order: post the HOL issue around `arp-delivery` (due 2026-11-11, never posted), tell Elijah (`usr-07`) that 0.0.12 shipped and ask whether a composite verdict fits their agreement, fix post 2 (PayCheck at pay time is built), propose a mention in x402 Doctor's weekly report to Frits (`par-05`), spec the composite verdict. Nothing sent or posted.
+
 ## 2026-12-08 (Felix, 3o90a)
 
 Posted from Maxime's dev.to account, at his request: 3o90a to Felix (`usr-15`) under his 3o2g8, now read in full through the dev.to API: tx.from is the submitter of the signed authorization and the payer is topics[1] of the Transfer (Maxime will add that line to the note); the same 402 also offers a tempo rail (chainId 4217) with another recipient, which the record does not key; asks whether two rails mean one endpoint or two. Gmail draft « … (texte complet) » holds the full comment. A manual rerun of the dev.to watch found no other new comment.
