@@ -2,6 +2,58 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-08 (Felix, 3o90a)
+
+Posted from Maxime's dev.to account, at his request: 3o90a to Felix (`usr-15`) under his 3o2g8, now read in full through the dev.to API: tx.from is the submitter of the signed authorization and the payer is topics[1] of the Transfer (Maxime will add that line to the note); the same 402 also offers a tempo rail (chainId 4217) with another recipient, which the record does not key; asks whether two rails mean one endpoint or two. Gmail draft « … (texte complet) » holds the full comment. A manual rerun of the dev.to watch found no other new comment.
+
+## 2026-12-08 (dev.to watch)
+
+Scheduled dev.to watch. One new comment, nothing posted. Felix (`usr-15`, last_contact now 2026-12-06) replied at 16:15 UTC on 2026-12-06 under "Your agent can't approve its own raise": he checked Maxime's one x402 row on Base from outside (tx 0xba0eea99..., payer, pay_to, amount, asset and paid_at match) and says the note needs a line on tx.from not being the payer. Read only from the dev.to notification e-mail, which cuts the comment; the article pages came back as stored copies from before 2026-12-04 and the comments API was refused, so the permalink is unknown. Gmail draft « [ARP] dev.to : Felix, Your agent can't approve its own raise ». No other dev.to notification since the 2026-12-06 sections.
+
+## 2026-12-06 (late morning)
+
+Elijah (`usr-07`) confirmed the attributed wording, with one correction now in `plan/specs/164-paycheck-at-pay.md` (wallets seen or declared), and offered to share the hook on PayCheck's side once it ships. send21 (`usr-16`, 3o16b): a published time and a way to tell a rewritten record matter more than file vs lookup; no integration promised. Maxime replied 3o1c4 (`generated_at`, `line_id`, append-only lines).
+
+## 2026-12-06 (morning)
+
+Emails sent: to Elijah (`usr-07`) confirming the PayCheck adapter, spec in `plan/specs/164-paycheck-at-pay.md`; to Frank Fiegel (Glama, founder), answering his welcome email: ARP uses the directory, and a question on whether Glama keeps usage outcomes beyond health checks (not in the pipeline yet). Written for Maxime's Claude Code agent: `plan/specs/165-funding-origin.md`. Drafted, not posted: `drafts/2026-12-post-2-first-line-i-didnt-write.md`, to publish after Maxime runs task 154's clean-machine path himself. On dev.to, Felix (3o0k5) added that the 402 cross-check must compare decoded terms, and asagiman (3o120) will prepare the ten traces on ARC's side; no reply needed.
+
+## 2026-12-06
+
+Posted from Maxime's dev.to account: 3o0ee to Felix (`usr-15`), on refusals as testimony and the 402 cross-check (now in `notes/2026-12-04-origine-du-financement.md` section 10). Elijah (`usr-07`) answered the email of 2026-12-05: PayCheck keeps publishing on its own site (private test wallets), and proposes that ARP's hook calls PayCheck's private check before a payment and mentions it in the docs. Maxime replied the same night: yes in principle, as a named source, on by default with a notice and an off switch, asking for the call's format, whether its responses are signed, and a link back from PayCheck's endpoint pages to ARP's records.
+
+## 2026-12-05 (evening, x402 follow-ups)
+
+After tasks 156 to 159 shipped (CLI 0.0.10, feed per payee, pay-time facts, refused attempts), Maxime sent the follow-ups in `drafts/x402-follow-ups-2026-12-05.md`: 3npl6 to send21 (`usr-16`, address view now live, so back from `cold`), 3npl7 to Felix (`usr-15`), and an email to Elijah (`usr-07`) in thread `1a1c1daec3a0af4a`. The Frits correction (`par-05`, `drafts/2026-12-04-frits.md`) was sent from Gmail draft r6114080855061366814. Each says the feed holds only ARP's own record. Logged at merge time on 2026-12-08; these commits had stayed on another machine.
+
+## 2026-12-05
+
+Posted from Maxime's dev.to account: 3no5i to Felix (`usr-15`), whose tracing method is now in `notes/2026-12-04-origine-du-financement.md` section 8; 3no5l to asagiman (`usr-17`), declining the shared test suite for now since ARP comes first; 3no5n to send21 (`usr-16`, now `cold` until an address view exists).
+
+## 2026-12-04 (evening replies)
+
+Posted from Maxime's dev.to account: 3nmk8 to send21 (`usr-16`), integration lead on the payer's side, asking render-time or batch; 3nmk9 to Alice Chen (`usr-20`), adopting proportional attribution at payment time. Both written into `notes/2026-12-04-origine-du-financement.md`.
+
+## 2026-12-04 (Alice Chen, asagiman's scenario)
+
+Posted from Maxime's dev.to account: 3nmb2 to Dejun (Alice) Chen (`usr-20`, new) under post 1, on volume share; 3nmb4 to asagiman (`usr-17`), a source-level review of his JSON scenario (Hourglass passes C1, C4, C5; fails C2, C3, C6; an invoice enforcer stacked on the period one would pass all ten on paper, if the vendor key is pinned in the delegator's terms). Read from MetaMask's ERC20PeriodTransferEnforcer source.
+
+## 2026-12-04 (post 1 published)
+
+Published on dev.to from Maxime's account, at his request: "Twenty-one payers, and fourteen of them were the seller" (https://dev.to/wieedze/twenty-one-payers-and-fourteen-of-them-were-the-seller-83e), post 1 of 3, marked AI-assisted. Opens on Felix's public comment 3nkne, linked. The dev.to watch reads all of Maxime's articles, so its comments are covered.
+
+## 2026-12-04 (send21)
+
+Posted from Maxime's dev.to account: 3nm3k to send21 (`usr-16`), on their orderId idempotency and whether owners would want a record of earlier payments when approving a payee.
+
+## 2026-12-04 (Felix, asagiman)
+
+Posted from Maxime's dev.to account: 3nlgc to Felix (`usr-15`, funding origin, asks how he traces it) and 3nlg8 to asagiman (`usr-17`), offering to review his JSON scenario without committing to build the Foundry side. Background on asagiman and ARC checked first and written into his row.
+
+## 2026-12-04 (funding origin)
+
+Felix (`usr-15`) answered on dev.to (3nkne, 3nknh). Product idea from his reply written up in `notes/2026-12-04-origine-du-financement.md`: count sources of money behind payers, not wallets (funded by the seller, shared funder). Not built. His row now asks for a reply.
+
 ## 2026-12-04 (asagiman, ZeroKool1986)
 
 Posted from Maxime's dev.to account, with the texts the dev.to watch drafted (Maxime relayed them): reply 3nkll to asagiman (`usr-17`, 3nkgf), accepting a shared test case. Not posted to ZeroKool1986 (`usr-18`): the article counts one comment, but dev.to does not show it on the page, so a reply would sit under a hidden comment.
