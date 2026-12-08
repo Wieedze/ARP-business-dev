@@ -2,7 +2,8 @@
 
 **Status:** draft, not posted. Post only after Maxime has run the path himself once on a clean machine: task 154's acceptance 1 (the timed run with a real payment) was left to him and not run.
 **Checked against (intuition-box/ARP, 2026-12-06):** `apps/web/public/docs/try-x402.md`, `x402-feed.md`, task 154 (wallet link skipped), tasks 157 to 159.
-**Not built, so not claimed:** linking a separate paying wallet; PayCheck at pay time (task 163, spec only); the funding-origin display (task 164, spec only).
+**Not built, so not claimed:** linking a separate paying wallet; the funding-origin display (task 165, spec only).
+**Shipped since the draft (CLI 0.0.12, 2026-12-06):** PayCheck's grade at pay time, on its own line, only a hash prefix sent (task 164); a buyer's x402 line about its own account, nothing minted (task 163 B2). The body does not mention either yet; Maxime decides whether to add them before posting.
 **Tags:** x402, agents, web3, ai
 
 ---
