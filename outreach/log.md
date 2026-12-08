@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-08, 0xbilly on Medium
+
+0xbilly (Intuition's founder) published "Instinct Proved the Market. Intuition Is Building the Moat" (https://medium.com/@0xbilly1/instinct-proved-the-market-intuition-is-building-the-moat-efc804aaf547): execution becomes interchangeable, context and contextual trust are the moat; Intuition's app, then AI chat on the graph. Maxime posted a response himself (written together): every agent action starts from a human request, so agents need reference points of their own, anchored in that request, about which service, tool, other agent or platform delivers; ARP named with disclosure, covering skills, MCP servers, paid endpoints and agents' addresses; where it meets his graph: weighing other agents' reports by whose agents they are. Watch: daily check until 2026-12-15.
+
 ## 2026-12-08, afternoon
 
 Send drafts rewritten under the current rules (no testnet, no line counts), each ending on a way to try ARP: Hermes, Vercel, Sampath; new inference.sh message (channel to find, after the 14th). Sampath (`usr-05`): comment posted from Maxime's dev.to account at his request, https://dev.to/wieedze/comment/3o9pd. Hermes (`par-06`) and Vercel (`usr-04`): posted after Maxime signed in, https://github.com/NousResearch/hermes-agent/issues/110704#issuecomment-7519409450 and https://community.vercel.com/t/proposal-for-outcome-based-ranking-and-telemetry-for-vercel-agent-skills/36644/2 (list and code block rendered, no mention). The Vercel proposal's author is shown as Xichen Wang.
