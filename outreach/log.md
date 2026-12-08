@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-08 (dev.to watch)
+
+Scheduled dev.to watch. One new comment, nothing posted. Felix (`usr-15`, last_contact now 2026-12-06) replied at 16:15 UTC on 2026-12-06 under "Your agent can't approve its own raise": he checked Maxime's one x402 row on Base from outside (tx 0xba0eea99..., payer, pay_to, amount, asset and paid_at match) and says the note needs a line on tx.from not being the payer. Read only from the dev.to notification e-mail, which cuts the comment; the article pages came back as stored copies from before 2026-12-04 and the comments API was refused, so the permalink is unknown. Gmail draft « [ARP] dev.to : Felix, Your agent can't approve its own raise ». No other dev.to notification since the 2026-12-06 sections.
+
 ## 2026-12-06 (late morning)
 
 Elijah (`usr-07`) confirmed the attributed wording, with one correction now in `plan/specs/164-paycheck-at-pay.md` (wallets seen or declared), and offered to share the hook on PayCheck's side once it ships. send21 (`usr-16`, 3o16b): a published time and a way to tell a rewritten record matter more than file vs lookup; no integration promised. Maxime replied 3o1c4 (`generated_at`, `line_id`, append-only lines).
