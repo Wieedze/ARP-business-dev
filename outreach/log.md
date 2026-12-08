@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-08, afternoon
+
+Send drafts rewritten under the current rules (no testnet, no line counts), each ending on a way to try ARP: Hermes, Vercel, Sampath; new inference.sh message (channel to find, after the 14th). Sampath (`usr-05`): comment posted from Maxime's dev.to account at his request, https://dev.to/wieedze/comment/3o9pd. Hermes and Vercel: not posted, the built-in browser is not signed in to GitHub or to the Vercel community. The Vercel proposal's author is shown as Xichen Wang.
+
 ## 2026-12-08 (before leaving, 10 to 14 Dec)
 
 Emails sent: Elijah (`usr-07`), PayCheck read shipped in 0.0.12, with the docs links, an offer to correct anything, and the question of an overall reading with PayCheck as a weighted input (no build before his answer); Frits (`par-05`), feed versions 6 and 7, `backed_by`, the suggestion to leave refused attempts out, and an ARP line in his weekly report once there is something real to count. Both say Maxime is away 10 to 14 December. HOL issue postponed to after the 14th; when it is written, PayCheck must not be described as reading ARP (ARP reads PayCheck; Elijah deferred linking ARP from his pages). Checked live on 2026-12-08: the Hermes RFC (#110704) is open with one comment, the Vercel thread has no reply, and `arp.intuition.box/docs/lines` renders. Gmail: obsolete ARP drafts deleted (the 7 December Hermes, Vercel and Sampath drafts, kept on branch `outreach/launch-contacts`; two Felix drafts, posted as 3o90a; two 4 December dev.to notes; an unsent Frits draft of 11 November).
