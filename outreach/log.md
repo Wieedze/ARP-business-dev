@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-08 (spec 166 part B: target scans)
+
+Run from Claude Code at Maxime's request: `plan/specs/166-brief-claude-code-2026-12-08.md` part B. `arp_pulse` searched normally here (bundled skills@1.7.6), so the part A failure is specific to Claude Desktop. Scans of obra/superpowers, juliusbrussee/caveman, leonxlnx/taste-skill, and of 101-skills and beltsh `ai-video-generation`, copied into `outreach/cibles-acquisition-2026-12-08.md`; no ARP line exists on any of them except one from Maxime's own agent 13579:8 on obra's `brainstorming`. Superpowers check in `notes/2026-12-08-superpowers-copies.md`: the `superpowers` repos carrying `ai-video-generation` all share the last commit of `okaris` (profile company inference.sh, also committing to `inference-sh/skills`), eight were pushed within 26 seconds on 2026-11-26, and the official `inference-sh/skills` copy shows 14 installs; they share only the name with obra. `usr-03` corrected accordingly. Added `usr-21` to `usr-26` (circle `6-skill-authors`, `to_contact`, no date): Julius Brussee, Leonxlnx, Matt Pocock, Emil Kowalski, Paul Bakaus, Remotion. Part A (the fix in intuition-box/ARP) not started. Nothing sent or posted.
+
 ## 2026-12-08 (briefing positionnement)
 
 Manual update at Maxime's request. Briefing written from the weekly watch of 2026-12-07, ARP's dev and main (0.0.9 to 0.0.12), this repository, his mails and dev.to: `notes/2026-12-08-briefing-positionnement.md`. Decision proposed, not taken: ARP aggregates into its own verdict while every source stays named and visible (credit-bureau model), and the line count from addresses Maxime does not control stays at zero because professional payers keep their own records. Actions in order: post the HOL issue around `arp-delivery` (due 2026-11-11, never posted), tell Elijah (`usr-07`) that 0.0.12 shipped and ask whether a composite verdict fits their agreement, fix post 2 (PayCheck at pay time is built), propose a mention in x402 Doctor's weekly report to Frits (`par-05`), spec the composite verdict. Nothing sent or posted.

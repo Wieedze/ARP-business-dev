@@ -41,6 +41,38 @@ On vise des indépendants ou de petites équipes, joignables et sensibles à la 
 
 Les chiffres d'installation viennent du classement de [skills.sh](https://skills.sh) (copie du 8 décembre). Les étoiles et les canaux viennent des pages GitHub, lues en copie entre le 24 et le 29 novembre. Les lignes « à vérifier » n'ont pas été ouvertes.
 
+Correction du 2026-12-08, après vérification : les dépôts appelés `superpowers` qui publient `ai-video-generation` ne reprennent que le nom d'obra, pas son contenu. Ils ont le même dernier commit que le dépôt d'inference.sh (voir `notes/2026-12-08-superpowers-copies.md`). Ce n'est donc pas « l'original dépassé par ses copies ». L'argument à utiliser avec obra est autre : un nom célèbre repris ailleurs, sans que rien dans les installs ne permette de distinguer les deux.
+
+### Scans ARP, 2026-12-08
+
+Lus avec `arp_pulse` depuis Claude Code (skills@1.7.6 embarqué). Ce sont les lignes `contains` telles qu'ARP les renvoie, avec les autres dépôts qui ont le même contenu. Aucune ligne ni déclaration n'a été écrite. « Lu le 2026-11-10 » signifie qu'ARP a servi une lecture datée de ce jour-là : un fichier modifié depuis n'est pas vu.
+
+**obra/superpowers.**
+- `brainstorming` : 458,9 K installs, 315 567 étoiles (lu le 2026-11-10). 8 fichiers, 79 KB. Pas de clé, pas de service payant, rien à installer. 4 scripts non lus : `scripts/helper.js`, `scripts/server.cjs`, `scripts/start-server.sh`, `scripts/stop-server.sh`. Aucun hôte d'API. Une déclaration ARP, celle de l'agent 13579:8 (wallet de Maxime). Côté GitHub, 99 titres d'issues parlent d'une panne (7 ouvertes), dont 3 parmi les plus récentes nomment ce skill.
+- `using-superpowers` : 310,6 K installs. Pas de clé, pas de script. Aucune ligne.
+- Même contenu ailleurs : aucun. On trouve en revanche un `obra/superpowers@brainstorming` chez openakita/openakita (172 installs), dont le contenu est différent (5 KB).
+
+**juliusbrussee/caveman.**
+- `caveman` : 670,3 K installs, 118 829 étoiles (lu le 2026-11-10). Pas de clé, pas de service payant, rien à installer, pas de script. 79 titres d'issues parlent d'une panne (2 ouvertes), dont 28 parmi les plus récentes nomment ce skill.
+- `caveman-compress` : 464,2 K installs. 7 scripts Python non lus.
+- `caveman-commit` : 460,8 K installs. Pas de script.
+- Une autre version existe dans `juliusbrussee/skills` (3,9 K installs, contenu différent), et un `caveman` dans `mattpocock/skills` (214,6 K installs, non lu).
+- Aucune ligne ARP.
+
+**leonxlnx/taste-skill.**
+- `design-taste-frontend` : 877,5 K installs. Le dépôt compte 1 631 fichiers (36,6 MB), dont 153 non lus. Pas de clé, pas de service payant nommé, mais le fichier mentionne « credits ». Il faut Chrome (SKILL.md:28). 40 scripts, dont `assets/backgrounds/check.mjs`, nommé dans SKILL.md. 3 titres d'issues parlent d'une panne (0 ouverte).
+- Les variantes `-v1` (330,4 K) et `-v2-experimental` (19,6 K) n'ont pas été trouvées dans le dépôt (statut `absent`).
+- Aucune ligne ARP.
+
+**101-skills/superpowers et beltsh/superpowers** (`ai-video-generation`).
+- 101-skills : 1,1 M installs. beltsh : 597,3 K installs.
+- Un seul fichier d'environ 7,4 KB. Pas de clé, pas de script. Demande la CLI `belt` et contient `belt login` à la ligne 20. Hôtes nommés : inference.sh et cloud.inference.sh.
+- Même contenu que 101-skills : magentosh 978,5 K, qu-skills 934,5 K, skills-shell 934,2 K, bankai-skills 695,1 K et its-a-skill-issue 657,6 K installs.
+- Même contenu que beltsh : whytryharder 85,9 K installs, et `inference-sh/skills` 14 installs.
+- Aucune ligne ARP. Le détail est dans `notes/2026-12-08-superpowers-copies.md`.
+
+Le même schéma se retrouve ailleurs : `gencraft-labs/skills` `ai-video-generation` affiche 903,3 K installs pour 2 étoiles. Il demande `RUNCOMFY_TOKEN` et lance `npx -y @runcomfy/cli`, et son contenu est identique à `prime-skills/runcomfy-agent-skills` (400,7 K installs).
+
 ### Le message type aux auteurs
 
 À adapter à chaque auteur, en anglais, court, sans demande d'appel :
@@ -74,7 +106,9 @@ Un signal relevé sur skills.sh le 8 décembre, à vérifier avant d'en faire un
 
 Les deux utilisent la CLI `belt` d'inference.sh et demandent une connexion. Le même skill apparaît aussi sous qu-skills/superpowers, skills-shell/superpowers, magentosh/superpowers, bankai-skills/superpowers et its-a-skill-issue/superpowers, chacun entre 600 000 et 1 million d'installs. Aucun de ces dépôts n'est obra/superpowers. La page du premier indique trois audits de sécurité réussis (Gen Agent Trust Hub, Socket, Snyk).
 
-Ce que ça montre, si c'est confirmé : un skill peut avoir un million d'installs, quelques étoiles, un nom emprunté et des audits au vert, sans que rien ne dise s'il a marché pour qui que ce soit. C'est exactement le trou qu'ARP comble, et c'est un sujet qui intéresse les auteurs comme les utilisateurs.
+Vérifié le 2026-12-08 (`notes/2026-12-08-superpowers-copies.md`) : ces dépôts ont le même dernier commit, signé `okaris`, qui indique inference.sh comme entreprise et commite aussi dans `inference-sh/skills`. Huit d'entre eux ont reçu un push en 26 secondes le 2026-11-26. Le dépôt officiel `inference-sh/skills` a le même contenu que `beltsh` et affiche 14 installs. Il ne faut pas les présenter comme des copies d'inconnus.
+
+Ce que ça montre : un skill peut avoir un million d'installs, quelques étoiles, un nom emprunté et des audits au vert, sans que rien ne dise s'il a marché pour qui que ce soit. C'est exactement le trou qu'ARP comble, et c'est un sujet qui intéresse les auteurs comme les utilisateurs.
 
 Format : post 3 sur dev.to, puis « Show HN » une fois les dix premiers onboardés. À ne publier qu'après avoir vérifié les chiffres, lu le contenu des dépôts, et sans accuser personne de fraude : décrire ce qui est visible, pas une intention.
 
