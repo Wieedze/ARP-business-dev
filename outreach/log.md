@@ -4,7 +4,7 @@ Newest first. One section per weekly run.
 
 ## 2026-12-08, afternoon
 
-Send drafts rewritten under the current rules (no testnet, no line counts), each ending on a way to try ARP: Hermes, Vercel, Sampath; new inference.sh message (channel to find, after the 14th). Sampath (`usr-05`): comment posted from Maxime's dev.to account at his request, https://dev.to/wieedze/comment/3o9pd. Hermes and Vercel: not posted, the built-in browser is not signed in to GitHub or to the Vercel community. The Vercel proposal's author is shown as Xichen Wang.
+Send drafts rewritten under the current rules (no testnet, no line counts), each ending on a way to try ARP: Hermes, Vercel, Sampath; new inference.sh message (channel to find, after the 14th). Sampath (`usr-05`): comment posted from Maxime's dev.to account at his request, https://dev.to/wieedze/comment/3o9pd. Hermes (`par-06`) and Vercel (`usr-04`): posted after Maxime signed in, https://github.com/NousResearch/hermes-agent/issues/110704#issuecomment-7519409450 and https://community.vercel.com/t/proposal-for-outcome-based-ranking-and-telemetry-for-vercel-agent-skills/36644/2 (list and code block rendered, no mention). The Vercel proposal's author is shown as Xichen Wang.
 
 ## 2026-12-08 (before leaving, 10 to 14 Dec)
 
