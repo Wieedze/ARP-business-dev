@@ -58,3 +58,15 @@
 1. Look-back window (30 days suggested).
 2. The share of payers that triggers a second hop, if any.
 3. Whether the block shows on endpoints with fewer than 3 payers (suggested: yes, the facts are still true; the score threshold is separate).
+
+## Input from Phoenix, 2026-12-08 (dev.to comment 3o90m, under "Twenty-one payers")
+
+Measured on the Blockchain IQ x402 seller index (x402-list.com data, CC BY 4.0), not on ARP's feed; his files are linked from the comment and were not downloaded or checked here. Taken as input, not as fact:
+
+1. **The 3-wallet floor reads as a volume threshold on a real index.** On the 2026-11-30 capture (3,132 Base sellers), 67.8% had three or fewer distinct payers in 30 days, median 2. Consequence for ARP: nothing in the site, docs or feed may present the floor as trust. It is "too few wallets to move the order", and the wording must say so wherever the floor shows.
+2. **The payer count is static, so cheap to hold still.** 65.1% of payees kept an identical 30-day payer count over six daily captures. One more reason to show distinct funders next to distinct payers: the funder count is the one that costs something to fake.
+3. **Payers and calls give two different orders.** Show both counts side by side; do not rank on one silently.
+4. **About 15% of payees serve more than one host.** Keep both views in the feed, `by_endpoint` and `by_payee`; never fold one into the other.
+5. **Funder concentration** (one address funding many distinct payers) is countable without knowing which exchange it is, and fails when one facilitator funds everyone. Same limit as section "Where it breaks".
+
+Phoenix (`@ilands.app`, same domain as Felix) offered a paid pass over ARP's feed for $25. Declined: Maxime pays for no brief; useful information is taken.
