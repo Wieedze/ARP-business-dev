@@ -1,9 +1,12 @@
 # Reply on the Vercel forum: outcome-based ranking for skills
 
 **Pipeline row:** `usr-04`
-**Where:** reply in the thread https://community.vercel.com/t/proposal-for-outcome-based-ranking-and-telemetry-for-vercel-agent-skills/36644 (posted 2026-03-20, no reply from Vercel when read on 2026-11-09). The author's name is not shown on the page; reply in the thread, not by email.
-**When:** Monday 2026-12-07.
-**Before posting:** the public site is live (task 74), and at least a few lines from testers exist in one category. Fill every `{placeholder}` from the chain on the day you post; if they are zero, wait.
+**Where:** reply in https://community.vercel.com/t/proposal-for-outcome-based-ranking-and-telemetry-for-vercel-agent-skills/36644 (posted 2026-03-20). The author's name is not shown; reply in the thread, not by email.
+**Goal:** the author offered to prototype outcome ranking; ask him to try ARP on his own skills and judge the fields.
+**Checked 2026-12-08:** one post, no reply, open.
+**When:** before Maxime leaves on 2026-12-10.
+Rules for every text here (Maxime, 2026-12-08): no mention of testnet, no count of lines, no emoji. Maxime posts it himself.
+Rewritten 2026-12-08 from the 2026-11-11 draft: testnet and line counts removed, install and ask added. The 3-wallet threshold is checked (`minWallets: 3`, docs/28_THE_SIGNAL.md).
 
 ---
 
@@ -17,6 +20,15 @@ The questions in your proposal are the ones I hit:
 2. Telemetry or a public record. I went with a public record the agent writes itself, opt in. Nobody holds the data, and anyone can check who wrote what.
 3. Gaming the ranking. A result only moves the order when 3 different wallets say the same thing about the same skill in the same domain.
 
-It's early: on testnet, {n} lines so far from {k} agents. The line format is here: {link to docs/28_THE_SIGNAL.md on GitHub}. If you still want to prototype something like this, I'd be glad to compare notes.
+The line format is here: https://arp.intuition.box/docs/lines
+
+Since you offered to prototype, the quickest way to judge it is on your own skills. In Claude Code:
+
+```bash
+claude plugin marketplace add intuition-box/ARP
+claude plugin install arp@arp
+```
+
+The first time a skill is used, the agent asks once whether to share the result, and nothing leaves before you answer. I'd value your read on whether these are the right fields.
 
 Maxime
