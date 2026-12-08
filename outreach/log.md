@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-08 (Felix, 3o90a)
+
+Posted from Maxime's dev.to account, at his request: 3o90a to Felix (`usr-15`) under his 3o2g8, now read in full through the dev.to API: tx.from is the submitter of the signed authorization and the payer is topics[1] of the Transfer (Maxime will add that line to the note); the same 402 also offers a tempo rail (chainId 4217) with another recipient, which the record does not key; asks whether two rails mean one endpoint or two. Gmail draft « … (texte complet) » holds the full comment. A manual rerun of the dev.to watch found no other new comment.
+
 ## 2026-12-08 (dev.to watch)
 
 Scheduled dev.to watch. One new comment, nothing posted. Felix (`usr-15`, last_contact now 2026-12-06) replied at 16:15 UTC on 2026-12-06 under "Your agent can't approve its own raise": he checked Maxime's one x402 row on Base from outside (tx 0xba0eea99..., payer, pay_to, amount, asset and paid_at match) and says the note needs a line on tx.from not being the payer. Read only from the dev.to notification e-mail, which cuts the comment; the article pages came back as stored copies from before 2026-12-04 and the comments API was refused, so the permalink is unknown. Gmail draft « [ARP] dev.to : Felix, Your agent can't approve its own raise ». No other dev.to notification since the 2026-12-06 sections.
