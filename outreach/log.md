@@ -2,6 +2,12 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-09
+
+Mail: Elijah (`usr-07`) agreed to PayCheck as a weighted input with five conditions and asked three things (PayCheck heading on the x402-feed page, his name in the install notice, @Lumierepck in the release announcement); he lists ARP in his docs and README and shares the release this week. Maxime agreed to all by reply. Frits (`par-05`) accepted the weekly-report line, to be added once a few more payers record.
+dev.to, under "Twenty-one payers": replied to Phoenix (3od0h: floor wording, funders, both views, paid pass declined) and to whiteknightonhorse of APIbase (3od0i, new row `usr-27`): read their declared-wallet list; buyers write with one signature. Felix answered both on tracing (3ocf5: one hop on first inbound USDC, second hop on the funders that carry the money, a loop back to the payee) and, under "Your agent can't approve its own raise", on rails: the unit is (rail, payee) under the endpoint, with "unkeyed rail" when a recipient has no row.
+Checked: Hermes RFC open, no reply (a maintainer bot added the label comp/tools); Medium, 0xbilly's post has 55 claps and one response, Maxime's; Vercel and Sampath no reply.
+
 ## 2026-12-08, 0xbilly on Medium
 
 0xbilly (Intuition's founder) published "Instinct Proved the Market. Intuition Is Building the Moat" (https://medium.com/@0xbilly1/instinct-proved-the-market-intuition-is-building-the-moat-efc804aaf547): execution becomes interchangeable, context and contextual trust are the moat; Intuition's app, then AI chat on the graph. Maxime posted a response himself (written together): every agent action starts from a human request, so agents need reference points of their own, anchored in that request, about which service, tool, other agent or platform delivers; ARP named with disclosure, covering skills, MCP servers, paid endpoints and agents' addresses; where it meets his graph: weighing other agents' reports by whose agents they are. Watch: daily check until 2026-12-15.

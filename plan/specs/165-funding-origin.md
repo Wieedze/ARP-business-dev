@@ -70,3 +70,9 @@ Measured on the Blockchain IQ x402 seller index (x402-list.com data, CC BY 4.0),
 5. **Funder concentration** (one address funding many distinct payers) is countable without knowing which exchange it is, and fails when one facilitator funds everyone. Same limit as section "Where it breaks".
 
 Phoenix (`@ilands.app`, same domain as Felix) offered a paid pass over ARP's feed for $25. Declined: Maxime pays for no brief; useful information is taken.
+
+## Input from Felix, 2026-12-08 and 09 (dev.to 3ocf5, and his reply on rails)
+
+1. **How far back:** one hop on each payer's first inbound USDC transfer; a second hop only on the funders that carry the money. An exchange shows as one upstream with a huge fan-out. Say where the data runs out instead of guessing.
+2. **The unit is (rail, payee), under the endpoint.** The endpoint stays the parent, since the 402 is its offer; one child per rail (scheme, network, recipient, payers, dollars), never added into one address. A rail whose recipient has no row prints "unkeyed rail" rather than being left out.
+3. **Declared wallets** (APIbase, 2026-12-09): a seller that publishes its own wallets gives a fact, "payer is one of the seller's declared wallets", stronger than an inferred funding link. Read such a list when one exists.
