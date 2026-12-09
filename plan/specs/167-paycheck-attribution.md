@@ -1,5 +1,7 @@
 # 167: Lumière PayCheck attribution (Elijah's three requests)
 
+**Done 2026-12-09** as ARP task 165, commit `b7b43ee` on `dev` (task-verifier PASS, post-mortem 154). Left: name PayCheck in the next release announcement.
+
 **For:** Maxime's Claude Code agent, in `intuition-box/ARP`. Follow the repo's own process (task file in `docs/tasks/`, rules, `task-verifier` at the end). Pick the next free task number there (165 at the time of writing on `main` and `dev`).
 **Source:** Elijah's mail of 2026-12-09 in the thread "Paid x402 calls that return nothing" (`usr-07`). Maxime agreed to all three the same day.
 **When:** after 2026-12-14, before the next release is announced.
