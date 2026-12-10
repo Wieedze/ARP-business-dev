@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-10
+
+Medium check (0xbilly's post): not done. The built-in browser was not reachable (desktop app offline) and the web fetch of Medium waited on an approval nobody answered. Next check 2026-12-11 09:47.
+
 ## 2026-12-09
 
 Mail: Elijah (`usr-07`) agreed to PayCheck as a weighted input with five conditions and asked three things (PayCheck heading on the x402-feed page, his name in the install notice, @Lumierepck in the release announcement); he lists ARP in his docs and README and shares the release this week. Maxime agreed to all by reply. Frits (`par-05`) accepted the weekly-report line, to be added once a few more payers record.
