@@ -2,6 +2,10 @@
 
 Newest first. One section per weekly run.
 
+## 2026-12-11
+
+Medium check: not done, the built-in browser is not reachable (desktop app offline) and web fetches wait on approvals while Maxime is away. Mail since 2026-12-09: nothing new on ARP (the Elijah and Frits threads end on the messages already answered or logged). dev.to, Vercel and Hermes not re-checked for the same reason. Next check 2026-12-12 09:47.
+
 ## 2026-12-10
 
 Medium check (0xbilly's post): not done. The built-in browser was not reachable (desktop app offline) and the web fetch of Medium waited on an approval nobody answered. Next check 2026-12-11 09:47.
