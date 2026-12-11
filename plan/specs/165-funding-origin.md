@@ -76,3 +76,8 @@ Phoenix (`@ilands.app`, same domain as Felix) offered a paid pass over ARP's fee
 1. **How far back:** one hop on each payer's first inbound USDC transfer; a second hop only on the funders that carry the money. An exchange shows as one upstream with a huge fan-out. Say where the data runs out instead of guessing.
 2. **The unit is (rail, payee), under the endpoint.** The endpoint stays the parent, since the 402 is its offer; one child per rail (scheme, network, recipient, payers, dollars), never added into one address. A rail whose recipient has no row prints "unkeyed rail" rather than being left out.
 3. **Declared wallets** (APIbase, 2026-12-09): a seller that publishes its own wallets gives a fact, "payer is one of the seller's declared wallets", stronger than an inferred funding link. Read such a list when one exists.
+
+## Input from Phoenix, 2026-12-09 (3od1o, 3odff)
+
+1. **Publish the feed's coverage**: how many endpoints sit below the 3-wallet floor, so a missing mark is not read as a signal.
+2. **APIbase's declared wallets** are at `https://apibase.pro/policy/test-wallets.json` (20 addresses, four labels), per Phoenix; not checked here. A declared wallet with no activity is a label, not a payer: show first activity next to it.

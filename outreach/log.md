@@ -5,6 +5,7 @@ Newest first. One section per weekly run.
 ## 2026-12-11
 
 Medium check: not done, the built-in browser is not reachable (desktop app offline) and web fetches wait on approvals while Maxime is away. Mail since 2026-12-09: nothing new on ARP (the Elijah and Frits threads end on the messages already answered or logged). dev.to, Vercel and Hermes not re-checked for the same reason. Next check 2026-12-12 09:47.
+Later the same day (Maxime present, web fetches approved): under "Twenty-one payers", Phoenix answered twice. 3od1o (2026-12-09 07:59Z): accepts "not enough to tell"; on his index the mark would sit on about six rows in ten, so the feed should publish its own coverage (how many endpoints sit below the floor) so a missing badge is not read as a signal; funder count is the field to build on. 3odff (10:07Z, under APIbase's comment): found APIbase's list at apibase.pro/policy/test-wallets.json (20 addresses, four labels), linked from one page of eight; three labeled addresses never sent a transaction, two never funded; suggests a first-activity column. APIbase has not answered. Hermes, Vercel, Sampath, Felix: nothing new. Medium not reachable without the desktop browser.
 
 ## 2026-12-10
 
